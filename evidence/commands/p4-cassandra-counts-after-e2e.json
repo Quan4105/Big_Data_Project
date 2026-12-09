@@ -1,0 +1,25 @@
+{
+  "label": "after-e2e-fixture",
+  "keyspace": "ecommerce",
+  "counts": {
+    "recommendation_candidates": 9838950,
+    "product_stats": 115879,
+    "category_popularity": 32083,
+    "user_brand_affinity": 692480
+  },
+  "expected_p3_seed": {
+    "recommendation_candidates": 9838950,
+    "product_stats": 115879,
+    "category_popularity": 31883,
+    "user_brand_affinity": 692480
+  },
+  "matches_p3_seed": false,
+  "expected_p4_seed": {
+    "recommendation_candidates": 9838950,
+    "product_stats": 115879,
+    "category_popularity": 32083,
+    "user_brand_affinity": 692480
+  },
+  "matches_p4_seed": true,
+  "at": "2026-12-01T04:12:40.816749+00:00"
+}

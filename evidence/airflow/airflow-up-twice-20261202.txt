@@ -1,0 +1,35 @@
+# airflow-up healthy unaided twice in a row (pid-file fix), 2026-12-02T04:21:49Z
+
+## evidence/logs/airflow-up-20261202T041751Z.log (tail)
+ Container codebase-airflow-1 Starting 
+ Container codebase-airflow-1 Started 
+HOST_PROJECT_DIR for the Airflow container: /run/desktop/mnt/host/d/.bigdata/Codebase
+Airflow healthy: {'dag_processor': {'latest_dag_processor_heartbeat': None, 'status': None}, 'metadatabase': {'status': 'healthy'}, 'scheduler': {'latest_scheduler_heartbeat': '2026-12-02T04:19:52.792972+00:00', 'status': 'healthy'}, 'triggerer': {'latest_trig
+# exit_code: 0
+# finished_utc: 2026-12-02T04:19:58.443696+00:00
+
+## evidence/logs/airflow-down-20261202T042027Z.log (tail)
+ Container codebase-airflow-1 Stopped 
+Going to remove codebase-airflow-1
+ Container codebase-airflow-1 Removing 
+ Container codebase-airflow-1 Removed 
+# exit_code: 0
+# finished_utc: 2026-12-02T04:20:34.366901+00:00
+
+## evidence/logs/airflow-up-20261202T042034Z.log (tail)
+ Container codebase-airflow-1 Starting 
+ Container codebase-airflow-1 Started 
+HOST_PROJECT_DIR for the Airflow container: /run/desktop/mnt/host/d/.bigdata/Codebase
+Airflow healthy: {'dag_processor': {'latest_dag_processor_heartbeat': None, 'status': None}, 'metadatabase': {'status': 'healthy'}, 'scheduler': {'latest_scheduler_heartbeat': '2026-12-02T04:21:23.753684+00:00', 'status': 'healthy'}, 'triggerer': {'latest_trig
+# exit_code: 0
+# finished_utc: 2026-12-02T04:21:28.413820+00:00
+
+## evidence/logs/airflow-down-20261202T042128Z.log (tail)
+ Container codebase-airflow-1 Stopped 
+Going to remove codebase-airflow-1
+ Container codebase-airflow-1 Removing 
+ Container codebase-airflow-1 Removed 
+# exit_code: 0
+# finished_utc: 2026-12-02T04:21:39.255822+00:00
+
+Before the fix the owner's airflow-up never became healthy: the webserver exited with 'Already running on PID 30 (or pid file /opt/airflow/airflow-webserver.pid is stale)'. The compose entrypoint now removes the stale pid files before airflow db migrate / standalone.

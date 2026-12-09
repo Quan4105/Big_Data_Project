@@ -1,0 +1,86 @@
+{
+  "test": "r5-restart-api",
+  "run_id": "20261201T151607Z",
+  "description": "Kill the API container while a client polls GET /recommendations; the client sees errors, then recovery after the API is restarted; the recommendations before and after are identical (stateless API).",
+  "started_at": "2026-12-01T15:16:07.413714+00:00",
+  "finished_at": "2026-12-01T15:17:56.518891+00:00",
+  "git_commit": "cef684973b70546ddf1b938c787c9e8ae786da03",
+  "worktree_dirty": true,
+  "note": "D-19: nothing is committed; the result belongs to HEAD plus the dirty worktree",
+  "keyspace": "ecommerce_fixture",
+  "aborted_low_memory": false,
+  "host_free_memory_mb": {
+    "before": 2325,
+    "min_sampled": 2047,
+    "after": 2167,
+    "interval_s": 10,
+    "stop_below_mb": 1000
+  },
+  "timeline": [
+    {
+      "t": "2026-12-01T15:17:29.626285+00:00",
+      "event": "recommendations before the kill",
+      "status": 200,
+      "items": 4
+    },
+    {
+      "t": "2026-12-01T15:17:34.629027+00:00",
+      "event": "docker kill api"
+    },
+    {
+      "t": "2026-12-01T15:17:45.888526+00:00",
+      "event": "restart api"
+    }
+  ],
+  "results": {
+    "polls": 23,
+    "poll_errors": 6,
+    "error_statuses": [
+      "None"
+    ],
+    "first_error_after_kill_s": 0.42,
+    "time_restart_to_first_200_s": 5.0,
+    "api_started_again": true,
+    "recommendations_before": [
+      [
+        1001,
+        0.3
+      ],
+      [
+        1002,
+        0.2954
+      ],
+      [
+        1003,
+        0.1382
+      ],
+      [
+        1004,
+        0.0667
+      ]
+    ],
+    "recommendations_after": [
+      [
+        1001,
+        0.3
+      ],
+      [
+        1002,
+        0.2954
+      ],
+      [
+        1003,
+        0.1382
+      ],
+      [
+        1004,
+        0.0667
+      ]
+    ],
+    "identical": true,
+    "ui_error_state_screenshot": "not captured by this script (needs a browser session); see the plan row"
+  },
+  "claim": "Killing the API during polling gives errors, then recovery after the restart, with identical recommendations (stateless API).",
+  "verdict": "6 of 23 polls failed while the API was down, 200 again 5.0 s after the restart; the recommendations before and after are identical",
+  "notes": []
+}

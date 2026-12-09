@@ -1,0 +1,35 @@
+{
+  "target": "replay-load",
+  "run_id": "20261201T060328Z",
+  "keyspace": "ecommerce_fixture",
+  "minutes": 3.0,
+  "rate_per_s_requested": 2000,
+  "events_limit": 360000,
+  "producer_exit_code": 0,
+  "ui_run_exit_code": null,
+  "live_clicks_exit_code": 0,
+  "wall_seconds": 412.2,
+  "stream_driver_memory": "3g",
+  "docker_stats": {
+    "path": "evidence/batch/docker-stats-replay-load-20261201T060328Z.txt",
+    "samples": 33,
+    "peak_gib": {
+      "adaptive-recommender-cassandra": 1.989,
+      "adaptive-recommender-kafka": 1.026,
+      "codebase-datanode-1": 0.33,
+      "codebase-namenode-1": 0.358,
+      "codebase-spark-runner-run-5feb1694ae9b": 0.056,
+      "codebase-spark-runner-run-6295907ea97d": 0.019,
+      "codebase-spark-runner-run-cc4f02c6423b": 0.167,
+      "codebase-spark-stream-1": 2.609,
+      "p5-api": 0.052
+    },
+    "max_simultaneous_total_gib": 6.468,
+    "max_total_at": "2026-12-01T06:09:02.999665+00:00"
+  },
+  "stream_summary": "evidence/batch/stream-summary-20261201T060328Z.json",
+  "lag_samples": "data/generated/metrics/stream_lag/20261201T060328Z.jsonl",
+  "producer_manifest_dir": "data/generated/manifests",
+  "producer_log": "evidence/logs/replay-load-producer-20261201T060328Z.log",
+  "recorded_at_utc": "2026-12-01T06:12:39.058096+00:00"
+}

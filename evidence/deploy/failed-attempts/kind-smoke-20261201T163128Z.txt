@@ -1,0 +1,231 @@
+# P9 kind smoke deployment  run_id=20261201T163128Z  commit=cef684973b worktree_dirty=True  image tag=cef684973b-dirty
+# host: win32; kind v0.24.0 go1.22.6 windows/amd64; Client Version: v1.36.1
+
+===== stop the Compose stack (down WITHOUT -v) so it does not run next to kind  [2026-12-01T16:31:29.367029+00:00]
+$ docker compose --profile stream down
+(no output)
+[exit 0]
+host free memory after Compose down: 2896 MB
+seeded user for the smoke checks: user-1
+$ docker images --format {{.Repository}}:{{.Tag}} {{.Size}} adaptive-rec/*
+adaptive-rec/web:probe 74MB
+adaptive-rec/web:cef684973b-dirty 74MB
+adaptive-rec/api:cef684973b-dirty 527MB
+adaptive-rec/api:probe 527MB
+adaptive-rec/spark-runner:dev 1.76GB
+[exit 0]
+
+===== T2 kind cluster  [2026-12-01T16:31:34.833254+00:00]
+cluster already exists: deleting it first (clean smoke)
+$ D:\.bigdata\Codebase\data\generated\tools\kind.exe delete cluster --name adaptive-rec
+Deleting cluster "adaptive-rec" ...
+Deleted nodes: ["adaptive-rec-control-plane"]
+[exit 0]
+$ D:\.bigdata\Codebase\data\generated\tools\kind.exe create cluster --config D:\.bigdata\Codebase\deploy\k8s\kind-config.yaml --wait 180s
+Creating cluster "adaptive-rec" ...
+ • Ensuring node image (kindest/node:v1.31.0) 🖼  ...
+ ✓ Ensuring node image (kindest/node:v1.31.0) 🖼
+ • Preparing nodes 📦   ...
+ ✓ Preparing nodes 📦 
+ • Writing configuration 📜  ...
+ ✓ Writing configuration 📜
+ • Starting control-plane 🕹️  ...
+ ✓ Starting control-plane 🕹️
+ • Installing CNI 🔌  ...
+ ✓ Installing CNI 🔌
+ • Installing StorageClass 💾  ...
+ ✓ Installing StorageClass 💾
+ • Waiting ≤ 3m0s for control-plane = Ready ⏳  ...
+ ✓ Waiting ≤ 3m0s for control-plane = Ready ⏳
+ • Ready after 19s 💚
+Set kubectl context to "kind-adaptive-rec"
+You can now use your cluster with:
+
+kubectl cluster-info --context kind-adaptive-rec
+
+Have a question, bug, or feature request? Let us know! https://kind.sigs.k8s.io/#community 🙂
+[exit 0]
+--> kind create cluster: OK 
+$ D:\.bigdata\Codebase\data\generated\tools\kind.exe load docker-image adaptive-rec/api:cef684973b-dirty --name adaptive-rec
+Image: "adaptive-rec/api:cef684973b-dirty" with ID "sha256:4fe6c7eeadb80b4ed9f9a976ef3450b9c75bb8518bab505a2462b2820839efbe" not yet present on node "adaptive-rec-control-plane", loading...
+[exit 0]
+--> kind load adaptive-rec/api:cef684973b-dirty: OK 
+$ D:\.bigdata\Codebase\data\generated\tools\kind.exe load docker-image adaptive-rec/web:cef684973b-dirty --name adaptive-rec
+Image: "adaptive-rec/web:cef684973b-dirty" with ID "sha256:c519f5f68cbfdb819683c77eb9bb6c975d7aa772f01869d4499f7dcd3d371306" not yet present on node "adaptive-rec-control-plane", loading...
+[exit 0]
+--> kind load adaptive-rec/web:cef684973b-dirty: OK 
+$ D:\.bigdata\Codebase\data\generated\tools\kind.exe load docker-image cassandra:4.1 --name adaptive-rec
+Image: "cassandra:4.1" with ID "sha256:f18f9030c121260759e4d3ccef9462c9ea4f8c53ee85e2164144eb5ee9d2814c" not yet present on node "adaptive-rec-control-plane", loading...
+ERROR: failed to load image: command "docker exec --privileged -i adaptive-rec-control-plane ctr --namespace=k8s.io images import --all-platforms --digests --snapshotter=overlayfs -" failed with error: exit status 1
+
+Command Output: ctr: content digest sha256:85b0d673b456924d450dfb8b78487fcdfafca211e3af770fc019e59ff37db0bf: not found
+[exit 1]
+--> kind load cassandra:4.1: OK (not loaded: the node will pull it from the registry)
+$ D:\.bigdata\Codebase\data\generated\tools\kind.exe load docker-image apache/kafka:3.7.0 --name adaptive-rec
+Image: "apache/kafka:3.7.0" with ID "sha256:41c20d65b0a2180b9deca056d47540771752e69fe9225d5748dd65a25a9675d7" not yet present on node "adaptive-rec-control-plane", loading...
+ERROR: failed to load image: command "docker exec --privileged -i adaptive-rec-control-plane ctr --namespace=k8s.io images import --all-platforms --digests --snapshotter=overlayfs -" failed with error: exit status 1
+
+Command Output: ctr: content digest sha256:4ee934b528014d9f9382c87f3349cfa11d8b4afa08ed0fcc9bee82d87126c43d: not found
+[exit 1]
+--> kind load apache/kafka:3.7.0: OK (not loaded: the node will pull it from the registry)
+
+===== T3 apply manifests  [2026-12-01T16:35:23.953901+00:00]
+$ kubectl --context kind-adaptive-rec create namespace adaptive-rec
+namespace/adaptive-rec created
+[exit 0]
+$ kubectl --context kind-adaptive-rec -n adaptive-rec create configmap cassandra-init-cql --from-file=init.cql=D:\.bigdata\Codebase\deploy\cassandra\init.cql
+configmap/cassandra-init-cql created
+[exit 0]
+$ kubectl --context kind-adaptive-rec apply -k D:\.bigdata\Codebase\data\generated\k8s-overlay
+namespace/adaptive-rec configured
+configmap/app-config created
+service/api created
+service/cassandra created
+service/kafka created
+service/web created
+deployment.apps/api created
+deployment.apps/web created
+statefulset.apps/cassandra created
+statefulset.apps/kafka created
+job.batch/cassandra-schema created
+job.batch/cassandra-seed created
+job.batch/kafka-topics created
+Warning: resource namespaces/adaptive-rec is missing the kubectl.kubernetes.io/last-applied-configuration annotation which is required by kubectl apply. kubectl apply should only be used on resources created declaratively by either kubectl create --save-config or kubectl apply. The missing annotation will be patched automatically.
+[exit 0]
+--> kubectl apply -k: OK 
+
+===== wait for rollout  [2026-12-01T16:35:30.371874+00:00]
+$ kubectl --context kind-adaptive-rec -n adaptive-rec rollout status statefulset/cassandra --timeout=600s
+Waiting for 1 pods to be ready...
+partitioned roll out complete: 1 new pods have been updated...
+[exit 0]
+--> rollout statefulset/cassandra: OK 
+$ kubectl --context kind-adaptive-rec -n adaptive-rec rollout status statefulset/kafka --timeout=600s
+Waiting for 1 pods to be ready...
+partitioned roll out complete: 1 new pods have been updated...
+[exit 0]
+--> rollout statefulset/kafka: OK 
+$ kubectl --context kind-adaptive-rec -n adaptive-rec wait --for=condition=complete job/cassandra-schema --timeout=600s
+job.batch/cassandra-schema condition met
+[exit 0]
+--> job cassandra-schema complete: OK 
+$ kubectl --context kind-adaptive-rec -n adaptive-rec wait --for=condition=complete job/cassandra-seed --timeout=600s
+job.batch/cassandra-seed condition met
+[exit 0]
+--> job cassandra-seed complete: OK 
+$ kubectl --context kind-adaptive-rec -n adaptive-rec wait --for=condition=complete job/kafka-topics --timeout=600s
+job.batch/kafka-topics condition met
+[exit 0]
+--> job kafka-topics complete: OK 
+$ kubectl --context kind-adaptive-rec -n adaptive-rec rollout status deployment/api --timeout=600s
+deployment "api" successfully rolled out
+[exit 0]
+--> rollout deployment/api: OK 
+$ kubectl --context kind-adaptive-rec -n adaptive-rec rollout status deployment/web --timeout=600s
+deployment "web" successfully rolled out
+[exit 0]
+--> rollout deployment/web: OK 
+
+===== pods and services  [2026-12-01T16:47:26.818456+00:00]
+$ kubectl --context kind-adaptive-rec -n adaptive-rec get pods,svc,pvc,jobs -o wide
+NAME                         READY   STATUS      RESTARTS   AGE   IP            NODE                         NOMINATED NODE   READINESS GATES
+pod/api-56cfd94d48-jhkts     1/1     Running     0          12m   10.244.0.5    adaptive-rec-control-plane   <none>           <none>
+pod/api-56cfd94d48-shblk     1/1     Running     0          12m   10.244.0.7    adaptive-rec-control-plane   <none>           <none>
+pod/cassandra-0              1/1     Running     0          11m   10.244.0.13   adaptive-rec-control-plane   <none>           <none>
+pod/cassandra-schema-2w6r8   0/1     Completed   0          11m   10.244.0.11   adaptive-rec-control-plane   <none>           <none>
+pod/cassandra-seed-lvt9d     0/1     Completed   0          11m   10.244.0.10   adaptive-rec-control-plane   <none>           <none>
+pod/kafka-0                  1/1     Running     0          11m   10.244.0.8    adaptive-rec-control-plane   <none>           <none>
+pod/kafka-topics-zhdrs       0/1     Completed   0          11m   10.244.0.12   adaptive-rec-control-plane   <none>           <none>
+pod/web-7db7c5b459-xtxrq     1/1     Running     0          12m   10.244.0.6    adaptive-rec-control-plane   <none>           <none>
+
+NAME                TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE   SELECTOR
+service/api         NodePort    10.96.24.49     <none>        8000:30800/TCP   12m   app=api
+service/cassandra   ClusterIP   None            <none>        9042/TCP         12m   app=cassandra
+service/kafka       ClusterIP   10.96.170.179   <none>        9092/TCP         12m   app=kafka
+service/web         NodePort    10.96.47.218    <none>        80:30080/TCP     12m   app=web
+
+NAME                                     STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+persistentvolumeclaim/data-cassandra-0   Bound    pvc-ab39b087-6178-4b16-971e-2977752b49bf   2Gi        RWO            standard       <unset>                 12m   Filesystem
+
+NAME                         STATUS     COMPLETIONS   DURATION   AGE   CONTAINERS   IMAGES                              SELECTOR
+job.batch/cassandra-schema   Complete   1/1           3m50s      11m   cqlsh        cassandra:4.1                       batch.kubernetes.io/controller-uid=339e42eb-a0a6-4f16-9538-93dbc3cfa7c8
+job.batch/cassandra-seed     Complete   1/1           3m47s      11m   seed         adaptive-rec/api:cef684973b-dirty   batch.kubernetes.io/controller-uid=a2dcc4dc-d0f9-472b-a443-1e5057f1eeea
+job.batch/kafka-topics       Complete   1/1           11m        11m   topics       apache/kafka:3.7.0                  batch.kubernetes.io/controller-uid=5b8fbf73-dc81-4dad-98a7-32acad6374a0
+[exit 0]
+pods not ready: none
+$ kubectl --context kind-adaptive-rec -n adaptive-rec logs job/cassandra-seed --tail=20
+ERROR: Could not connect to Cassandra at cassandra:9042: {}
+seed failed, retrying
+ERROR: Could not connect to Cassandra at cassandra:9042: {}
+seed failed, retrying
+ERROR: Could not connect to Cassandra at cassandra:9042: {}
+seed failed, retrying
+ERROR: Could not connect to Cassandra at cassandra:9042: {}
+seed failed, retrying
+ERROR: Could not connect to Cassandra at cassandra:9042: {}
+seed failed, retrying
+ERROR: Could not connect to Cassandra at cassandra:9042: {}
+seed failed, retrying
+{
+  "status": "SUCCESS",
+  "candidates_seeded": 12,
+  "products_seeded": 4,
+  "keyspace": "ecommerce_fixture",
+  "host": "cassandra",
+  "port": 9042
+}
+[exit 0]
+$ kubectl --context kind-adaptive-rec -n adaptive-rec logs job/kafka-topics --tail=10
+waiting for kafka
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Created topic ecommerce.replay.
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Created topic ecommerce.live.
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Created topic ecommerce.dlq.
+ecommerce.dlq
+ecommerce.live
+ecommerce.replay
+[exit 0]
+
+===== smoke checks through the NodePorts  [2026-12-01T16:47:27.595157+00:00]
+GET http://127.0.0.1:8800/health -> 200 {"status":"ok","version":"0.1.0","storage":"Cassandra cluster online (v4.1.12, keyspace=ecommerce_fixture)","timestamp":"2026-12-01T16:47:27.611854+00:00"}
+GET http://127.0.0.1:8800/recommendations/user-1?limit=10 -> 200, 4 items, body: {"user_key":"user-1","user_id":"user-1","recommendations":[{"product_id":1001,"rank":1,"score":0.3,"score_components":{"als":1.0,"session_intent":0.0,"popularity":1.0,"brand":0.0},"category_key":"electronics.smartphone","category_code":"electronics.smartphone","brand":"demo","price":499.0,"reason":"popular"},{"product_id":1002,"rank":2,"score":0.2954,"score_components":{"als":0.954,"session_intent":0.0,"popularity":1.0,"brand":0.0},"category_key":"electronics.smartphone","category_code":"electronics.smartphone","brand":"demo","price":299.0,"reason":"popular"},{"product_id":1003,"rank":3,"score
+GET http://127.0.0.1:8800/products?limit=5 -> 200 {"products":[{"product_id":1001,"category_code":"electronics.smartphone","category_key":"electronics.smartphone","brand":"demo","event_count":3,"unique_users":2,"average_price":499.0,"popularity_score
+POST http://127.0.0.1:8800/events -> 202 {"status":"accepted","event_id":"k8s-smoke-20261201T163128Z","ingest_time":"2026-12-01T16:47:27.658346+00:00","topic":"ecommerce.live","partition":2,"offset":0}
+GET http://127.0.0.1:8080/ -> 200, 422 bytes, has the React root element: True
+GET http://127.0.0.1:8080/health (web -> nginx -> api Service) -> 200 {"status":"ok","version":"0.1.0","storage":"Cassandra cluster online (v4.1.12, keyspace=ecommerce_fixture)","timestamp":"2026-12-01T16:47:27.878560+00:00"}
+GET http://127.0.0.1:8080/recommendations/user-1?limit=3 (via web proxy) -> 200 {"user_key":"user-1","user_id":"user-1","recommendations":[{"product_id":1001,"rank":1,"score":0.3,"score_components":{"als":1.0,"session_intent":0.0,"popularity":1.0,"brand":0.0},"category_key":"elec
+
+===== resources  [2026-12-01T16:47:27.893413+00:00]
+$ docker stats --no-stream --format {{.Name}} {{.MemUsage}} {{.CPUPerc}}
+adaptive-rec-control-plane 2.958GiB / 9.715GiB 46.28%
+[exit 0]
+$ kubectl --context kind-adaptive-rec -n adaptive-rec get pods -o custom-columns=NAME:.metadata.name,NODE:.spec.nodeName,RESTARTS:.status.containerStatuses[*].restartCount
+NAME                     NODE                         RESTARTS
+api-56cfd94d48-jhkts     adaptive-rec-control-plane   0
+api-56cfd94d48-shblk     adaptive-rec-control-plane   0
+cassandra-0              adaptive-rec-control-plane   0
+cassandra-schema-2w6r8   adaptive-rec-control-plane   0
+cassandra-seed-lvt9d     adaptive-rec-control-plane   0
+kafka-0                  adaptive-rec-control-plane   0
+kafka-topics-zhdrs       adaptive-rec-control-plane   0
+web-7db7c5b459-xtxrq     adaptive-rec-control-plane   0
+[exit 0]
+
+===== verdict  [2026-12-01T16:47:29.070075+00:00]
+acceptance: {
+ "all_pods_ready": true,
+ "health_200": true,
+ "recommendations_non_empty": true,
+ "event_accepted_202": true,
+ "web_200": true,
+ "web_proxy_to_api_200": true,
+ "web_proxy_recommendations_200": true,
+ "streaming_deployment": "not included (D-17: Spark is not run in Kubernetes); POST /events is accepted into Kafka only, intent is not updated here"
+}
+PASSED
+
+===== host memory  [2026-12-01T16:47:29.355674+00:00]
+host free memory MB before / min / after: 2918 / 1955 / 2092
+evidence: evidence/deploy/kind-smoke-20261201T163128Z.txt

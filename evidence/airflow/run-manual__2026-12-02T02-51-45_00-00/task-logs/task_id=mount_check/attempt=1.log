@@ -1,0 +1,30 @@
+[2026-12-02T02:51:49.964+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-02T02:51:49.994+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_batch.mount_check manual__2026-12-02T02:51:45+00:00 [queued]>
+[2026-12-02T02:51:49.997+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_batch.mount_check manual__2026-12-02T02:51:45+00:00 [queued]>
+[2026-12-02T02:51:49.998+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-12-02T02:51:50.163+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): mount_check> on 2026-12-02 02:51:45+00:00
+[2026-12-02T02:51:50.176+0000] {standard_task_runner.py:64} INFO - Started process 254 to run task
+[2026-12-02T02:51:50.191+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'daily_batch', 'mount_check', 'manual__2026-12-02T02:51:45+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/daily_batch.py', '--cfg-path', '/tmp/tmpl6zbws2h']
+[2026-12-02T02:51:50.194+0000] {standard_task_runner.py:91} INFO - Job 9: Subtask mount_check
+[2026-12-02T02:51:50.407+0000] {task_command.py:426} INFO - Running <TaskInstance: daily_batch.mount_check manual__2026-12-02T02:51:45+00:00 [running]> on host 7b6a527639d0
+[2026-12-02T02:51:50.815+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='adaptive-recommender' AIRFLOW_CTX_DAG_ID='daily_batch' AIRFLOW_CTX_TASK_ID='mount_check' AIRFLOW_CTX_EXECUTION_DATE='2026-12-02T02:51:45+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-02T02:51:45+00:00'
+[2026-12-02T02:51:50.817+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-02T02:51:50.973+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-12-02T02:51:50.974+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'set -e; A=$(sha256sum /opt/project/config/ranking.json | cut -d\' \' -f1); B=$(docker compose -p codebase --project-directory "$HOST_PROJECT_DIR" -f /opt/project/docker-compose.yml run --rm --no-deps -T spark-runner sha256sum config/ranking.json | cut -d\' \' -f1); echo "airflow container sees config/ranking.json sha256=$A"; echo "spark-runner (host bind mount) sees   sha256=$B"; test "$A" = "$B"; docker compose -p codebase --project-directory "$HOST_PROJECT_DIR" -f /opt/project/docker-compose.yml run --rm --no-deps -T spark-runner sh -c "mkdir -p data/generated/airflow && echo written-by-spark-runner-manual__2026-12-02T02:51:45+00:00 > data/generated/airflow/mount-check.txt"; cat /opt/project/data/generated/airflow/mount-check.txt; docker compose -p codebase --project-directory "$HOST_PROJECT_DIR" -f /opt/project/docker-compose.yml run --rm --no-deps -T spark-runner sh -c "ls data/generated/replay/S10 | head -3; git rev-parse --short HEAD || true"']
+[2026-12-02T02:51:50.985+0000] {subprocess.py:86} INFO - Output:
+[2026-12-02T02:51:52.823+0000] {subprocess.py:93} INFO - time="2026-12-02T02:51:52Z" level=warning msg="Found orphan containers ([p3-bench-b3-20261201t103848z]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-02T02:51:57.799+0000] {subprocess.py:93} INFO - airflow container sees config/ranking.json sha256=be78dbafbfa416987ab5c56bfd9121abbf7b5229a724c82adbc733d90d7a7306
+[2026-12-02T02:51:57.799+0000] {subprocess.py:93} INFO - spark-runner (host bind mount) sees   sha256=be78dbafbfa416987ab5c56bfd9121abbf7b5229a724c82adbc733d90d7a7306
+[2026-12-02T02:51:57.938+0000] {subprocess.py:93} INFO - time="2026-12-02T02:51:57Z" level=warning msg="Found orphan containers ([p3-bench-b3-20261201t103848z]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-02T02:52:02.295+0000] {subprocess.py:93} INFO - written-by-spark-runner-manual__2026-12-02T02:51:45+00:00
+[2026-12-02T02:52:02.442+0000] {subprocess.py:93} INFO - time="2026-12-02T02:52:02Z" level=warning msg="Found orphan containers ([p3-bench-b3-20261201t103848z]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-02T02:52:05.079+0000] {subprocess.py:93} INFO - day=01
+[2026-12-02T02:52:05.079+0000] {subprocess.py:93} INFO - day=02
+[2026-12-02T02:52:05.080+0000] {subprocess.py:93} INFO - day=03
+[2026-12-02T02:52:05.301+0000] {subprocess.py:93} INFO - cef6849
+[2026-12-02T02:52:06.905+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-12-02T02:52:06.905+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-02T02:52:07.074+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=daily_batch, task_id=mount_check, run_id=manual__2026-12-02T02:51:45+00:00, execution_date=20261202T025145, start_date=20261202T025149, end_date=20261202T025207
+[2026-12-02T02:52:07.317+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-02T02:52:07.333+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-02T02:52:07.486+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

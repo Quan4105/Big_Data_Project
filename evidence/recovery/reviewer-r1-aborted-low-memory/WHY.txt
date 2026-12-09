@@ -1,0 +1,5 @@
+Reviewer re-run of R1 (run 20261201T155514Z) was aborted by the memory guard: host free memory fell to 859 MB (stop line 1000 MB),
+the producer and stream containers were killed, but the (then unfixed) script still ran the comparison against a half-loaded table
+and wrote "MISMATCH: missing 80522, ...". That is NOT a recovery mismatch: the run was aborted for low host memory (REVIEW-P8-0, P8-C1).
+Kept unedited as evidence. Fixed in scripts/recovery.py: after an abort every wait raises Aborted, no comparison runs, the verdict is
+"ABORTED (host free memory < 1000 MB)" and the exit code is 3 (unit test AbortTests).

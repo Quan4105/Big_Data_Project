@@ -1,0 +1,3 @@
+First end-to-end demo run (web/scripts/demo-run.mjs). Findings that led to fixes: (1) with the API container killed, the shelf stayed on the loading text for the whole wait (no error state): the UI had no fetch timeout -> App.jsx now aborts /recommendations after 8 s and /health after 5 s;
+(2) the "identical before/after" check compared a stale shelf (script artifact: it did not wait for the new session's shelf) -> script fixed; (3) the first measured click took 11.8 s right after the stream start -> the script now makes a warm-up click first.
+Kept unedited as evidence of the failed attempt.

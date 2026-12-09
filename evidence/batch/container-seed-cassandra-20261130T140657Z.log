@@ -1,0 +1,103 @@
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+com.datastax.spark#spark-cassandra-connector_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-0554c34a-00e1-404c-bbc1-0929117a3979;1.0
+	confs: [default]
+	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+	found com.datastax.spark#spark-cassandra-connector_2.12;3.5.1 in central
+	found com.datastax.spark#spark-cassandra-connector-driver_2.12;3.5.1 in central
+	found org.scala-lang.modules#scala-collection-compat_2.12;2.11.0 in central
+	found org.apache.cassandra#java-driver-core-shaded;4.18.1 in central
+	found com.datastax.oss#native-protocol;1.5.1 in central
+	found com.datastax.oss#java-driver-shaded-guava;25.1-jre-graal-sub-1 in central
+	found com.typesafe#config;1.4.1 in central
+	found org.slf4j#slf4j-api;1.7.26 in central
+	found io.dropwizard.metrics#metrics-core;4.1.18 in central
+	found org.hdrhistogram#HdrHistogram;2.1.12 in central
+	found org.reactivestreams#reactive-streams;1.0.3 in central
+	found org.apache.cassandra#java-driver-mapper-runtime;4.18.1 in central
+	found org.apache.cassandra#java-driver-query-builder;4.18.1 in central
+	found org.apache.commons#commons-lang3;3.10 in central
+	found com.thoughtworks.paranamer#paranamer;2.8 in central
+	found org.scala-lang#scala-reflect;2.12.19 in central
+:: resolution report :: resolve 400ms :: artifacts dl 16ms
+	:: modules in use:
+	com.datastax.oss#java-driver-shaded-guava;25.1-jre-graal-sub-1 from central in [default]
+	com.datastax.oss#native-protocol;1.5.1 from central in [default]
+	com.datastax.spark#spark-cassandra-connector-driver_2.12;3.5.1 from central in [default]
+	com.datastax.spark#spark-cassandra-connector_2.12;3.5.1 from central in [default]
+	com.thoughtworks.paranamer#paranamer;2.8 from central in [default]
+	com.typesafe#config;1.4.1 from central in [default]
+	io.dropwizard.metrics#metrics-core;4.1.18 from central in [default]
+	org.apache.cassandra#java-driver-core-shaded;4.18.1 from central in [default]
+	org.apache.cassandra#java-driver-mapper-runtime;4.18.1 from central in [default]
+	org.apache.cassandra#java-driver-query-builder;4.18.1 from central in [default]
+	org.apache.commons#commons-lang3;3.10 from central in [default]
+	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+	org.hdrhistogram#HdrHistogram;2.1.12 from central in [default]
+	org.reactivestreams#reactive-streams;1.0.3 from central in [default]
+	org.scala-lang#scala-reflect;2.12.19 from central in [default]
+	org.scala-lang.modules#scala-collection-compat_2.12;2.11.0 from central in [default]
+	org.slf4j#slf4j-api;1.7.26 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   17  |   0   |   0   |   0   ||   17  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-0554c34a-00e1-404c-bbc1-0929117a3979
+	confs: [default]
+	0 artifacts copied, 17 already retrieved (0kB/9ms)
+26/11/30 14:07:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+  [gates] 6.7 s
+
+[Stage 0:>                                                          (0 + 3) / 3]
+
+                                                                                
+
+[Stage 2:>                                                          (0 + 4) / 4]
+
+[Stage 2:============================================>              (3 + 1) / 4]
+
+                                                                                
+
+[Stage 5:>                                                         (0 + 4) / 13]
+
+[Stage 5:====>                                                     (1 + 4) / 13]
+
+[Stage 5:========>                                                 (2 + 4) / 13]
+
+[Stage 5:=============>                                            (3 + 4) / 13]
+
+[Stage 5:======================>                                   (5 + 4) / 13]
+
+[Stage 5:==========================>                               (6 + 4) / 13]
+
+[Stage 5:===================================>                      (8 + 4) / 13]
+
+[Stage 5:========================================>                 (9 + 4) / 13]
+
+[Stage 5:===========================================>             (10 + 3) / 13]
+
+[Stage 5:================================================>        (11 + 2) / 13]
+
+                                                                                
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/app/src/adaptive_recommender/batch/publish_serving.py", line 216, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/app/src/adaptive_recommender/batch/publish_serving.py", line 192, in main
+    schema, before = ensure_schema(settings.cassandra_host, settings.cassandra_port, settings.cassandra_keyspace,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/adaptive_recommender/batch/publish_serving.py", line 80, in ensure_schema
+    before[t] = int(s.execute(f"SELECT count(*) FROM {t}", timeout=300).one()[0])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cassandra/cluster.py", line 2642, in cassandra.cluster.Session.execute
+  File "cassandra/cluster.py", line 5013, in cassandra.cluster.ResponseFuture.result
+cassandra.ReadTimeout: Error from server: code=1200 [Coordinator node timed out waiting for replica nodes' responses] message="Operation timed out - received only 0 responses." info={'consistency': 'LOCAL_ONE', 'required_responses': 1, 'received_responses': 0}

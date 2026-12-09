@@ -1,0 +1,2281 @@
+{
+  "run_id": "20261201T064027Z",
+  "task": "P6-A",
+  "split": "validation",
+  "test_split_read": false,
+  "config_version": "2026-11-29-hypothesis",
+  "config": {
+    "config_version": "2026-11-29-hypothesis",
+    "weights": {
+      "als": 0.5,
+      "session_intent": 0.35,
+      "popularity": 0.1,
+      "brand": 0.05
+    },
+    "intent_half_life_minutes": 10,
+    "candidate_expansion": true,
+    "expansion_per_category": 20,
+    "expansion_top_categories": 2,
+    "expansion_min_share": 0.2,
+    "decay_reference": "auto",
+    "exclude_purchased_in_session": false,
+    "session_weights": {
+      "view": 1.0,
+      "cart": 4.0,
+      "remove_from_cart": -3.0,
+      "purchase": 5.0
+    },
+    "als_interaction_weights": {
+      "view": 1.0,
+      "cart": 3.0,
+      "purchase": 5.0
+    }
+  },
+  "config_path": "config/ranking.hypothesis.json",
+  "protocol": "plan2 section 6 (frozen)",
+  "systems": [
+    "popularity",
+    "popularity_session",
+    "als",
+    "als_session",
+    "als_session_expansion"
+  ],
+  "ks": [
+    5,
+    10,
+    20
+  ],
+  "bootstrap": {
+    "resamples": 200,
+    "seed": 42,
+    "unit": "sessions"
+  },
+  "inputs": {
+    "gold_run_id": "20261130T085535Z",
+    "als_run_id": "20261130T122844Z",
+    "gold_gate": "gold-20261130T085535Z-20261130T122621Z",
+    "als_gate": "als-20261130T122844Z-20261130T125309Z",
+    "als_built_from_gold_run": "20261130T085535Z",
+    "gold_max_event_time": "2019-10-31 23:59:55",
+    "gold_is_october_only": true,
+    "november_tables_read_by_scoring": "none (scoring reads Gold run + ALS run + eval_points only)"
+  },
+  "points": {
+    "november_window": [
+      "2019-11-01 00:00:00",
+      "2019-12-01 00:00:00"
+    ],
+    "sample": "S10",
+    "min_events_per_session": 2,
+    "max_position": 11,
+    "warm_users_source": "gold.als_candidates run 20261130T122844Z",
+    "gold_run_id": "20261130T085535Z",
+    "als_run_id": "20261130T122844Z",
+    "dedup": "dup_ordinal = 1 (D-07)",
+    "validation_sessions_start_before": "2019-11-08 00:00:00",
+    "sampling_rule": "pmod(xxhash64(user_session), 1000) < T, then smallest (hash, user_session) up to 30000",
+    "modulus": 1000,
+    "threshold_T": 62,
+    "target_sessions": 30000,
+    "eligible_warm_sessions": 477166,
+    "sessions_after_hash_rule": 29833,
+    "sampled_sessions": 29833,
+    "points_total": 138814,
+    "points_validation": 28343,
+    "points_test": 110471,
+    "sessions_validation": 6408,
+    "sessions_test": 23425,
+    "segment_points": {
+      "category_shift": 103564,
+      "same_category": 35218,
+      "purchase_points": 2542
+    },
+    "cold_users": {
+      "sessions_cold": 399441,
+      "points_cold": 1657263,
+      "sessions_warm_eligible": 477166
+    },
+    "leakage_assertion": {
+      "checked_points": 138814,
+      "prefix_events_not_before_t_ref": 0,
+      "prefix_longer_than_position_minus_1": 0,
+      "passed": true
+    },
+    "prefix_rule": "events of the same session strictly earlier in time than the target (same-second events are excluded)",
+    "points_with_trimmed_prefix_same_second_ties": 118,
+    "points_with_empty_prefix": 32,
+    "iceberg_vectorization_enabled": false
+  },
+  "catalog": {
+    "products": 115879,
+    "global_popular_size": 200,
+    "categories_with_lists": 493
+  },
+  "metrics": [
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.0671417986804502,
+      "ci_low": 0.061920006836003565,
+      "ci_high": 0.07154918801894418,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.04439591143066144,
+      "ci_low": 0.04096374586307941,
+      "ci_high": 0.04747622783136197,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.036943866210351756,
+      "ci_low": 0.034163110268255754,
+      "ci_high": 0.03990687910152004,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.09914264545037575,
+      "ci_low": 0.09348407471352899,
+      "ci_high": 0.10569892951151383,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.05466534685796071,
+      "ci_low": 0.05115717156305817,
+      "ci_high": 0.058390582833753625,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.041135475347626495,
+      "ci_low": 0.03806966157449622,
+      "ci_high": 0.04384351009963842,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.14306883533853157,
+      "ci_low": 0.13485921344987026,
+      "ci_high": 0.1514881667601524,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.06577825204504414,
+      "ci_low": 0.06174565987365921,
+      "ci_high": 0.06921674013247171,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "all",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.044188880020523714,
+      "ci_low": 0.040747922172220834,
+      "ci_high": 0.0472577631273645,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.02250172477843231,
+      "ci_low": 0.019223117705863286,
+      "ci_high": 0.025836203852582843,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.01456391147068248,
+      "ci_low": 0.012434034128792813,
+      "ci_high": 0.017231125295650733,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.011967308814944542,
+      "ci_low": 0.010375129077197526,
+      "ci_high": 0.014393587421513917,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.033752587167648465,
+      "ci_low": 0.029676018081131125,
+      "ci_high": 0.03801639567535522,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.01818479585196237,
+      "ci_low": 0.01602435072009775,
+      "ci_high": 0.02053145929286766,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.01345139747066192,
+      "ci_low": 0.011259842966441683,
+      "ci_high": 0.01596434090642341,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.05413150772170037,
+      "ci_low": 0.04927239664394128,
+      "ci_high": 0.060479409521710284,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.023322859324210788,
+      "ci_low": 0.02066098937371707,
+      "ci_high": 0.0258880699733728,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.01485370093793059,
+      "ci_low": 0.012707824569916476,
+      "ci_high": 0.017444474396825026,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.15568421052631579,
+      "ci_low": 0.1446809309019887,
+      "ci_high": 0.1691467467665443,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.10356689829864918,
+      "ci_low": 0.09657041637472479,
+      "ci_high": 0.11271869986483239,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.08648421052631577,
+      "ci_low": 0.07955561448080994,
+      "ci_high": 0.0940757865101108,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.2288421052631579,
+      "ci_low": 0.21274328057548672,
+      "ci_high": 0.24450049355083317,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.1270235597638583,
+      "ci_low": 0.11816348020981547,
+      "ci_high": 0.13568407080740985,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.09604611528822055,
+      "ci_low": 0.08729138377495617,
+      "ci_high": 0.10417768268332979,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.3194736842105263,
+      "ci_low": 0.2978812185893869,
+      "ci_high": 0.33717872773618485,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.14998740625964022,
+      "ci_low": 0.14029328929487903,
+      "ci_high": 0.15942467850017492,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.10237443575245025,
+      "ci_low": 0.09524940590700624,
+      "ci_high": 0.11017162555633973,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.19604612850082373,
+      "ci_low": 0.1647244688394272,
+      "ci_high": 0.2299092598113328,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.13412946618344082,
+      "ci_low": 0.11323683613415604,
+      "ci_high": 0.15825586626559368,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.11372872048325096,
+      "ci_low": 0.08722860405396872,
+      "ci_high": 0.13319324157600562,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.28665568369028005,
+      "ci_low": 0.2540213524086526,
+      "ci_high": 0.32815509316541275,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.16309179924062717,
+      "ci_low": 0.1375199684847482,
+      "ci_high": 0.18888892586019565,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.12548050521691378,
+      "ci_low": 0.1030039672401715,
+      "ci_high": 0.146774015770083,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.35584843492586493,
+      "ci_low": 0.31747492149095063,
+      "ci_high": 0.3997484480732222,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.18087159434964073,
+      "ci_low": 0.15534215845324345,
+      "ci_high": 0.20473167432530728,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.13050483466992868,
+      "ci_low": 0.10775213078158176,
+      "ci_high": 0.15383932653353155,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.0877818156158487,
+      "ci_low": 0.08251230510823038,
+      "ci_high": 0.09378575934540752,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.058336276992959034,
+      "ci_low": 0.053654271240656,
+      "ci_high": 0.06315436502781697,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.048685154476707945,
+      "ci_low": 0.04518125516724402,
+      "ci_high": 0.051913042528441845,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.1265921038704442,
+      "ci_low": 0.12065392501577284,
+      "ci_high": 0.1337992083142339,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.0708530481134188,
+      "ci_low": 0.06640856706018254,
+      "ci_high": 0.07515646451089064,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.05383098987516304,
+      "ci_low": 0.05024606411760403,
+      "ci_high": 0.058104070934268524,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.16716649613661222,
+      "ci_low": 0.15948447357042372,
+      "ci_high": 0.17608255349621962,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.0810961027557465,
+      "ci_low": 0.07668551902899755,
+      "ci_high": 0.08592173336579104,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.05663391345531043,
+      "ci_low": 0.052651277267227105,
+      "ci_high": 0.06032684367715307,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.04234994427638911,
+      "ci_low": 0.03776966088530848,
+      "ci_high": 0.047633267516648585,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.02764127669617196,
+      "ci_low": 0.023879722054114524,
+      "ci_high": 0.03065962165032726,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.02282633692441048,
+      "ci_low": 0.019749862867918355,
+      "ci_high": 0.02568409801614115,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.060075359549965505,
+      "ci_low": 0.053237462468296484,
+      "ci_high": 0.06621268590139522,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.033368433002341366,
+      "ci_low": 0.029268950650887655,
+      "ci_high": 0.03665694937773982,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.025187303777496423,
+      "ci_low": 0.02223278723540675,
+      "ci_high": 0.028187968398091245,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.07578411081038051,
+      "ci_low": 0.06908562326088265,
+      "ci_high": 0.08306161237235964,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.03732145690210435,
+      "ci_low": 0.033059523500682204,
+      "ci_high": 0.04169637673561207,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.0262621258570884,
+      "ci_low": 0.023125956320930872,
+      "ci_high": 0.029566734216311022,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.17789473684210527,
+      "ci_low": 0.16349227564188484,
+      "ci_high": 0.19204416983537187,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.11921900231847049,
+      "ci_low": 0.11001834539146987,
+      "ci_high": 0.12920966990682461,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.09997543859649123,
+      "ci_low": 0.09174196666876243,
+      "ci_high": 0.10971128973182803,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.25852631578947366,
+      "ci_low": 0.2405191438429678,
+      "ci_high": 0.2744024734813133,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.14520279574900116,
+      "ci_low": 0.135587619312701,
+      "ci_high": 0.15489324859315456,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.11064498746867167,
+      "ci_low": 0.10184821018755852,
+      "ci_high": 0.11925845190226995,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.34842105263157896,
+      "ci_low": 0.33278748343456716,
+      "ci_high": 0.36965238710317955,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.1679219608420811,
+      "ci_low": 0.15792853762123532,
+      "ci_high": 0.17724611575952148,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.11687555489881545,
+      "ci_low": 0.10887402938877391,
+      "ci_high": 0.1273798686421722,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.27182866556836904,
+      "ci_low": 0.22418609101801723,
+      "ci_high": 0.3070662451085412,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.184593216927879,
+      "ci_low": 0.15219678609911486,
+      "ci_high": 0.21028293158995343,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.15598572213069742,
+      "ci_low": 0.13034445722814333,
+      "ci_high": 0.17994575699672033,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.34761120263591433,
+      "ci_low": 0.3085586443259711,
+      "ci_high": 0.38201152872184463,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.20911728011497158,
+      "ci_low": 0.18190004982081198,
+      "ci_high": 0.24256137163124117,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.16611882534452552,
+      "ci_low": 0.14348217287559295,
+      "ci_high": 0.1883581785266939,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.41680395387149916,
+      "ci_low": 0.3749387254901961,
+      "ci_high": 0.45695645174273525,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.226735141754638,
+      "ci_low": 0.20174076971872207,
+      "ci_high": 0.25570711769302507,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.17101781800491642,
+      "ci_low": 0.1429665906170095,
+      "ci_high": 0.19288043941270117,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.10485834244787072,
+      "ci_low": 0.09859233037667552,
+      "ci_high": 0.11137314503653403,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.06586405275158978,
+      "ci_low": 0.06128465756172365,
+      "ci_high": 0.07023768719502135,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.0531865598795705,
+      "ci_low": 0.0494958242576399,
+      "ci_high": 0.05698284453333347,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.1873125639487704,
+      "ci_low": 0.18004564338676388,
+      "ci_high": 0.19669671156515553,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.09216889138693411,
+      "ci_low": 0.08725659099652248,
+      "ci_high": 0.09642167894950571,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.06383144350190888,
+      "ci_low": 0.060017685837788874,
+      "ci_high": 0.06725132769598793,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.2924531630384927,
+      "ci_low": 0.2821147935800472,
+      "ci_high": 0.3012109347209577,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.11872187375749423,
+      "ci_low": 0.11392937493521858,
+      "ci_high": 0.12304396560288527,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.07110389609934929,
+      "ci_low": 0.06733657284737089,
+      "ci_high": 0.07531509003721576,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.06713368359603035,
+      "ci_low": 0.06095233466923147,
+      "ci_high": 0.07394418558299462,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.03857963805469384,
+      "ci_low": 0.035169474218310764,
+      "ci_high": 0.04213705832993217,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.029375187956624034,
+      "ci_low": 0.02671936608393796,
+      "ci_high": 0.03250941853383011,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.1493923472907711,
+      "ci_low": 0.1407997655188502,
+      "ci_high": 0.15903032488177327,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.06469915099672484,
+      "ci_low": 0.06053504124271192,
+      "ci_high": 0.06905240491463564,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.03987175988051645,
+      "ci_low": 0.0364572790283059,
+      "ci_high": 0.04368868748443354,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.25558562861540096,
+      "ci_low": 0.24421611825865994,
+      "ci_high": 0.26663595386118194,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.0914885319356917,
+      "ci_low": 0.08659846439788553,
+      "ci_high": 0.09618307229508681,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.047193430379730346,
+      "ci_low": 0.04429543010786521,
+      "ci_high": 0.05077658836909128,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.17968421052631578,
+      "ci_low": 0.16722802814672696,
+      "ci_high": 0.1919857991287688,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.11998197129196979,
+      "ci_low": 0.11130666518114236,
+      "ci_high": 0.13022132356514884,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.10041578947368422,
+      "ci_low": 0.09164428564404296,
+      "ci_high": 0.10833624350314866,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.26252631578947366,
+      "ci_low": 0.24716000656932738,
+      "ci_high": 0.2795658420768103,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.14665439856300924,
+      "ci_low": 0.1370598188229526,
+      "ci_high": 0.15570446606789412,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.11135484544695072,
+      "ci_low": 0.1014127672708602,
+      "ci_high": 0.11981176326558876,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.36557894736842106,
+      "ci_low": 0.350076369388425,
+      "ci_high": 0.3832917079249463,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.17273849059414947,
+      "ci_low": 0.16406258851210598,
+      "ci_high": 0.1844499295384414,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.11852967563143138,
+      "ci_low": 0.11034058902741525,
+      "ci_high": 0.12616097689082428,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.29489291598023065,
+      "ci_low": 0.25967466856314747,
+      "ci_high": 0.33277324906668154,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.19513859948933404,
+      "ci_low": 0.16751510719169582,
+      "ci_high": 0.22469658422151917,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.16252059308072486,
+      "ci_low": 0.13537902010499675,
+      "ci_high": 0.19340040027541555,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.4200988467874794,
+      "ci_low": 0.37996524987893593,
+      "ci_high": 0.47209123765116673,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.23529140564649823,
+      "ci_low": 0.20554159076600217,
+      "ci_high": 0.2633291677685453,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.17889372662848774,
+      "ci_low": 0.15339712793275848,
+      "ci_high": 0.20196294545652754,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.5584843492586491,
+      "ci_low": 0.509018556017224,
+      "ci_high": 0.6000667779632721,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.27079197356291346,
+      "ci_low": 0.2490952422628806,
+      "ci_high": 0.29949377029984886,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.18890447064248841,
+      "ci_low": 0.16874777050717304,
+      "ci_high": 0.20835268213909808,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.029531101153724024,
+      "ci_low": 0.026631408252150254,
+      "ci_high": 0.032654572706975735,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.017487628564050228,
+      "ci_low": 0.015515931124637701,
+      "ci_high": 0.01964800274547238,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.013544202566183302,
+      "ci_low": 0.01202842747061158,
+      "ci_high": 0.014921570621266481,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.05228804290300956,
+      "ci_low": 0.04685982506227061,
+      "ci_high": 0.05635336710614824,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.024788265767476877,
+      "ci_low": 0.022563119815761694,
+      "ci_high": 0.0268073012523675,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.016522038139368696,
+      "ci_low": 0.014905451052583332,
+      "ci_high": 0.01856433811190764,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.07656211410224747,
+      "ci_low": 0.07220118630570908,
+      "ci_high": 0.08118990301020995,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.03080227676329427,
+      "ci_low": 0.028393854541709344,
+      "ci_high": 0.03348286354702411,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.018110276288049416,
+      "ci_low": 0.016588614874398264,
+      "ci_high": 0.01980126315786198,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.01952979886429974,
+      "ci_low": 0.01648834135891931,
+      "ci_high": 0.02270474961391372,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.011524784409043348,
+      "ci_low": 0.009761342222353217,
+      "ci_high": 0.013474358956441106,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.008927276265279767,
+      "ci_low": 0.007226033387760979,
+      "ci_high": 0.010699362774887498,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.03253197473862973,
+      "ci_low": 0.028497313398545224,
+      "ci_high": 0.03651724675726875,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.015578466449368432,
+      "ci_low": 0.013438432920128642,
+      "ci_high": 0.017981892903762724,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.010513482755164016,
+      "ci_low": 0.008975934204831962,
+      "ci_high": 0.012221596474311218,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.0459587114578358,
+      "ci_low": 0.04100773349706181,
+      "ci_high": 0.05148713554470791,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.018910683561249936,
+      "ci_low": 0.01677448144450308,
+      "ci_high": 0.021420259084309137,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.011396637527690046,
+      "ci_low": 0.009860099500855804,
+      "ci_high": 0.01313611867475726,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.04936842105263158,
+      "ci_low": 0.041852811579138095,
+      "ci_high": 0.05704125152784854,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.02931477302855493,
+      "ci_low": 0.024871739466461568,
+      "ci_high": 0.03419557805490584,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.022701754385964914,
+      "ci_low": 0.019801827944042595,
+      "ci_high": 0.02680746172837705,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.09147368421052632,
+      "ci_low": 0.08213088721587641,
+      "ci_high": 0.10111777637853869,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.04305566035180502,
+      "ci_low": 0.03728664451031986,
+      "ci_high": 0.048707134768102664,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.028439849624060147,
+      "ci_low": 0.0252056526562351,
+      "ci_high": 0.03223280156704402,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.13726315789473684,
+      "ci_low": 0.1244774739137065,
+      "ci_high": 0.14873118532476257,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.05438893894288599,
+      "ci_low": 0.04896201780820749,
+      "ci_high": 0.05952740301755996,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.03142660209451801,
+      "ci_low": 0.027616632663855455,
+      "ci_high": 0.03505501378015611,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.11367380560131796,
+      "ci_low": 0.08867480204070788,
+      "ci_high": 0.14457790012556748,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.07336502589178036,
+      "ci_low": 0.05611699388320712,
+      "ci_high": 0.09296439976294055,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.06010433827567271,
+      "ci_low": 0.04337341622479372,
+      "ci_high": 0.07944536004056797,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.19769357495881384,
+      "ci_low": 0.16957532682258897,
+      "ci_high": 0.2319779659634624,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.10039589608974751,
+      "ci_low": 0.08365729736447983,
+      "ci_high": 0.12018413891424291,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.07116968698517298,
+      "ci_low": 0.05441696908654885,
+      "ci_high": 0.09162677871500377,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.24546952224052718,
+      "ci_low": 0.21353528908130462,
+      "ci_high": 0.2853242178369895,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.11218394742963526,
+      "ci_low": 0.09387746121898824,
+      "ci_high": 0.1300434661935418,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.07425104324583312,
+      "ci_low": 0.059483563734823955,
+      "ci_high": 0.09133752687275111,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.13357795575627138,
+      "ci_low": 0.12849269105624186,
+      "ci_high": 0.14001317185026854,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.08625470904185209,
+      "ci_low": 0.08164530036450963,
+      "ci_high": 0.09078796928422707,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.07078232132566536,
+      "ci_low": 0.06682559328631245,
+      "ci_high": 0.0748661768521229,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.20089616483787884,
+      "ci_low": 0.1936397949372207,
+      "ci_high": 0.20988520660035964,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.1081003702765815,
+      "ci_low": 0.10329744680974726,
+      "ci_high": 0.11263432544837912,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.07984084141600989,
+      "ci_low": 0.07590246507857464,
+      "ci_high": 0.08407363623482834,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.28476166954803656,
+      "ci_low": 0.2752037078768926,
+      "ci_high": 0.2934129791691285,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.12916121480028067,
+      "ci_low": 0.12430909955008636,
+      "ci_high": 0.13449914173615798,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.08554703689949705,
+      "ci_low": 0.08165416956359758,
+      "ci_high": 0.08978760616314528,
+      "n_points": 28343,
+      "n_sessions": 6408
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.1389906065913071,
+      "ci_low": 0.13186576056984933,
+      "ci_high": 0.14753896424859173,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.09110820670558835,
+      "ci_low": 0.08506762145528457,
+      "ci_high": 0.09621700960930579,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.07544711563976012,
+      "ci_low": 0.06997779796732939,
+      "ci_high": 0.08046436763277351,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.2041606962797856,
+      "ci_low": 0.19573417302722548,
+      "ci_high": 0.21392875482589294,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.1121439774092478,
+      "ci_low": 0.10615517997445847,
+      "ci_high": 0.11733217257296859,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.08410445039166581,
+      "ci_low": 0.07869225173908809,
+      "ci_high": 0.08928252499292415,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.2841373454333174,
+      "ci_low": 0.273821168799709,
+      "ci_high": 0.2956275219298757,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.1322411055677459,
+      "ci_low": 0.12698007841087489,
+      "ci_high": 0.1371982031767644,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.0895558700799074,
+      "ci_low": 0.08475438998042181,
+      "ci_high": 0.09447794753121568,
+      "n_points": 18843,
+      "n_sessions": 4301
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.12284210526315789,
+      "ci_low": 0.11178215395105677,
+      "ci_high": 0.13417714806655856,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.07662792414945396,
+      "ci_low": 0.07035718950677333,
+      "ci_high": 0.08384843990163134,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.061529824561403504,
+      "ci_low": 0.05438279156086895,
+      "ci_high": 0.06710961339943611,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.19442105263157894,
+      "ci_low": 0.18227181646221946,
+      "ci_high": 0.21043249260840494,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.10007998193965191,
+      "ci_low": 0.09336556805529835,
+      "ci_high": 0.10799733998581967,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.07138408521303256,
+      "ci_low": 0.06544711209623598,
+      "ci_high": 0.07695315676853051,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.286,
+      "ci_low": 0.269806662275773,
+      "ci_high": 0.3016060452895776,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.12305233251277045,
+      "ci_low": 0.11434105416434795,
+      "ci_high": 0.1321771276579717,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.07759562178176321,
+      "ci_low": 0.0713254728553592,
+      "ci_high": 0.08433351939580605,
+      "n_points": 9500,
+      "n_sessions": 2316
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "HitRate",
+      "value": 0.2883031301482702,
+      "ci_low": 0.2553408797860933,
+      "ci_high": 0.3317290393622631,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "NDCG",
+      "value": 0.2020825264294566,
+      "ci_low": 0.17412615084465236,
+      "ci_high": 0.23259686244682776,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 5,
+      "metric": "MRR",
+      "value": 0.17377814387699067,
+      "ci_low": 0.14647102387115327,
+      "ci_high": 0.20298546107184595,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "HitRate",
+      "value": 0.41680395387149916,
+      "ci_low": 0.3799018746806336,
+      "ci_high": 0.4625937308433313,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "NDCG",
+      "value": 0.24477700035831962,
+      "ci_low": 0.2164320252682216,
+      "ci_high": 0.2679739685683406,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 10,
+      "metric": "MRR",
+      "value": 0.19206022332051986,
+      "ci_low": 0.1669378940252176,
+      "ci_high": 0.21873916794491816,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "HitRate",
+      "value": 0.5107084019769358,
+      "ci_low": 0.4698298054919909,
+      "ci_high": 0.5524865576388346,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "NDCG",
+      "value": 0.26813296363213895,
+      "ci_low": 0.2430739144518493,
+      "ci_high": 0.2966698339636171,
+      "n_points": 607,
+      "n_sessions": 537
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "k": 20,
+      "metric": "MRR",
+      "value": 0.19826395902967736,
+      "ci_low": 0.1721856255193364,
+      "ci_high": 0.22582280683992156,
+      "n_points": 607,
+      "n_sessions": 537
+    }
+  ],
+  "candidate_pool_ceiling": [
+    {
+      "system": "als",
+      "segment": "all",
+      "n_points": 28343,
+      "in_pool_share": 0.20932858201319549
+    },
+    {
+      "system": "als",
+      "segment": "category_shift",
+      "n_points": 18843,
+      "in_pool_share": 0.0882025155230059
+    },
+    {
+      "system": "als",
+      "segment": "same_category",
+      "n_points": 9500,
+      "in_pool_share": 0.4495789473684211
+    },
+    {
+      "system": "als",
+      "segment": "purchase_points",
+      "n_points": 607,
+      "in_pool_share": 0.46787479406919275
+    },
+    {
+      "system": "als_session",
+      "segment": "all",
+      "n_points": 28343,
+      "in_pool_share": 0.20932858201319549
+    },
+    {
+      "system": "als_session",
+      "segment": "category_shift",
+      "n_points": 18843,
+      "in_pool_share": 0.0882025155230059
+    },
+    {
+      "system": "als_session",
+      "segment": "same_category",
+      "n_points": 9500,
+      "in_pool_share": 0.4495789473684211
+    },
+    {
+      "system": "als_session",
+      "segment": "purchase_points",
+      "n_points": 607,
+      "in_pool_share": 0.46787479406919275
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "all",
+      "n_points": 28343,
+      "in_pool_share": 0.39477119570969904
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "category_shift",
+      "n_points": 18843,
+      "in_pool_share": 0.33821578304940825
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "same_category",
+      "n_points": 9500,
+      "in_pool_share": 0.5069473684210526
+    },
+    {
+      "system": "als_session_expansion",
+      "segment": "purchase_points",
+      "n_points": 607,
+      "in_pool_share": 0.6721581548599671
+    },
+    {
+      "system": "popularity",
+      "segment": "all",
+      "n_points": 28343,
+      "in_pool_share": 0.23053311223229722
+    },
+    {
+      "system": "popularity",
+      "segment": "category_shift",
+      "n_points": 18843,
+      "in_pool_share": 0.1561322507031789
+    },
+    {
+      "system": "popularity",
+      "segment": "same_category",
+      "n_points": 9500,
+      "in_pool_share": 0.3781052631578947
+    },
+    {
+      "system": "popularity",
+      "segment": "purchase_points",
+      "n_points": 607,
+      "in_pool_share": 0.47775947281713343
+    },
+    {
+      "system": "popularity_session",
+      "segment": "all",
+      "n_points": 28343,
+      "in_pool_share": 0.41114208093709204
+    },
+    {
+      "system": "popularity_session",
+      "segment": "category_shift",
+      "n_points": 18843,
+      "in_pool_share": 0.37239293106193283
+    },
+    {
+      "system": "popularity_session",
+      "segment": "same_category",
+      "n_points": 9500,
+      "in_pool_share": 0.488
+    },
+    {
+      "system": "popularity_session",
+      "segment": "purchase_points",
+      "n_points": 607,
+      "in_pool_share": 0.6688632619439868
+    }
+  ],
+  "coverage": {
+    "als": {
+      "distinct_items": 992,
+      "catalog_size": 115879,
+      "coverage": 0.008560653785414096
+    },
+    "als_session": {
+      "distinct_items": 1305,
+      "catalog_size": 115879,
+      "coverage": 0.011261747167303826
+    },
+    "als_session_expansion": {
+      "distinct_items": 3068,
+      "catalog_size": 115879,
+      "coverage": 0.026475892957308917
+    },
+    "popularity": {
+      "distinct_items": 10,
+      "catalog_size": 115879,
+      "coverage": 8.629691315941629e-05
+    },
+    "popularity_session": {
+      "distinct_items": 3498,
+      "catalog_size": 115879,
+      "coverage": 0.030186660223163818
+    }
+  },
+  "cold_users": {
+    "sessions_cold": 399441,
+    "points_cold_all_sessions": 1657263,
+    "sessions_warm_eligible": 477166,
+    "share_cold_sessions": 0.45566713475936194,
+    "note": "coverage statistics only: no metrics for cold users (no October candidates); population counts before sampling"
+  },
+  "routes": {
+    "als": {
+      "known_user": 28343
+    },
+    "als_session": {
+      "known_user": 28343
+    },
+    "als_session_expansion": {
+      "known_user": 28343
+    },
+    "popularity": {
+      "global_popular": 28343
+    },
+    "popularity_session": {
+      "session_only": 28343
+    }
+  },
+  "runtime_seconds": {
+    "guards": 6.5,
+    "points": 36.3,
+    "catalog": 1.9,
+    "scoring": 58.6,
+    "metrics": 2.1
+  },
+  "runtime_seconds_total": 105.5,
+  "iceberg_vectorization_enabled": false,
+  "container_mem_available_mb": 4943,
+  "created_at": "2026-12-01T06:42:20.760519+00:00",
+  "note_cold_users": "cold users = November S10 sessions (>= 2 events) of users without ALS candidates; counts only"
+}

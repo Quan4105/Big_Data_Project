@@ -1,0 +1,1009 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during seed-cassandra --gold-run-id 20261130T085535Z --als-run-id 20261130T122844Z --only category_popularity (every 30s after 15s)
+
+## 2026-11-30T16:12:38.404417+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   161.84%   609.1MiB / 9.715GiB   6.12%
+adaptive-recommender-cassandra       5.91%     2.125GiB / 9.715GiB   21.88%
+codebase-datanode-1                  29.22%    246.6MiB / 9.715GiB   2.48%
+adaptive-recommender-kafka           3.50%     348.3MiB / 9.715GiB   3.50%
+codebase-namenode-1                  8.78%     364.9MiB / 9.715GiB   3.67%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:13:10.247401+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.45%     1.071GiB / 9.715GiB   11.03%
+adaptive-recommender-cassandra       2.41%     2.137GiB / 9.715GiB   22.00%
+codebase-datanode-1                  0.16%     249.2MiB / 9.715GiB   2.51%
+adaptive-recommender-kafka           1.83%     349.3MiB / 9.715GiB   3.51%
+codebase-namenode-1                  4.18%     368.3MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:13:42.402726+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.61%     1.071GiB / 9.715GiB   11.02%
+adaptive-recommender-cassandra       2.12%     2.133GiB / 9.715GiB   21.96%
+codebase-datanode-1                  0.13%     249.3MiB / 9.715GiB   2.51%
+adaptive-recommender-kafka           1.46%     348.5MiB / 9.715GiB   3.50%
+codebase-namenode-1                  0.34%     368MiB / 9.715GiB     3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:14:14.500272+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.61%     1.068GiB / 9.715GiB   11.00%
+adaptive-recommender-cassandra       1.84%     2.133GiB / 9.715GiB   21.96%
+codebase-datanode-1                  0.11%     250.1MiB / 9.715GiB   2.51%
+adaptive-recommender-kafka           1.75%     349.1MiB / 9.715GiB   3.51%
+codebase-namenode-1                  0.15%     368.2MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:14:46.642836+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.18%     1.068GiB / 9.715GiB   11.00%
+adaptive-recommender-cassandra       68.46%    2.141GiB / 9.715GiB   22.04%
+codebase-datanode-1                  0.22%     249.7MiB / 9.715GiB   2.51%
+adaptive-recommender-kafka           2.47%     350.2MiB / 9.715GiB   3.52%
+codebase-namenode-1                  0.36%     367.9MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:15:18.764990+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.38%     1.07GiB / 9.715GiB    11.01%
+adaptive-recommender-cassandra       51.89%    2.144GiB / 9.715GiB   22.07%
+codebase-datanode-1                  0.11%     250.3MiB / 9.715GiB   2.52%
+adaptive-recommender-kafka           0.93%     350.4MiB / 9.715GiB   3.52%
+codebase-namenode-1                  0.13%     368.1MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:15:50.344356+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.45%     1.07GiB / 9.715GiB    11.01%
+adaptive-recommender-cassandra       45.09%    2.145GiB / 9.715GiB   22.08%
+codebase-datanode-1                  0.29%     250.5MiB / 9.715GiB   2.52%
+adaptive-recommender-kafka           1.95%     350MiB / 9.715GiB     3.52%
+codebase-namenode-1                  0.25%     368MiB / 9.715GiB     3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:16:22.459989+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.56%     1.071GiB / 9.715GiB   11.02%
+adaptive-recommender-cassandra       1.58%     2.145GiB / 9.715GiB   22.07%
+codebase-datanode-1                  0.11%     250.3MiB / 9.715GiB   2.52%
+adaptive-recommender-kafka           2.46%     350.1MiB / 9.715GiB   3.52%
+codebase-namenode-1                  4.66%     368.7MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:16:54.596884+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.30%     1.072GiB / 9.715GiB   11.03%
+adaptive-recommender-cassandra       2.85%     2.145GiB / 9.715GiB   22.08%
+codebase-datanode-1                  0.19%     251MiB / 9.715GiB     2.52%
+adaptive-recommender-kafka           2.16%     350.8MiB / 9.715GiB   3.53%
+codebase-namenode-1                  0.17%     368.2MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:17:26.718224+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.41%     1.073GiB / 9.715GiB   11.04%
+adaptive-recommender-cassandra       2.11%     2.138GiB / 9.715GiB   22.00%
+codebase-datanode-1                  0.46%     250.8MiB / 9.715GiB   2.52%
+adaptive-recommender-kafka           58.79%    352.7MiB / 9.715GiB   3.55%
+codebase-namenode-1                  0.29%     367.9MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:17:58.911849+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.79%     1.079GiB / 9.715GiB   11.11%
+adaptive-recommender-cassandra       2.65%     2.138GiB / 9.715GiB   22.01%
+codebase-datanode-1                  0.60%     251MiB / 9.715GiB     2.52%
+adaptive-recommender-kafka           48.63%    352.1MiB / 9.715GiB   3.54%
+codebase-namenode-1                  0.14%     368.4MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:18:30.500334+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.33%     1.08GiB / 9.715GiB    11.12%
+adaptive-recommender-cassandra       1.63%     2.131GiB / 9.715GiB   21.94%
+codebase-datanode-1                  6.13%     252.1MiB / 9.715GiB   2.53%
+adaptive-recommender-kafka           175.88%   412.7MiB / 9.715GiB   4.15%
+codebase-namenode-1                  0.15%     368.2MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:19:02.637167+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.54%     1.08GiB / 9.715GiB    11.12%
+adaptive-recommender-cassandra       2.85%     2.137GiB / 9.715GiB   22.00%
+codebase-datanode-1                  0.29%     252.1MiB / 9.715GiB   2.53%
+adaptive-recommender-kafka           178.14%   420.6MiB / 9.715GiB   4.23%
+codebase-namenode-1                  4.43%     368.4MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:19:34.738674+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.48%     1.081GiB / 9.715GiB   11.13%
+adaptive-recommender-cassandra       1.49%     2.137GiB / 9.715GiB   22.00%
+codebase-datanode-1                  0.09%     252.1MiB / 9.715GiB   2.53%
+adaptive-recommender-kafka           154.52%   421.3MiB / 9.715GiB   4.23%
+codebase-namenode-1                  0.14%     368.4MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:20:06.917641+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.40%     1.082GiB / 9.715GiB   11.14%
+adaptive-recommender-cassandra       2.26%     2.128GiB / 9.715GiB   21.90%
+codebase-datanode-1                  0.15%     252.3MiB / 9.715GiB   2.54%
+adaptive-recommender-kafka           139.92%   363.7MiB / 9.715GiB   3.66%
+codebase-namenode-1                  0.27%     368.9MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:20:39.118516+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.67%     1.083GiB / 9.715GiB   11.15%
+adaptive-recommender-cassandra       1.73%     2.127GiB / 9.715GiB   21.89%
+codebase-datanode-1                  0.27%     252.8MiB / 9.715GiB   2.54%
+adaptive-recommender-kafka           57.93%    358.1MiB / 9.715GiB   3.60%
+codebase-namenode-1                  0.25%     368.9MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:21:10.858682+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.50%     1.083GiB / 9.715GiB   11.15%
+adaptive-recommender-cassandra       2.80%     2.127GiB / 9.715GiB   21.89%
+codebase-datanode-1                  1.14%     253MiB / 9.715GiB     2.54%
+adaptive-recommender-kafka           122.04%   358MiB / 9.715GiB     3.60%
+codebase-namenode-1                  0.73%     368.9MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:21:43.013513+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.00%     1.084GiB / 9.715GiB   11.16%
+adaptive-recommender-cassandra       1.78%     2.127GiB / 9.715GiB   21.90%
+codebase-datanode-1                  0.16%     253.8MiB / 9.715GiB   2.55%
+adaptive-recommender-kafka           53.06%    358.9MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.35%     368.7MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:22:15.227146+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.86%     1.085GiB / 9.715GiB   11.17%
+adaptive-recommender-cassandra       4.52%     2.127GiB / 9.715GiB   21.90%
+codebase-datanode-1                  0.38%     254MiB / 9.715GiB     2.55%
+adaptive-recommender-kafka           169.70%   425.2MiB / 9.715GiB   4.27%
+codebase-namenode-1                  0.41%     368.5MiB / 9.715GiB   3.70%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:22:47.353725+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.65%     1.088GiB / 9.715GiB   11.20%
+adaptive-recommender-cassandra       3.10%     2.125GiB / 9.715GiB   21.87%
+codebase-datanode-1                  0.09%     254.5MiB / 9.715GiB   2.56%
+adaptive-recommender-kafka           2.57%     359.3MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.33%     368.9MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:23:19.530435+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.76%     1.09GiB / 9.715GiB    11.22%
+adaptive-recommender-cassandra       3.30%     2.125GiB / 9.715GiB   21.87%
+codebase-datanode-1                  0.24%     255.2MiB / 9.715GiB   2.57%
+adaptive-recommender-kafka           51.61%    359.2MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.40%     368.7MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:23:50.801090+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.79%     1.09GiB / 9.715GiB    11.22%
+adaptive-recommender-cassandra       4.38%     2.13GiB / 9.715GiB    21.93%
+codebase-datanode-1                  0.52%     256.3MiB / 9.715GiB   2.58%
+adaptive-recommender-kafka           2.88%     359.1MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.52%     369.5MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:24:22.914251+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.46%     1.091GiB / 9.715GiB   11.23%
+adaptive-recommender-cassandra       30.69%    2.151GiB / 9.715GiB   22.14%
+codebase-datanode-1                  0.10%     256.5MiB / 9.715GiB   2.58%
+adaptive-recommender-kafka           2.00%     358.5MiB / 9.715GiB   3.60%
+codebase-namenode-1                  0.24%     369.2MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:24:55.057633+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.80%     1.091GiB / 9.715GiB   11.23%
+adaptive-recommender-cassandra       2.10%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.14%     257.7MiB / 9.715GiB   2.59%
+adaptive-recommender-kafka           1.01%     358.8MiB / 9.715GiB   3.61%
+codebase-namenode-1                  4.32%     369.2MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:25:27.209043+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.49%     1.092GiB / 9.715GiB   11.24%
+adaptive-recommender-cassandra       2.45%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.15%     257.8MiB / 9.715GiB   2.59%
+adaptive-recommender-kafka           30.64%    358.5MiB / 9.715GiB   3.60%
+codebase-namenode-1                  0.24%     369MiB / 9.715GiB     3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:25:59.356712+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.80%     1.093GiB / 9.715GiB   11.25%
+adaptive-recommender-cassandra       4.89%     2.126GiB / 9.715GiB   21.89%
+codebase-datanode-1                  1.51%     258.5MiB / 9.715GiB   2.60%
+adaptive-recommender-kafka           2.68%     358.5MiB / 9.715GiB   3.60%
+codebase-namenode-1                  0.61%     369.4MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:26:31.017410+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.60%     1.094GiB / 9.715GiB   11.26%
+adaptive-recommender-cassandra       3.15%     2.126GiB / 9.715GiB   21.89%
+codebase-datanode-1                  0.24%     258.7MiB / 9.715GiB   2.60%
+adaptive-recommender-kafka           2.23%     359.4MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.45%     369.5MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:27:03.232562+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.64%     1.095GiB / 9.715GiB   11.27%
+adaptive-recommender-cassandra       4.15%     2.127GiB / 9.715GiB   21.89%
+codebase-datanode-1                  0.20%     259MiB / 9.715GiB     2.60%
+adaptive-recommender-kafka           2.07%     358.8MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.61%     369.3MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:27:35.396379+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.73%     1.095GiB / 9.715GiB   11.28%
+adaptive-recommender-cassandra       2.61%     2.124GiB / 9.715GiB   21.86%
+codebase-datanode-1                  6.09%     259.6MiB / 9.715GiB   2.61%
+adaptive-recommender-kafka           1.51%     359.3MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.41%     369.1MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:28:07.588691+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.74%     1.099GiB / 9.715GiB   11.31%
+adaptive-recommender-cassandra       4.59%     2.124GiB / 9.715GiB   21.87%
+codebase-datanode-1                  0.24%     260.2MiB / 9.715GiB   2.62%
+adaptive-recommender-kafka           3.67%     359MiB / 9.715GiB     3.61%
+codebase-namenode-1                  0.50%     369.4MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:28:39.765889+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.69%     1.099GiB / 9.715GiB   11.31%
+adaptive-recommender-cassandra       4.06%     2.125GiB / 9.715GiB   21.87%
+codebase-datanode-1                  0.31%     260.6MiB / 9.715GiB   2.62%
+adaptive-recommender-kafka           1.99%     359.5MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.49%     370.2MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:29:11.178702+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.64%     1.1GiB / 9.715GiB     11.32%
+adaptive-recommender-cassandra       3.71%     2.124GiB / 9.715GiB   21.87%
+codebase-datanode-1                  0.54%     261.3MiB / 9.715GiB   2.63%
+adaptive-recommender-kafka           2.04%     360.2MiB / 9.715GiB   3.62%
+codebase-namenode-1                  0.48%     369.5MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:29:43.400232+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.70%     1.101GiB / 9.715GiB   11.33%
+adaptive-recommender-cassandra       4.42%     2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.23%     261.2MiB / 9.715GiB   2.63%
+adaptive-recommender-kafka           2.22%     359.5MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.28%     369.7MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:30:15.541181+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.03%     1.102GiB / 9.715GiB   11.34%
+adaptive-recommender-cassandra       2.74%     2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.37%     261.7MiB / 9.715GiB   2.63%
+adaptive-recommender-kafka           1.48%     359.6MiB / 9.715GiB   3.61%
+codebase-namenode-1                  0.61%     369.5MiB / 9.715GiB   3.71%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:30:47.711608+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.49%     1.102GiB / 9.715GiB   11.35%
+adaptive-recommender-cassandra       3.31%     2.133GiB / 9.715GiB   21.96%
+codebase-datanode-1                  0.77%     262.2MiB / 9.715GiB   2.64%
+adaptive-recommender-kafka           1.86%     359.7MiB / 9.715GiB   3.62%
+codebase-namenode-1                  0.33%     369.7MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:31:19.880675+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.47%     1.103GiB / 9.715GiB   11.35%
+adaptive-recommender-cassandra       2.57%     2.133GiB / 9.715GiB   21.96%
+codebase-datanode-1                  0.34%     262.8MiB / 9.715GiB   2.64%
+adaptive-recommender-kafka           1.38%     359.8MiB / 9.715GiB   3.62%
+codebase-namenode-1                  0.27%     370.2MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:31:51.320778+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.53%     1.104GiB / 9.715GiB   11.36%
+adaptive-recommender-cassandra       3.37%     2.133GiB / 9.715GiB   21.96%
+codebase-datanode-1                  0.19%     263.2MiB / 9.715GiB   2.65%
+adaptive-recommender-kafka           1.82%     359.7MiB / 9.715GiB   3.62%
+codebase-namenode-1                  0.34%     370MiB / 9.715GiB     3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:32:23.490960+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.63%     1.104GiB / 9.715GiB   11.37%
+adaptive-recommender-cassandra       3.18%     2.145GiB / 9.715GiB   22.08%
+codebase-datanode-1                  0.38%     262.9MiB / 9.715GiB   2.64%
+adaptive-recommender-kafka           2.05%     359.7MiB / 9.715GiB   3.62%
+codebase-namenode-1                  0.33%     369.7MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:32:55.678671+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   2.87%     1.108GiB / 9.715GiB   11.41%
+adaptive-recommender-cassandra       24.97%    2.167GiB / 9.715GiB   22.31%
+codebase-datanode-1                  0.29%     263.2MiB / 9.715GiB   2.65%
+adaptive-recommender-kafka           1.58%     359.8MiB / 9.715GiB   3.62%
+codebase-namenode-1                  0.36%     370MiB / 9.715GiB     3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:33:27.854576+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.44%     1.108GiB / 9.715GiB   11.41%
+adaptive-recommender-cassandra       45.60%    2.146GiB / 9.715GiB   22.09%
+codebase-datanode-1                  0.36%     264.2MiB / 9.715GiB   2.66%
+adaptive-recommender-kafka           1.30%     359.9MiB / 9.715GiB   3.62%
+codebase-namenode-1                  0.36%     370MiB / 9.715GiB     3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:34:00.067631+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.55%     1.109GiB / 9.715GiB   11.42%
+adaptive-recommender-cassandra       3.36%     2.145GiB / 9.715GiB   22.08%
+codebase-datanode-1                  0.17%     264MiB / 9.715GiB     2.65%
+adaptive-recommender-kafka           1.62%     361.5MiB / 9.715GiB   3.63%
+codebase-namenode-1                  4.21%     370MiB / 9.715GiB     3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:34:31.493269+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.78%     1.11GiB / 9.715GiB    11.42%
+adaptive-recommender-cassandra       4.74%     2.146GiB / 9.715GiB   22.09%
+codebase-datanode-1                  0.32%     264.9MiB / 9.715GiB   2.66%
+adaptive-recommender-kafka           2.42%     363.1MiB / 9.715GiB   3.65%
+codebase-namenode-1                  0.48%     369.7MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:35:03.633354+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.50%     1.111GiB / 9.715GiB   11.43%
+adaptive-recommender-cassandra       4.61%     2.127GiB / 9.715GiB   21.89%
+codebase-datanode-1                  0.21%     264.8MiB / 9.715GiB   2.66%
+adaptive-recommender-kafka           1.72%     364.6MiB / 9.715GiB   3.66%
+codebase-namenode-1                  0.47%     370.1MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:35:35.797913+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.08%     1.111GiB / 9.715GiB   11.44%
+adaptive-recommender-cassandra       4.11%     2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.49%     265.5MiB / 9.715GiB   2.67%
+adaptive-recommender-kafka           2.92%     366.5MiB / 9.715GiB   3.68%
+codebase-namenode-1                  0.35%     370MiB / 9.715GiB     3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:36:07.921462+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.78%     1.112GiB / 9.715GiB   11.44%
+adaptive-recommender-cassandra       4.28%     2.119GiB / 9.715GiB   21.81%
+codebase-datanode-1                  0.32%     266.2MiB / 9.715GiB   2.68%
+adaptive-recommender-kafka           21.75%    372MiB / 9.715GiB     3.74%
+codebase-namenode-1                  0.38%     370MiB / 9.715GiB     3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:36:40.118276+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.54%     1.113GiB / 9.715GiB   11.45%
+adaptive-recommender-cassandra       2.85%     2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  5.16%     266.9MiB / 9.715GiB   2.68%
+adaptive-recommender-kafka           37.09%    387.1MiB / 9.715GiB   3.89%
+codebase-namenode-1                  0.20%     370.1MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:37:11.638306+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.76%     1.113GiB / 9.715GiB   11.46%
+adaptive-recommender-cassandra       4.26%     2.132GiB / 9.715GiB   21.94%
+codebase-datanode-1                  0.51%     266.9MiB / 9.715GiB   2.68%
+adaptive-recommender-kafka           13.33%    375.6MiB / 9.715GiB   3.78%
+codebase-namenode-1                  0.47%     370.4MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:37:43.829642+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.61%     1.114GiB / 9.715GiB   11.47%
+adaptive-recommender-cassandra       3.37%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.20%     266.9MiB / 9.715GiB   2.68%
+adaptive-recommender-kafka           47.31%    395.6MiB / 9.715GiB   3.98%
+codebase-namenode-1                  0.33%     370.1MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:38:16.016011+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.53%     1.117GiB / 9.715GiB   11.50%
+adaptive-recommender-cassandra       4.55%     2.117GiB / 9.715GiB   21.79%
+codebase-datanode-1                  0.15%     267.7MiB / 9.715GiB   2.69%
+adaptive-recommender-kafka           42.24%    399.5MiB / 9.715GiB   4.02%
+codebase-namenode-1                  0.33%     370.4MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:38:48.212267+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.40%     1.118GiB / 9.715GiB   11.51%
+adaptive-recommender-cassandra       2.19%     2.117GiB / 9.715GiB   21.79%
+codebase-datanode-1                  0.12%     268.1MiB / 9.715GiB   2.69%
+adaptive-recommender-kafka           132.25%   429.1MiB / 9.715GiB   4.31%
+codebase-namenode-1                  0.56%     370.1MiB / 9.715GiB   3.72%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:39:20.406474+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.24%     1.119GiB / 9.715GiB   11.51%
+adaptive-recommender-cassandra       4.17%     2.117GiB / 9.715GiB   21.79%
+codebase-datanode-1                  0.19%     268.3MiB / 9.715GiB   2.70%
+adaptive-recommender-kafka           171.65%   442.5MiB / 9.715GiB   4.45%
+codebase-namenode-1                  0.18%     371.1MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:39:51.807051+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.40%     1.118GiB / 9.715GiB   11.51%
+adaptive-recommender-cassandra       2.18%     2.117GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.31%     268.6MiB / 9.715GiB   2.70%
+adaptive-recommender-kafka           119.84%   429.1MiB / 9.715GiB   4.31%
+codebase-namenode-1                  4.05%     371MiB / 9.715GiB     3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:40:23.970992+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.25%     1.12GiB / 9.715GiB    11.53%
+adaptive-recommender-cassandra       4.52%     2.116GiB / 9.715GiB   21.78%
+codebase-datanode-1                  0.09%     269.3MiB / 9.715GiB   2.71%
+adaptive-recommender-kafka           166.36%   445.7MiB / 9.715GiB   4.48%
+codebase-namenode-1                  0.42%     371.6MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:40:56.114254+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.79%     1.121GiB / 9.715GiB   11.54%
+adaptive-recommender-cassandra       3.93%     2.116GiB / 9.715GiB   21.78%
+codebase-datanode-1                  0.55%     269.8MiB / 9.715GiB   2.71%
+adaptive-recommender-kafka           156.38%   448.7MiB / 9.715GiB   4.51%
+codebase-namenode-1                  0.70%     371MiB / 9.715GiB     3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:41:28.273945+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.37%     1.121GiB / 9.715GiB   11.54%
+adaptive-recommender-cassandra       2.51%     2.116GiB / 9.715GiB   21.78%
+codebase-datanode-1                  0.18%     271.7MiB / 9.715GiB   2.73%
+adaptive-recommender-kafka           83.59%    386.7MiB / 9.715GiB   3.89%
+codebase-namenode-1                  0.22%     371.3MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:42:00.437537+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.41%     1.122GiB / 9.715GiB   11.55%
+adaptive-recommender-cassandra       48.29%    2.126GiB / 9.715GiB   21.89%
+codebase-datanode-1                  0.12%     271.7MiB / 9.715GiB   2.73%
+adaptive-recommender-kafka           37.08%    388.8MiB / 9.715GiB   3.91%
+codebase-namenode-1                  0.21%     371.6MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:42:32.006025+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   31.13%    877.9MiB / 9.715GiB   8.82%
+adaptive-recommender-cassandra       42.39%    2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  5.25%     272.2MiB / 9.715GiB   2.74%
+adaptive-recommender-kafka           109.93%   390.5MiB / 9.715GiB   3.93%
+codebase-namenode-1                  0.23%     371.2MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:43:04.151525+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.43%     877.1MiB / 9.715GiB   8.82%
+adaptive-recommender-cassandra       3.04%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.17%     273.1MiB / 9.715GiB   2.75%
+adaptive-recommender-kafka           47.99%    392.9MiB / 9.715GiB   3.95%
+codebase-namenode-1                  3.78%     371.6MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:43:36.291604+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.36%     874.2MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       4.49%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.31%     273.2MiB / 9.715GiB   2.75%
+adaptive-recommender-kafka           4.88%     394.2MiB / 9.715GiB   3.96%
+codebase-namenode-1                  0.44%     371.4MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:44:08.460855+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.38%     873.6MiB / 9.715GiB   8.78%
+adaptive-recommender-cassandra       3.50%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.51%     273.4MiB / 9.715GiB   2.75%
+adaptive-recommender-kafka           3.94%     396.1MiB / 9.715GiB   3.98%
+codebase-namenode-1                  0.44%     371.3MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:44:40.624484+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.64%     873.9MiB / 9.715GiB   8.78%
+adaptive-recommender-cassandra       2.26%     2.119GiB / 9.715GiB   21.81%
+codebase-datanode-1                  0.23%     273.9MiB / 9.715GiB   2.75%
+adaptive-recommender-kafka           4.63%     399.4MiB / 9.715GiB   4.01%
+codebase-namenode-1                  0.40%     371.3MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:45:12.138690+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.01%     873.9MiB / 9.715GiB   8.78%
+adaptive-recommender-cassandra       2.60%     2.135GiB / 9.715GiB   21.98%
+codebase-datanode-1                  0.20%     274.1MiB / 9.715GiB   2.76%
+adaptive-recommender-kafka           2.61%     399.5MiB / 9.715GiB   4.02%
+codebase-namenode-1                  0.21%     371.4MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:45:44.259139+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.64%     873.7MiB / 9.715GiB   8.78%
+adaptive-recommender-cassandra       3.75%     2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.42%     274.5MiB / 9.715GiB   2.76%
+adaptive-recommender-kafka           2.10%     403.4MiB / 9.715GiB   4.06%
+codebase-namenode-1                  0.18%     371.6MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:46:16.395965+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.67%     873.7MiB / 9.715GiB   8.78%
+adaptive-recommender-cassandra       3.63%     2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.33%     274.4MiB / 9.715GiB   2.76%
+adaptive-recommender-kafka           2.26%     403.8MiB / 9.715GiB   4.06%
+codebase-namenode-1                  0.42%     371.6MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:46:48.520610+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.73%     874.2MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       3.93%     2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.32%     275MiB / 9.715GiB     2.76%
+adaptive-recommender-kafka           2.06%     405.4MiB / 9.715GiB   4.07%
+codebase-namenode-1                  0.45%     371.4MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:47:20.673620+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.60%     874MiB / 9.715GiB     8.79%
+adaptive-recommender-cassandra       3.70%     2.117GiB / 9.715GiB   21.79%
+codebase-datanode-1                  1.66%     275.5MiB / 9.715GiB   2.77%
+adaptive-recommender-kafka           1.78%     406.9MiB / 9.715GiB   4.09%
+codebase-namenode-1                  0.29%     371.5MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:47:52.336250+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.49%     874.3MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       2.47%     2.117GiB / 9.715GiB   21.79%
+codebase-datanode-1                  0.16%     275.8MiB / 9.715GiB   2.77%
+adaptive-recommender-kafka           1.64%     409.2MiB / 9.715GiB   4.11%
+codebase-namenode-1                  0.22%     371.4MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:48:24.493708+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.72%     874.6MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       3.98%     2.117GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.65%     276.4MiB / 9.715GiB   2.78%
+adaptive-recommender-kafka           2.02%     410.5MiB / 9.715GiB   4.13%
+codebase-namenode-1                  0.42%     371.8MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:48:56.655557+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.79%     874.6MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       2.74%     2.117GiB / 9.715GiB   21.79%
+codebase-datanode-1                  0.45%     283.8MiB / 9.715GiB   2.85%
+adaptive-recommender-kafka           1.64%     413.9MiB / 9.715GiB   4.16%
+codebase-namenode-1                  4.27%     371.8MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:49:28.853770+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.58%     874.6MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       4.06%     2.117GiB / 9.715GiB   21.79%
+codebase-datanode-1                  0.25%     283.1MiB / 9.715GiB   2.85%
+adaptive-recommender-kafka           2.22%     414.5MiB / 9.715GiB   4.17%
+codebase-namenode-1                  0.29%     371.7MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:50:01.047010+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.71%     873.9MiB / 9.715GiB   8.78%
+adaptive-recommender-cassandra       16.78%    2.128GiB / 9.715GiB   21.90%
+codebase-datanode-1                  0.19%     283.7MiB / 9.715GiB   2.85%
+adaptive-recommender-kafka           2.39%     416.4MiB / 9.715GiB   4.19%
+codebase-namenode-1                  0.34%     371.8MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:50:32.598162+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.64%     874.1MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       19.00%    2.139GiB / 9.715GiB   22.02%
+codebase-datanode-1                  0.35%     283.4MiB / 9.715GiB   2.85%
+adaptive-recommender-kafka           1.83%     422.6MiB / 9.715GiB   4.25%
+codebase-namenode-1                  0.35%     371.6MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:51:04.767513+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.37%     874.1MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       48.24%    2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.23%     283.6MiB / 9.715GiB   2.85%
+adaptive-recommender-kafka           1.06%     419.9MiB / 9.715GiB   4.22%
+codebase-namenode-1                  0.19%     371.8MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:51:36.972749+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.60%     874.1MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       4.26%     2.118GiB / 9.715GiB   21.80%
+codebase-datanode-1                  0.26%     283.6MiB / 9.715GiB   2.85%
+adaptive-recommender-kafka           2.10%     423.4MiB / 9.715GiB   4.26%
+codebase-namenode-1                  0.35%     371.7MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:52:09.090231+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.71%     873.9MiB / 9.715GiB   8.78%
+adaptive-recommender-cassandra       3.25%     2.117GiB / 9.715GiB   21.79%
+codebase-datanode-1                  0.22%     284.1MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           2.14%     423.5MiB / 9.715GiB   4.26%
+codebase-namenode-1                  0.31%     371.9MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:52:41.228218+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.54%     874.1MiB / 9.715GiB   8.79%
+adaptive-recommender-cassandra       2.72%     2.122GiB / 9.715GiB   21.84%
+codebase-datanode-1                  0.33%     283.7MiB / 9.715GiB   2.85%
+adaptive-recommender-kafka           1.24%     425.4MiB / 9.715GiB   4.28%
+codebase-namenode-1                  0.33%     372.2MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:53:12.736677+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.96%     875.1MiB / 9.715GiB   8.80%
+adaptive-recommender-cassandra       4.52%     2.122GiB / 9.715GiB   21.84%
+codebase-datanode-1                  0.35%     284.1MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           2.74%     427.7MiB / 9.715GiB   4.30%
+codebase-namenode-1                  0.40%     371.7MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:53:44.897915+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.68%     875.5MiB / 9.715GiB   8.80%
+adaptive-recommender-cassandra       4.28%     2.122GiB / 9.715GiB   21.84%
+codebase-datanode-1                  2.82%     284.1MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           2.10%     429.2MiB / 9.715GiB   4.31%
+codebase-namenode-1                  0.31%     371.7MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:54:17.089171+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.01%     876.5MiB / 9.715GiB   8.81%
+adaptive-recommender-cassandra       5.73%     2.122GiB / 9.715GiB   21.84%
+codebase-datanode-1                  0.63%     284.1MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           2.21%     431.5MiB / 9.715GiB   4.34%
+codebase-namenode-1                  0.59%     371.5MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:54:49.299385+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.76%     877.1MiB / 9.715GiB   8.82%
+adaptive-recommender-cassandra       4.92%     2.123GiB / 9.715GiB   21.85%
+codebase-datanode-1                  4.18%     284.3MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           2.17%     436.6MiB / 9.715GiB   4.39%
+codebase-namenode-1                  0.28%     371.8MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:55:21.477206+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.54%     878MiB / 9.715GiB     8.83%
+adaptive-recommender-cassandra       4.22%     2.123GiB / 9.715GiB   21.86%
+codebase-datanode-1                  0.27%     283.8MiB / 9.715GiB   2.85%
+adaptive-recommender-kafka           23.63%    440.7MiB / 9.715GiB   4.43%
+codebase-namenode-1                  0.37%     372MiB / 9.715GiB     3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:55:52.943491+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.83%     878.9MiB / 9.715GiB   8.83%
+adaptive-recommender-cassandra       4.86%     2.125GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.43%     284.8MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           2.62%     436.7MiB / 9.715GiB   4.39%
+codebase-namenode-1                  0.41%     372MiB / 9.715GiB     3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:56:25.073429+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.95%     879.4MiB / 9.715GiB   8.84%
+adaptive-recommender-cassandra       5.09%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.20%     284.3MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           2.77%     440.4MiB / 9.715GiB   4.43%
+codebase-namenode-1                  0.39%     371.9MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:56:57.214848+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.54%     880.5MiB / 9.715GiB   8.85%
+adaptive-recommender-cassandra       4.52%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.15%     284.2MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           36.30%    454.2MiB / 9.715GiB   4.57%
+codebase-namenode-1                  0.69%     371.7MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:57:29.383465+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.55%     880.9MiB / 9.715GiB   8.86%
+adaptive-recommender-cassandra       2.65%     2.135GiB / 9.715GiB   21.98%
+codebase-datanode-1                  0.30%     284.3MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           108.16%   484.7MiB / 9.715GiB   4.87%
+codebase-namenode-1                  0.32%     371.7MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:58:01.557502+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.25%     884.4MiB / 9.715GiB   8.89%
+adaptive-recommender-cassandra       1.32%     2.136GiB / 9.715GiB   21.98%
+codebase-datanode-1                  0.21%     284.2MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           1.35%     436.8MiB / 9.715GiB   4.39%
+codebase-namenode-1                  0.13%     371.8MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:58:33.013470+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.53%     884.8MiB / 9.715GiB   8.89%
+adaptive-recommender-cassandra       2.37%     2.135GiB / 9.715GiB   21.98%
+codebase-datanode-1                  0.29%     284.7MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           90.42%    482.4MiB / 9.715GiB   4.85%
+codebase-namenode-1                  0.30%     371.5MiB / 9.715GiB   3.73%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:59:05.209661+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.91%     885MiB / 9.715GiB     8.90%
+adaptive-recommender-cassandra       17.54%    2.148GiB / 9.715GiB   22.11%
+codebase-datanode-1                  0.20%     284.3MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           162.24%   496MiB / 9.715GiB     4.99%
+codebase-namenode-1                  0.51%     372.2MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T16:59:37.379990+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.27%     886.3MiB / 9.715GiB   8.91%
+adaptive-recommender-cassandra       60.27%    2.124GiB / 9.715GiB   21.87%
+codebase-datanode-1                  0.08%     284.5MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           166.12%   500.8MiB / 9.715GiB   5.03%
+codebase-namenode-1                  0.22%     372MiB / 9.715GiB     3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:00:09.497584+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.30%     887.4MiB / 9.715GiB   8.92%
+adaptive-recommender-cassandra       51.30%    2.124GiB / 9.715GiB   21.87%
+codebase-datanode-1                  0.12%     284.7MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           225.36%   500MiB / 9.715GiB     5.03%
+codebase-namenode-1                  1.37%     371.6MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:00:41.648192+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.27%     887.7MiB / 9.715GiB   8.92%
+adaptive-recommender-cassandra       34.27%    2.132GiB / 9.715GiB   21.94%
+codebase-datanode-1                  0.21%     284.7MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           179.54%   489.8MiB / 9.715GiB   4.92%
+codebase-namenode-1                  0.15%     372MiB / 9.715GiB     3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:01:13.194735+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.34%     888.4MiB / 9.715GiB   8.93%
+adaptive-recommender-cassandra       2.00%     2.132GiB / 9.715GiB   21.94%
+codebase-datanode-1                  0.10%     284.4MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           17.36%    441.6MiB / 9.715GiB   4.44%
+codebase-namenode-1                  0.18%     371.9MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:01:45.320831+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.46%     889.1MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       2.30%     2.131GiB / 9.715GiB   21.94%
+codebase-datanode-1                  0.19%     284.9MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           36.30%    446.9MiB / 9.715GiB   4.49%
+codebase-namenode-1                  0.18%     372.1MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:02:17.495873+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.28%     889.1MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       4.06%     2.132GiB / 9.715GiB   21.94%
+codebase-datanode-1                  0.19%     284.7MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           1.83%     437.4MiB / 9.715GiB   4.40%
+codebase-namenode-1                  0.53%     371.7MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:02:49.622639+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.61%     889.4MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       3.40%     2.132GiB / 9.715GiB   21.95%
+codebase-datanode-1                  0.20%     284.3MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           23.90%    441.8MiB / 9.715GiB   4.44%
+codebase-namenode-1                  0.39%     371.8MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:03:21.738303+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.43%     889.1MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       2.06%     2.132GiB / 9.715GiB   21.94%
+codebase-datanode-1                  3.80%     284.7MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           20.90%    440.8MiB / 9.715GiB   4.43%
+codebase-namenode-1                  0.25%     372.1MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:03:53.330405+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.53%     889.1MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       2.92%     2.132GiB / 9.715GiB   21.94%
+codebase-datanode-1                  1.25%     284.9MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           1.42%     437.7MiB / 9.715GiB   4.40%
+codebase-namenode-1                  4.31%     372.4MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:04:25.488895+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.46%     889.4MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       2.43%     2.132GiB / 9.715GiB   21.95%
+codebase-datanode-1                  0.14%     284.3MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           1.04%     437.9MiB / 9.715GiB   4.40%
+codebase-namenode-1                  0.21%     372.1MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:04:57.647341+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.35%     889.1MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       1.50%     2.13GiB / 9.715GiB    21.93%
+codebase-datanode-1                  0.10%     285.2MiB / 9.715GiB   2.87%
+adaptive-recommender-kafka           4.39%     442MiB / 9.715GiB     4.44%
+codebase-namenode-1                  0.17%     372.1MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:05:29.766208+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.29%     889.1MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       1.23%     2.132GiB / 9.715GiB   21.94%
+codebase-datanode-1                  0.20%     284.3MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           23.37%    441.2MiB / 9.715GiB   4.43%
+codebase-namenode-1                  0.20%     372.1MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:06:01.883040+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.25%     889.1MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       1.19%     2.131GiB / 9.715GiB   21.94%
+codebase-datanode-1                  0.22%     284.6MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           28.57%    440.1MiB / 9.715GiB   4.42%
+codebase-namenode-1                  0.13%     372.4MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:06:33.502591+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.49%     889.2MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       2.58%     2.121GiB / 9.715GiB   21.84%
+codebase-datanode-1                  4.14%     284.8MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           1.46%     437.8MiB / 9.715GiB   4.40%
+codebase-namenode-1                  3.88%     372.6MiB / 9.715GiB   3.75%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:07:05.690564+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.71%     889.2MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       1.87%     2.123GiB / 9.715GiB   21.86%
+codebase-datanode-1                  0.30%     284.8MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           0.94%     437.5MiB / 9.715GiB   4.40%
+codebase-namenode-1                  0.21%     372.6MiB / 9.715GiB   3.75%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:07:37.820292+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.46%     889MiB / 9.715GiB     8.94%
+adaptive-recommender-cassandra       2.62%     2.135GiB / 9.715GiB   21.98%
+codebase-datanode-1                  0.19%     285MiB / 9.715GiB     2.86%
+adaptive-recommender-kafka           30.51%    441.5MiB / 9.715GiB   4.44%
+codebase-namenode-1                  0.23%     372.1MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:08:09.945966+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.43%     888.9MiB / 9.715GiB   8.93%
+adaptive-recommender-cassandra       20.06%    2.156GiB / 9.715GiB   22.19%
+codebase-datanode-1                  0.25%     284.9MiB / 9.715GiB   2.86%
+adaptive-recommender-kafka           1.12%     438.1MiB / 9.715GiB   4.40%
+codebase-namenode-1                  0.20%     372.4MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:08:42.067395+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.45%     888.9MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       60.45%    2.135GiB / 9.715GiB   21.98%
+codebase-datanode-1                  0.40%     286MiB / 9.715GiB     2.87%
+adaptive-recommender-kafka           120.86%   492.4MiB / 9.715GiB   4.95%
+codebase-namenode-1                  0.22%     372.4MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:09:13.694667+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.37%     888.9MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       50.39%    2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.14%     286.5MiB / 9.715GiB   2.88%
+adaptive-recommender-kafka           22.98%    449.9MiB / 9.715GiB   4.52%
+codebase-namenode-1                  0.18%     372.5MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:09:45.810933+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.36%     888.9MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       1.09%     2.126GiB / 9.715GiB   21.88%
+codebase-datanode-1                  0.08%     286.3MiB / 9.715GiB   2.88%
+adaptive-recommender-kafka           0.58%     446.4MiB / 9.715GiB   4.49%
+codebase-namenode-1                  4.61%     372.2MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:10:17.940145+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   1.03%     889.4MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       28.69%    2.128GiB / 9.715GiB   21.90%
+codebase-datanode-1                  0.64%     286.1MiB / 9.715GiB   2.88%
+adaptive-recommender-kafka           21.76%    450.2MiB / 9.715GiB   4.53%
+codebase-namenode-1                  0.30%     372.4MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:10:50.079363+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.55%     889.4MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       3.55%     2.152GiB / 9.715GiB   22.15%
+codebase-datanode-1                  0.32%     286MiB / 9.715GiB     2.88%
+adaptive-recommender-kafka           64.26%    484.2MiB / 9.715GiB   4.87%
+codebase-namenode-1                  1.70%     371.9MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:11:22.244439+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.51%     889.4MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       2.20%     2.151GiB / 9.715GiB   22.15%
+codebase-datanode-1                  0.18%     286.1MiB / 9.715GiB   2.88%
+adaptive-recommender-kafka           138.64%   500.4MiB / 9.715GiB   5.03%
+codebase-namenode-1                  0.38%     372MiB / 9.715GiB     3.74%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T17:11:53.765300+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t161221z   0.50%     889.4MiB / 9.715GiB   8.94%
+adaptive-recommender-cassandra       2.83%     2.128GiB / 9.715GiB   21.91%
+codebase-datanode-1                  0.49%     286.6MiB / 9.715GiB   2.88%
+adaptive-recommender-kafka           64.20%    484.7MiB / 9.715GiB   4.87%
+codebase-namenode-1                  0.32%     372.4MiB / 9.715GiB   3.74%
+# disk free (repo drive): 49.87 GiB

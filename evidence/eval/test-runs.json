@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "label": "chosen",
+      "run_id": "20261201T085307Z",
+      "config_path": "config/ranking.json",
+      "points_run_id": "20261201T064027Z",
+      "started_at": "2026-12-01T08:53:34.712386+00:00",
+      "status": "aborted_before_reading_test_split",
+      "abort_reason": "HDFS namenode was not running (UnknownHostException: namenode) in the first leakage guard; job container peaked 0.116 GiB; eval_points and the test split were never loaded and no point was scored. Evidence: evidence/batch/container-eval-20261201T085307Z.log. Counter order fixed afterwards: the run is counted after the infrastructure guards and immediately before the test split is read."
+    },
+    {
+      "label": "chosen",
+      "run_id": "20261201T085502Z",
+      "config_path": "config/ranking.json",
+      "points_run_id": "20261201T064027Z",
+      "started_at": "2026-12-01T08:55:17.626621+00:00",
+      "status": "completed",
+      "result": "evidence/eval/eval-20261201T085502Z.json",
+      "finished_at": "2026-12-01T08:59:41.938450+00:00"
+    },
+    {
+      "label": "hypothesis",
+      "run_id": "20261201T085956Z",
+      "config_path": "config/ranking.hypothesis.json",
+      "points_run_id": "20261201T064027Z",
+      "started_at": "2026-12-01T09:00:11.808408+00:00",
+      "status": "completed",
+      "result": "evidence/eval/eval-20261201T085956Z.json",
+      "finished_at": "2026-12-01T09:04:51.797554+00:00"
+    }
+  ]
+}

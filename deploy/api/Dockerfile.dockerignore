@@ -1,0 +1,10 @@
+*
+!src/
+!api/
+!config/
+!scripts/seed_cassandra.py
+!scripts/wait_for_seed.py
+!deploy/cassandra/init.cql
+!data/sample/fixture_als_overrides.json
+!deploy/k8s/seed-data/
+**/__pycache__

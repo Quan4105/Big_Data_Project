@@ -1,0 +1,481 @@
+{
+  "run_id": "20261130T023521Z",
+  "generated_by": "adaptive_recommender.batch.profile_dataset",
+  "started_at_utc": "2026-11-30T02:35:21.689636+00:00",
+  "provenance": {
+    "git_head": "cef684973b70546ddf1b938c787c9e8ae786da03",
+    "worktree_dirty": true,
+    "worktree_diff_sha256": "1adc1292f795e682e01baa20b96845a393b0c41031c31edeedb0654f16b5e561",
+    "untracked_count": 65
+  },
+  "input_paths": {
+    "10": "hdfs://namenode:8020/raw/rees46/2019-Oct.csv",
+    "11": "hdfs://namenode:8020/raw/rees46/2019-Nov.csv"
+  },
+  "work_dir": "hdfs://namenode:8020/tmp/profile/20261130T023521Z",
+  "spark_conf": {
+    "spark.app.name": "adaptive-recommender-profile-dataset",
+    "spark.driver.extraJavaOptions": "-Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false",
+    "spark.driver.memory": "4g",
+    "spark.executor.extraJavaOptions": "-Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false",
+    "spark.executor.id": "driver",
+    "spark.hadoop.dfs.replication": "1",
+    "spark.master": "local[4]",
+    "spark.rdd.compress": "True",
+    "spark.serializer.objectStreamReset": "100",
+    "spark.sql.adaptive.enabled": "true",
+    "spark.sql.ansi.enabled": "false",
+    "spark.sql.legacy.timeParserPolicy": "CORRECTED",
+    "spark.sql.session.timeZone": "UTC",
+    "spark.sql.shuffle.partitions": "32",
+    "spark.sql.warehouse.dir": "file:/app/spark-warehouse",
+    "spark.submit.deployMode": "client",
+    "spark.submit.pyFiles": "",
+    "spark.ui.showConsoleProgress": "true"
+  },
+  "spark_version": "3.5.8",
+  "months": {
+    "10": {
+      "month": "10",
+      "input_path": "hdfs://namenode:8020/raw/rees46/2019-Oct.csv",
+      "work_paths": {
+        "keys": "hdfs://namenode:8020/tmp/profile/20261130T023521Z/10/keys"
+      },
+      "csv_scans": 2,
+      "rows": 42448764,
+      "event_time": {
+        "format": "yyyy-MM-dd HH:mm:ss z",
+        "parse_failures": 0,
+        "not_utc_suffix": 0,
+        "format_matches": true,
+        "min": "2019-10-01T00:00:00",
+        "max": "2019-10-31T23:59:59",
+        "timezone": "UTC"
+      },
+      "event_type_counts": {
+        "view": 40779399,
+        "cart": 926516,
+        "purchase": 742849
+      },
+      "event_type_ratios": {
+        "view": 0.960673,
+        "cart": 0.021827,
+        "purchase": 0.0175
+      },
+      "unknown_event_types": [],
+      "remove_from_cart_present": false,
+      "remove_from_cart_rows": 0,
+      "nulls": {
+        "event_time": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "event_type": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "product_id": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "category_id": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "category_code": {
+          "count": 13515609,
+          "ratio": 0.318398
+        },
+        "brand": {
+          "count": 6113008,
+          "ratio": 0.144009
+        },
+        "price": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "user_id": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "user_session": {
+          "count": 2,
+          "ratio": 0.0
+        }
+      },
+      "price": {
+        "unparseable": 0,
+        "negative": 0,
+        "zero": 68673,
+        "zero_ratio": 0.001618,
+        "min": 0.0,
+        "max": 2574.07
+      },
+      "id_shape": {
+        "user_id_non_numeric": 0,
+        "product_id_non_numeric": 0,
+        "category_id_non_numeric": 0
+      },
+      "users": {
+        "distinct": 3022290,
+        "events_with_key": 42448764,
+        "events_per_key": {
+          "p50": 4.0,
+          "p90": 34.0,
+          "p99": 141.0,
+          "max": 7436
+        },
+        "quantile_method": "exact (Spark SQL percentile over per-key counts)"
+      },
+      "products": {
+        "distinct": 166794,
+        "events_with_key": 42448764,
+        "events_per_key": {
+          "p50": 25.0,
+          "p90": 330.0,
+          "p99": 3449.0,
+          "max": 500354
+        },
+        "quantile_method": "exact (Spark SQL percentile over per-key counts)",
+        "top10": [
+          {
+            "product_id": "1004856",
+            "events": 500354
+          },
+          {
+            "product_id": "1004767",
+            "events": 438232
+          },
+          {
+            "product_id": "1005115",
+            "events": 355786
+          },
+          {
+            "product_id": "1004833",
+            "events": 237545
+          },
+          {
+            "product_id": "1004249",
+            "events": 231070
+          },
+          {
+            "product_id": "1004870",
+            "events": 220501
+          },
+          {
+            "product_id": "1005105",
+            "events": 215598
+          },
+          {
+            "product_id": "4804056",
+            "events": 214234
+          },
+          {
+            "product_id": "1002544",
+            "events": 205597
+          },
+          {
+            "product_id": "5100816",
+            "events": 189460
+          }
+        ],
+        "top10_share": 0.066159
+      },
+      "categories_brands": {
+        "distinct_category_id": 624,
+        "distinct_category_code": 126,
+        "distinct_category_key_d05": 498,
+        "distinct_brand": 3445,
+        "category_id_with_multiple_codes": 0
+      },
+      "sessions": {
+        "distinct": 9244421,
+        "with_more_than_one_user_id": 348,
+        "method": "exact (GROUPING SETS (user_session, user_id))"
+      },
+      "duplicates": {
+        "distinct_rows": 42418544,
+        "duplicate_groups": 18099,
+        "duplicate_surplus_rows": 30220,
+        "duplicate_surplus_ratio": 0.000712,
+        "max_copies_of_one_row": 41,
+        "method": "rows grouped by a 96-bit fingerprint of all 9 source columns (xxhash64 + murmur3 hash over the columns with NULL replaced by a sentinel); expected colliding pairs ~ n^2 / 2^97 (< 1e-13 for n = 7e7); surplus = rows beyond the first copy"
+      },
+      "samples_d12": {
+        "rule": "sample_bucket = pmod(xxhash64(user_id), 100) (user_id as string); S1 = bucket 0, S10 = buckets 0-9",
+        "S1": {
+          "users": 30429,
+          "events": 431209,
+          "event_share": 0.010158
+        },
+        "S10": {
+          "users": 302369,
+          "events": 4243275,
+          "event_share": 0.099962
+        }
+      },
+      "runtime_seconds": {
+        "groups": {
+          "scan1_basic": 107.0,
+          "scan2_keys_write": 284.0,
+          "users_stats": 3.1,
+          "products_stats": 1.1,
+          "categories_stats": 1.2,
+          "sessions_stats": 22.9,
+          "duplicates_stats": 0.9,
+          "samples_stats": 0.9
+        },
+        "total": 421.1
+      }
+    },
+    "11": {
+      "month": "11",
+      "input_path": "hdfs://namenode:8020/raw/rees46/2019-Nov.csv",
+      "work_paths": {
+        "keys": "hdfs://namenode:8020/tmp/profile/20261130T023521Z/11/keys"
+      },
+      "csv_scans": 2,
+      "rows": 67501979,
+      "event_time": {
+        "format": "yyyy-MM-dd HH:mm:ss z",
+        "parse_failures": 0,
+        "not_utc_suffix": 0,
+        "format_matches": true,
+        "min": "2019-11-01T00:00:00",
+        "max": "2019-11-30T23:59:59",
+        "timezone": "UTC"
+      },
+      "event_type_counts": {
+        "view": 63556110,
+        "cart": 3028930,
+        "purchase": 916939
+      },
+      "event_type_ratios": {
+        "view": 0.941544,
+        "cart": 0.044872,
+        "purchase": 0.013584
+      },
+      "unknown_event_types": [],
+      "remove_from_cart_present": false,
+      "remove_from_cart_rows": 0,
+      "nulls": {
+        "event_time": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "event_type": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "product_id": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "category_id": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "category_code": {
+          "count": 21898171,
+          "ratio": 0.324408
+        },
+        "brand": {
+          "count": 9218235,
+          "ratio": 0.136562
+        },
+        "price": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "user_id": {
+          "count": 0,
+          "ratio": 0.0
+        },
+        "user_session": {
+          "count": 10,
+          "ratio": 0.0
+        }
+      },
+      "price": {
+        "unparseable": 0,
+        "negative": 0,
+        "zero": 188088,
+        "zero_ratio": 0.002786,
+        "min": 0.0,
+        "max": 2574.07
+      },
+      "id_shape": {
+        "user_id_non_numeric": 0,
+        "product_id_non_numeric": 0,
+        "category_id_non_numeric": 0
+      },
+      "users": {
+        "distinct": 3696117,
+        "events_with_key": 67501979,
+        "events_per_key": {
+          "p50": 5.0,
+          "p90": 45.0,
+          "p99": 189.0,
+          "max": 22929
+        },
+        "quantile_method": "exact (Spark SQL percentile over per-key counts)"
+      },
+      "products": {
+        "distinct": 190662,
+        "events_with_key": 67501979,
+        "events_per_key": {
+          "p50": 35.0,
+          "p90": 469.0,
+          "p99": 4806.77999999997,
+          "max": 670649
+        },
+        "quantile_method": "exact (Spark SQL percentile over per-key counts)",
+        "top10": [
+          {
+            "product_id": "1005115",
+            "events": 670649
+          },
+          {
+            "product_id": "1004856",
+            "events": 636406
+          },
+          {
+            "product_id": "1004767",
+            "events": 570079
+          },
+          {
+            "product_id": "4804056",
+            "events": 390778
+          },
+          {
+            "product_id": "1005160",
+            "events": 336762
+          },
+          {
+            "product_id": "1004870",
+            "events": 317355
+          },
+          {
+            "product_id": "1005105",
+            "events": 306488
+          },
+          {
+            "product_id": "1004833",
+            "events": 295150
+          },
+          {
+            "product_id": "1004249",
+            "events": 288927
+          },
+          {
+            "product_id": "1002544",
+            "events": 269589
+          }
+        ],
+        "top10_share": 0.060475
+      },
+      "categories_brands": {
+        "distinct_category_id": 684,
+        "distinct_category_code": 129,
+        "distinct_category_key_d05": 538,
+        "distinct_brand": 4201,
+        "category_id_with_multiple_codes": 0
+      },
+      "sessions": {
+        "distinct": 13776050,
+        "with_more_than_one_user_id": 591,
+        "method": "exact (GROUPING SETS (user_session, user_id))"
+      },
+      "duplicates": {
+        "distinct_rows": 67401460,
+        "duplicate_groups": 57553,
+        "duplicate_surplus_rows": 100519,
+        "duplicate_surplus_ratio": 0.001489,
+        "max_copies_of_one_row": 78,
+        "method": "rows grouped by a 96-bit fingerprint of all 9 source columns (xxhash64 + murmur3 hash over the columns with NULL replaced by a sentinel); expected colliding pairs ~ n^2 / 2^97 (< 1e-13 for n = 7e7); surplus = rows beyond the first copy"
+      },
+      "samples_d12": {
+        "rule": "sample_bucket = pmod(xxhash64(user_id), 100) (user_id as string); S1 = bucket 0, S10 = buckets 0-9",
+        "S1": {
+          "users": 37258,
+          "events": 676258,
+          "event_share": 0.010018
+        },
+        "S10": {
+          "users": 369500,
+          "events": 6771466,
+          "event_share": 0.100315
+        }
+      },
+      "runtime_seconds": {
+        "groups": {
+          "scan1_basic": 255.6,
+          "scan2_keys_write": 370.6,
+          "users_stats": 1.4,
+          "products_stats": 0.6,
+          "categories_stats": 0.6,
+          "sessions_stats": 16.5,
+          "duplicates_stats": 0.4,
+          "samples_stats": 0.5
+        },
+        "total": 646.2
+      }
+    }
+  },
+  "overlap_oct_nov": {
+    "users": {
+      "oct": 3022290,
+      "nov": 3696117,
+      "both": 1401758,
+      "union": 5316649,
+      "share_of_oct": 0.463807,
+      "share_of_nov": 0.379252,
+      "jaccard": 0.263654
+    },
+    "products": {
+      "oct": 166794,
+      "nov": 190662,
+      "both": 150580,
+      "union": 206876,
+      "share_of_oct": 0.90279,
+      "share_of_nov": 0.789775,
+      "jaccard": 0.727876
+    },
+    "categories_id": {
+      "oct": 624,
+      "nov": 684,
+      "both": 617,
+      "union": 691,
+      "share_of_oct": 0.988782,
+      "share_of_nov": 0.902047,
+      "jaccard": 0.892909
+    },
+    "categories_code": {
+      "oct": 126,
+      "nov": 129,
+      "both": 126,
+      "union": 129,
+      "share_of_oct": 1.0,
+      "share_of_nov": 0.976744,
+      "jaccard": 0.976744
+    },
+    "brands": {
+      "oct": 3445,
+      "nov": 4201,
+      "both": 3343,
+      "union": 4303,
+      "share_of_oct": 0.970392,
+      "share_of_nov": 0.795763,
+      "jaccard": 0.7769
+    },
+    "nov_events_from_oct_warm_users": {
+      "events": 42223867,
+      "nov_rows": 67501979,
+      "share": 0.62552,
+      "definition": "November events whose user_id also occurs in October"
+    },
+    "runtime_seconds": 18.9
+  },
+  "finished_at_utc": "2026-11-30T02:53:32.078184+00:00",
+  "runtime_seconds_total": 1090.4
+}

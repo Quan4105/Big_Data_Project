@@ -1,0 +1,23 @@
+[2026-12-02T02:52:11.332+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-02T02:52:11.351+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_batch.sensor_raw_input manual__2026-12-02T02:51:45+00:00 [queued]>
+[2026-12-02T02:52:11.355+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_batch.sensor_raw_input manual__2026-12-02T02:51:45+00:00 [queued]>
+[2026-12-02T02:52:11.355+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-12-02T02:52:11.528+0000] {taskinstance.py:2330} INFO - Executing <Task(BashSensor): sensor_raw_input> on 2026-12-02 02:51:45+00:00
+[2026-12-02T02:52:11.539+0000] {standard_task_runner.py:64} INFO - Started process 350 to run task
+[2026-12-02T02:52:11.546+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'daily_batch', 'sensor_raw_input', 'manual__2026-12-02T02:51:45+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/daily_batch.py', '--cfg-path', '/tmp/tmpm4rl8kh_']
+[2026-12-02T02:52:11.550+0000] {standard_task_runner.py:91} INFO - Job 10: Subtask sensor_raw_input
+[2026-12-02T02:52:11.745+0000] {task_command.py:426} INFO - Running <TaskInstance: daily_batch.sensor_raw_input manual__2026-12-02T02:51:45+00:00 [running]> on host 7b6a527639d0
+[2026-12-02T02:52:12.111+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='adaptive-recommender' AIRFLOW_CTX_DAG_ID='daily_batch' AIRFLOW_CTX_TASK_ID='sensor_raw_input' AIRFLOW_CTX_EXECUTION_DATE='2026-12-02T02:51:45+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-02T02:51:45+00:00'
+[2026-12-02T02:52:12.112+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-02T02:52:12.133+0000] {bash.py:72} INFO - Tmp dir root location: /tmp
+[2026-12-02T02:52:12.134+0000] {bash.py:80} INFO - Temporary script location: /tmp/airflowtmpy3t5tl4s//tmp/airflowtmpy3t5tl4s/sensor_raw_inputow4_39zr
+[2026-12-02T02:52:12.135+0000] {bash.py:81} INFO - Running command: curl -sf "http://namenode:9870/webhdfs/v1/raw/rees46/2019-Oct.csv?op=GETFILESTATUS" | grep -q FileStatus && test -d /opt/project/data/generated/replay/S10 && echo raw October CSV in HDFS and S10 replay export present
+[2026-12-02T02:52:12.145+0000] {bash.py:93} INFO - Output:
+[2026-12-02T02:52:14.031+0000] {bash.py:95} INFO - raw October CSV in HDFS and S10 replay export present
+[2026-12-02T02:52:14.031+0000] {bash.py:97} INFO - Command exited with return code 0
+[2026-12-02T02:52:14.032+0000] {base.py:294} INFO - Success criteria met. Exiting.
+[2026-12-02T02:52:14.032+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-02T02:52:14.037+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=daily_batch, task_id=sensor_raw_input, run_id=manual__2026-12-02T02:51:45+00:00, execution_date=20261202T025145, start_date=20261202T025211, end_date=20261202T025214
+[2026-12-02T02:52:14.257+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-02T02:52:14.311+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-02T02:52:14.461+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

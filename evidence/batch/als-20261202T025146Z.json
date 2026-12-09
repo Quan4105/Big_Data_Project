@@ -1,0 +1,232 @@
+{
+  "provenance": {
+    "git_head": "cef684973b70546ddf1b938c787c9e8ae786da03",
+    "worktree_dirty": true,
+    "worktree_diff_sha256": "71c42135a41073a0560ff8687ac4cbe510a75757ab87508a7f187d78e0cfec51",
+    "untracked_count": 477
+  },
+  "job": "train_als",
+  "task": "P3-T7",
+  "run_id": "20261202T025146Z",
+  "gold_run_id": "20261202T025145Z",
+  "sample": "S10",
+  "split": {
+    "train": "2019-10-01 00:00:00 <= event_time < 2019-10-25 00:00:00",
+    "validation": "2019-10-25 00:00:00 <= event_time < 2019-11-01 00:00:00"
+  },
+  "input": {
+    "rows": 4243275,
+    "min_event_time": "2019-10-01 00:00:08",
+    "max_event_time": "2019-10-31 23:59:55",
+    "max_lt_october_end": true,
+    "silver_run_ids": [
+      "20261130T070645Z"
+    ]
+  },
+  "silver_gates": {
+    "20261130T070645Z": "silver-20261130T070645Z-20261202T030159Z"
+  },
+  "k": 10,
+  "seed": 42,
+  "grid_spec": [
+    {
+      "rank": 16,
+      "regParam": 0.01,
+      "alpha": 10.0,
+      "maxIter": 10
+    },
+    {
+      "rank": 16,
+      "regParam": 0.1,
+      "alpha": 10.0,
+      "maxIter": 10
+    },
+    {
+      "rank": 32,
+      "regParam": 0.01,
+      "alpha": 10.0,
+      "maxIter": 10
+    },
+    {
+      "rank": 32,
+      "regParam": 0.1,
+      "alpha": 10.0,
+      "maxIter": 10
+    }
+  ],
+  "interaction_weights": {
+    "view": 1.0,
+    "cart": 3.0,
+    "purchase": 5.0
+  },
+  "evaluation": {
+    "truth": "validation (user, product) pairs whose user and product are in the train index",
+    "recommendations": "recommendForUserSubset, top-10, train-seen items not filtered"
+  },
+  "points": [
+    {
+      "rank": 16,
+      "regParam": 0.01,
+      "alpha": 10.0,
+      "maxIter": 10,
+      "ndcgAtK": 0.09653176021909025,
+      "precisionAtK": 0.043264351986082916,
+      "users_evaluated": 55184,
+      "fit_seconds": 84.8,
+      "evaluate_seconds": 83.8
+    },
+    {
+      "rank": 16,
+      "regParam": 0.1,
+      "alpha": 10.0,
+      "maxIter": 10,
+      "ndcgAtK": 0.09724266725765789,
+      "precisionAtK": 0.04308495216004641,
+      "users_evaluated": 55184,
+      "fit_seconds": 74.6,
+      "evaluate_seconds": 82.2
+    },
+    {
+      "rank": 32,
+      "regParam": 0.01,
+      "alpha": 10.0,
+      "maxIter": 10,
+      "ndcgAtK": 0.10819741187949315,
+      "precisionAtK": 0.04718396636706292,
+      "users_evaluated": 55184,
+      "fit_seconds": 98.6,
+      "evaluate_seconds": 92.2
+    },
+    {
+      "rank": 32,
+      "regParam": 0.1,
+      "alpha": 10.0,
+      "maxIter": 10,
+      "ndcgAtK": 0.1080639474561496,
+      "precisionAtK": 0.04702087561612061,
+      "users_evaluated": 55184,
+      "fit_seconds": 99.8,
+      "evaluate_seconds": 91.2
+    }
+  ],
+  "best": {
+    "rank": 32,
+    "regParam": 0.01,
+    "alpha": 10.0,
+    "maxIter": 10
+  },
+  "best_metrics": {
+    "ndcgAtK": 0.10819741187949315,
+    "precisionAtK": 0.04718396636706292
+  },
+  "fallback": null,
+  "train_pairs": 1846109,
+  "validation_users": 55184,
+  "validation_pairs_known": 349455,
+  "validation_pairs_all": 527667,
+  "published": {
+    "model_path": "hdfs://namenode:8020/models/als/20261202T025146Z/model",
+    "user_index_path": "hdfs://namenode:8020/models/als/20261202T025146Z/user_index",
+    "item_index_path": "hdfs://namenode:8020/models/als/20261202T025146Z/item_index",
+    "eligible_users": 196779,
+    "candidate_rows": 9838950,
+    "candidate_users": 196779,
+    "model_reload_ok": true,
+    "rank": 32
+  },
+  "quality_gate": {
+    "layer": "als",
+    "run_id": "20261202T025146Z",
+    "check_run_id": "als-20261202T025146Z-20261202T033830Z",
+    "checked_at": "2026-12-02T03:38:30+00:00",
+    "passed": true,
+    "results": [
+      {
+        "check": "candidates_non_empty",
+        "status": "PASS",
+        "observed": "rows=9838950 users=196779",
+        "threshold": "> 0 rows"
+      },
+      {
+        "check": "single_gold_run",
+        "status": "PASS",
+        "observed": "['20261202T025145Z']",
+        "threshold": "exactly one source Gold run"
+      },
+      {
+        "check": "model_run_id_matches",
+        "status": "PASS",
+        "observed": "['20261202T025146Z']",
+        "threshold": "== ['20261202T025146Z']"
+      },
+      {
+        "check": "rank_in_1_50",
+        "status": "PASS",
+        "observed": "min=1 max=50",
+        "threshold": "[1, 50]"
+      },
+      {
+        "check": "als_score_not_null",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "unique_user_rank",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "unique_user_product",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "freshness_single_updated_at",
+        "status": "PASS",
+        "observed": "['2026-12-02 03:25:08']",
+        "threshold": "one updated_at per run"
+      },
+      {
+        "check": "source_gold_gate_passed",
+        "status": "PASS",
+        "observed": "20261202T025145Z: all checks PASS",
+        "threshold": "Gold gate PASS"
+      },
+      {
+        "check": "candidate_product_in_product_stats",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "candidate_users_have_3_interactions",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "model_reloads",
+        "status": "PASS",
+        "observed": "rank=32",
+        "threshold": "ALSModel.load succeeds"
+      }
+    ]
+  },
+  "iceberg_vectorization_enabled": false,
+  "spark_conf": {
+    "spark.master": "local[4]",
+    "spark.driver.memory": "4g",
+    "spark.sql.shuffle.partitions": "64"
+  },
+  "runtime_seconds": {
+    "input + guards": 9.7,
+    "grid tuning": 780.6,
+    "refit + candidates": 713.1,
+    "quality gate": 106.7
+  },
+  "runtime_seconds_total": 1610.2,
+  "ok": true
+}

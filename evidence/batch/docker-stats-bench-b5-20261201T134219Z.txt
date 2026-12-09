@@ -1,0 +1,448 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during b5 sweep 20261201T134219Z (every 10s after 2s)
+
+## 2026-12-01T13:44:36.744941+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p5-api                           0.11%     53.38MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          4.15%     928MiB / 9.715GiB     9.33%
+codebase-datanode-1              8.47%     261.2MiB / 9.715GiB   2.63%
+adaptive-recommender-cassandra   6.86%     1.926GiB / 9.715GiB   19.82%
+adaptive-recommender-kafka       161.10%   348.9MiB / 9.715GiB   3.51%
+codebase-namenode-1              0.15%     371.5MiB / 9.715GiB   3.73%
+p7-lag                           21.56%    18.31MiB / 9.715GiB   0.18%
+p7-producer                      8.33%     21.89MiB / 9.715GiB   0.22%
+
+## 2026-12-01T13:44:48.891839+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      16.22%    115.6MiB / 9.715GiB   1.16%
+p7-lag                           0.00%     18.08MiB / 9.715GiB   0.18%
+p5-api                           0.14%     53.86MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          116.22%   1.44GiB / 9.715GiB    14.83%
+codebase-datanode-1              0.26%     261.2MiB / 9.715GiB   2.63%
+adaptive-recommender-cassandra   2.41%     1.924GiB / 9.715GiB   19.80%
+adaptive-recommender-kafka       179.87%   340.8MiB / 9.715GiB   3.43%
+codebase-namenode-1              0.23%     373.9MiB / 9.715GiB   3.76%
+
+## 2026-12-01T13:45:00.171851+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      19.84%    128.8MiB / 9.715GiB   1.29%
+p7-lag                           0.00%     18.11MiB / 9.715GiB   0.18%
+p5-api                           0.17%     53.87MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          505.81%   2.097GiB / 9.715GiB   21.58%
+codebase-datanode-1              2.05%     263.1MiB / 9.715GiB   2.64%
+adaptive-recommender-cassandra   2.66%     1.967GiB / 9.715GiB   20.25%
+adaptive-recommender-kafka       23.96%    399.7MiB / 9.715GiB   4.02%
+codebase-namenode-1              4.56%     376.7MiB / 9.715GiB   3.79%
+
+## 2026-12-01T13:45:12.189916+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      18.58%    129MiB / 9.715GiB     1.30%
+p7-lag                           1.32%     18.55MiB / 9.715GiB   0.19%
+p5-api                           0.14%     53.87MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          230.04%   2.121GiB / 9.715GiB   21.83%
+codebase-datanode-1              0.37%     273.2MiB / 9.715GiB   2.75%
+adaptive-recommender-cassandra   291.00%   1.971GiB / 9.715GiB   20.29%
+adaptive-recommender-kafka       23.60%    415MiB / 9.715GiB     4.17%
+codebase-namenode-1              0.27%     378.6MiB / 9.715GiB   3.81%
+
+## 2026-12-01T13:45:24.336283+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      15.63%    133.6MiB / 9.715GiB   1.34%
+p7-lag                           0.00%     18.16MiB / 9.715GiB   0.18%
+p5-api                           0.12%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          91.39%    2.157GiB / 9.715GiB   22.21%
+codebase-datanode-1              9.40%     276.2MiB / 9.715GiB   2.78%
+adaptive-recommender-cassandra   37.81%    1.987GiB / 9.715GiB   20.46%
+adaptive-recommender-kafka       118.01%   517.8MiB / 9.715GiB   5.21%
+codebase-namenode-1              3.91%     381.9MiB / 9.715GiB   3.84%
+
+## 2026-12-01T13:45:36.472603+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      30.93%    132MiB / 9.715GiB     1.33%
+p7-lag                           0.00%     18.19MiB / 9.715GiB   0.18%
+p5-api                           0.17%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          103.83%   2.184GiB / 9.715GiB   22.48%
+codebase-datanode-1              4.87%     277.5MiB / 9.715GiB   2.79%
+adaptive-recommender-cassandra   2.64%     1.962GiB / 9.715GiB   20.19%
+adaptive-recommender-kafka       52.44%    622.3MiB / 9.715GiB   6.26%
+codebase-namenode-1              1.83%     390.1MiB / 9.715GiB   3.92%
+
+## 2026-12-01T13:45:48.621914+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      17.77%    155.6MiB / 9.715GiB   1.56%
+p7-lag                           0.00%     18.21MiB / 9.715GiB   0.18%
+p5-api                           0.18%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          64.73%    2.205GiB / 9.715GiB   22.70%
+codebase-datanode-1              4.11%     278.8MiB / 9.715GiB   2.80%
+adaptive-recommender-cassandra   2.38%     1.969GiB / 9.715GiB   20.26%
+adaptive-recommender-kafka       16.09%    715.8MiB / 9.715GiB   7.20%
+codebase-namenode-1              5.61%     389.2MiB / 9.715GiB   3.91%
+
+## 2026-12-01T13:46:00.219863+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      15.23%    160.7MiB / 9.715GiB   1.62%
+p7-lag                           0.00%     18.24MiB / 9.715GiB   0.18%
+p5-api                           0.12%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          124.36%   2.23GiB / 9.715GiB    22.96%
+codebase-datanode-1              6.05%     282.3MiB / 9.715GiB   2.84%
+adaptive-recommender-cassandra   1.81%     1.939GiB / 9.715GiB   19.96%
+adaptive-recommender-kafka       16.77%    808.3MiB / 9.715GiB   8.13%
+codebase-namenode-1              4.70%     399.5MiB / 9.715GiB   4.02%
+
+## 2026-12-01T13:46:12.256757+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      19.34%    160.6MiB / 9.715GiB   1.61%
+p7-lag                           0.00%     18.25MiB / 9.715GiB   0.18%
+p5-api                           0.13%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          157.56%   2.246GiB / 9.715GiB   23.12%
+codebase-datanode-1              2.30%     283.1MiB / 9.715GiB   2.85%
+adaptive-recommender-cassandra   2.25%     1.953GiB / 9.715GiB   20.10%
+adaptive-recommender-kafka       145.55%   969.3MiB / 9.715GiB   9.74%
+codebase-namenode-1              4.88%     400MiB / 9.715GiB     4.02%
+
+## 2026-12-01T13:46:24.426938+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      17.51%    163.4MiB / 9.715GiB   1.64%
+p7-lag                           0.00%     18.28MiB / 9.715GiB   0.18%
+p5-api                           0.12%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          220.67%   2.243GiB / 9.715GiB   23.09%
+codebase-datanode-1              24.13%    290.5MiB / 9.715GiB   2.92%
+adaptive-recommender-cassandra   2.25%     1.937GiB / 9.715GiB   19.93%
+adaptive-recommender-kafka       69.82%    971.1MiB / 9.715GiB   9.76%
+codebase-namenode-1              2.45%     400MiB / 9.715GiB     4.02%
+
+## 2026-12-01T13:46:36.580658+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      16.72%    163.3MiB / 9.715GiB   1.64%
+p7-lag                           0.00%     18.32MiB / 9.715GiB   0.18%
+p5-api                           0.13%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          193.66%   2.269GiB / 9.715GiB   23.36%
+codebase-datanode-1              1.62%     286.3MiB / 9.715GiB   2.88%
+adaptive-recommender-cassandra   1.74%     1.931GiB / 9.715GiB   19.88%
+adaptive-recommender-kafka       20.20%    963.7MiB / 9.715GiB   9.69%
+codebase-namenode-1              2.46%     400MiB / 9.715GiB     4.02%
+
+## 2026-12-01T13:46:48.714817+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      18.37%    170.8MiB / 9.715GiB   1.72%
+p7-lag                           0.00%     18.35MiB / 9.715GiB   0.18%
+p5-api                           0.13%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          37.73%    2.287GiB / 9.715GiB   23.54%
+codebase-datanode-1              3.51%     289.7MiB / 9.715GiB   2.91%
+adaptive-recommender-cassandra   64.70%    1.932GiB / 9.715GiB   19.89%
+adaptive-recommender-kafka       17.30%    964.1MiB / 9.715GiB   9.69%
+codebase-namenode-1              5.99%     400.3MiB / 9.715GiB   4.02%
+
+## 2026-12-01T13:47:00.270860+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      46.15%    173.1MiB / 9.715GiB   1.74%
+p7-lag                           1.17%     18.8MiB / 9.715GiB    0.19%
+p5-api                           0.12%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          33.63%    2.291GiB / 9.715GiB   23.58%
+codebase-datanode-1              0.61%     292.1MiB / 9.715GiB   2.94%
+adaptive-recommender-cassandra   1.57%     1.944GiB / 9.715GiB   20.01%
+adaptive-recommender-kafka       39.48%    971.4MiB / 9.715GiB   9.76%
+codebase-namenode-1              0.66%     400.6MiB / 9.715GiB   4.03%
+
+## 2026-12-01T13:47:12.299653+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      18.85%    172.9MiB / 9.715GiB   1.74%
+p7-lag                           0.00%     18.41MiB / 9.715GiB   0.19%
+p5-api                           0.13%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          172.39%   2.293GiB / 9.715GiB   23.60%
+codebase-datanode-1              2.44%     295.5MiB / 9.715GiB   2.97%
+adaptive-recommender-cassandra   27.47%    1.937GiB / 9.715GiB   19.94%
+adaptive-recommender-kafka       149.43%   1.001GiB / 9.715GiB   10.30%
+codebase-namenode-1              3.75%     400.7MiB / 9.715GiB   4.03%
+
+## 2026-12-01T13:47:24.431796+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      16.74%    174.8MiB / 9.715GiB   1.76%
+p7-lag                           0.00%     18.61MiB / 9.715GiB   0.19%
+p5-api                           0.13%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          170.47%   2.301GiB / 9.715GiB   23.68%
+codebase-datanode-1              6.61%     302.8MiB / 9.715GiB   3.04%
+adaptive-recommender-cassandra   102.05%   1.937GiB / 9.715GiB   19.94%
+adaptive-recommender-kafka       15.14%    984.2MiB / 9.715GiB   9.89%
+codebase-namenode-1              1.19%     401.1MiB / 9.715GiB   4.03%
+
+## 2026-12-01T13:47:36.617395+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      16.15%    175.4MiB / 9.715GiB   1.76%
+p7-lag                           0.00%     18.71MiB / 9.715GiB   0.19%
+p5-api                           0.15%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          187.92%   2.309GiB / 9.715GiB   23.77%
+codebase-datanode-1              1.28%     303.6MiB / 9.715GiB   3.05%
+adaptive-recommender-cassandra   1.64%     1.977GiB / 9.715GiB   20.35%
+adaptive-recommender-kafka       28.42%    1006MiB / 9.715GiB    10.12%
+codebase-namenode-1              1.24%     401.1MiB / 9.715GiB   4.03%
+
+## 2026-12-01T13:47:48.759144+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      18.15%    182.3MiB / 9.715GiB   1.83%
+p7-lag                           0.00%     18.48MiB / 9.715GiB   0.19%
+p5-api                           0.12%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          98.11%    2.306GiB / 9.715GiB   23.73%
+codebase-datanode-1              0.71%     322.1MiB / 9.715GiB   3.24%
+adaptive-recommender-cassandra   1.85%     1.97GiB / 9.715GiB    20.28%
+adaptive-recommender-kafka       16.32%    1005MiB / 9.715GiB    10.11%
+codebase-namenode-1              0.85%     401.6MiB / 9.715GiB   4.04%
+
+## 2026-12-01T13:48:00.380836+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      18.51%    182.4MiB / 9.715GiB   1.83%
+p7-lag                           0.00%     18.51MiB / 9.715GiB   0.19%
+p5-api                           0.13%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          22.90%    2.311GiB / 9.715GiB   23.79%
+codebase-datanode-1              5.86%     322.9MiB / 9.715GiB   3.25%
+adaptive-recommender-cassandra   1.90%     1.952GiB / 9.715GiB   20.10%
+adaptive-recommender-kafka       24.56%    1013MiB / 9.715GiB    10.18%
+codebase-namenode-1              1.01%     401.5MiB / 9.715GiB   4.04%
+
+## 2026-12-01T13:48:12.346239+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-producer                      15.29%    187.1MiB / 9.715GiB   1.88%
+p7-lag                           0.00%     18.55MiB / 9.715GiB   0.19%
+p5-api                           0.11%     53.88MiB / 9.715GiB   0.54%
+codebase-spark-stream-1          20.62%    2.341GiB / 9.715GiB   24.10%
+codebase-datanode-1              0.52%     322.3MiB / 9.715GiB   3.24%
+adaptive-recommender-cassandra   57.66%    1.982GiB / 9.715GiB   20.40%
+adaptive-recommender-kafka       146.65%   1.048GiB / 9.715GiB   10.78%
+codebase-namenode-1              0.87%     401.7MiB / 9.715GiB   4.04%
+
+## 2026-12-01T13:48:24.513807+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.00%     51.02MiB / 9.715GiB   0.51%
+p7-producer                              17.93%    191.4MiB / 9.715GiB   1.92%
+p7-lag                                   0.00%     18.56MiB / 9.715GiB   0.19%
+p5-api                                   0.13%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  70.34%    2.316GiB / 9.715GiB   23.84%
+codebase-datanode-1                      2.61%     323.3MiB / 9.715GiB   3.25%
+adaptive-recommender-cassandra           1.86%     1.957GiB / 9.715GiB   20.15%
+adaptive-recommender-kafka               16.45%    1.004GiB / 9.715GiB   10.33%
+codebase-namenode-1                      0.78%     402MiB / 9.715GiB     4.04%
+
+## 2026-12-01T13:48:36.663334+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.00%     51.02MiB / 9.715GiB   0.51%
+p7-producer                              17.52%    191.3MiB / 9.715GiB   1.92%
+p7-lag                                   1.19%     19.53MiB / 9.715GiB   0.20%
+p5-api                                   0.12%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  41.91%    2.317GiB / 9.715GiB   23.85%
+codebase-datanode-1                      2.58%     326.6MiB / 9.715GiB   3.28%
+adaptive-recommender-cassandra           1.78%     1.963GiB / 9.715GiB   20.21%
+adaptive-recommender-kafka               19.26%    1.01GiB / 9.715GiB    10.40%
+codebase-namenode-1                      3.27%     402.2MiB / 9.715GiB   4.04%
+
+## 2026-12-01T13:48:48.872594+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   1.10%     51.02MiB / 9.715GiB   0.51%
+p7-producer                              16.08%    178MiB / 9.715GiB     1.79%
+p7-lag                                   0.00%     18.63MiB / 9.715GiB   0.19%
+p5-api                                   0.11%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  164.33%   2.325GiB / 9.715GiB   23.93%
+codebase-datanode-1                      1.86%     327.5MiB / 9.715GiB   3.29%
+adaptive-recommender-cassandra           1.68%     1.977GiB / 9.715GiB   20.36%
+adaptive-recommender-kafka               16.70%    1.02GiB / 9.715GiB    10.50%
+codebase-namenode-1                      2.78%     402.7MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:49:00.396838+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.83%     51.52MiB / 9.715GiB   0.52%
+p7-producer                              21.30%    192MiB / 9.715GiB     1.93%
+p7-lag                                   0.00%     18.66MiB / 9.715GiB   0.19%
+p5-api                                   0.16%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  189.61%   2.342GiB / 9.715GiB   24.10%
+codebase-datanode-1                      1.01%     327.4MiB / 9.715GiB   3.29%
+adaptive-recommender-cassandra           2.16%     1.972GiB / 9.715GiB   20.29%
+adaptive-recommender-kafka               47.85%    1.031GiB / 9.715GiB   10.61%
+codebase-namenode-1                      2.36%     402.8MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:49:12.459805+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   1.21%     52.01MiB / 9.715GiB   0.52%
+p7-producer                              18.71%    192MiB / 9.715GiB     1.93%
+p7-lag                                   1.37%     19.36MiB / 9.715GiB   0.19%
+p5-api                                   0.16%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  122.35%   2.33GiB / 9.715GiB    23.99%
+codebase-datanode-1                      7.14%     327.9MiB / 9.715GiB   3.30%
+adaptive-recommender-cassandra           1.88%     1.972GiB / 9.715GiB   20.30%
+adaptive-recommender-kafka               188.51%   1.098GiB / 9.715GiB   11.30%
+codebase-namenode-1                      12.95%    402.2MiB / 9.715GiB   4.04%
+
+## 2026-12-01T13:49:24.671946+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.26%     52.04MiB / 9.715GiB   0.52%
+p7-producer                              19.50%    192.9MiB / 9.715GiB   1.94%
+p7-lag                                   0.00%     18.71MiB / 9.715GiB   0.19%
+p5-api                                   0.13%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  18.73%    2.336GiB / 9.715GiB   24.04%
+codebase-datanode-1                      2.29%     328.7MiB / 9.715GiB   3.30%
+adaptive-recommender-cassandra           2.06%     1.972GiB / 9.715GiB   20.30%
+adaptive-recommender-kafka               17.44%    1.041GiB / 9.715GiB   10.72%
+codebase-namenode-1                      7.18%     403.3MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:49:36.826227+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.00%     51.32MiB / 9.715GiB   0.52%
+p7-producer                              0.00%     177.2MiB / 9.715GiB   1.78%
+p7-lag                                   0.00%     18.73MiB / 9.715GiB   0.19%
+p5-api                                   0.13%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  83.95%    2.344GiB / 9.715GiB   24.12%
+codebase-datanode-1                      0.74%     328.9MiB / 9.715GiB   3.31%
+adaptive-recommender-cassandra           116.14%   1.973GiB / 9.715GiB   20.31%
+adaptive-recommender-kafka               1.22%     1.046GiB / 9.715GiB   10.77%
+codebase-namenode-1                      1.53%     403.1MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:49:48.999917+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.24%     51.09MiB / 9.715GiB   0.51%
+p7-producer                              0.00%     177.2MiB / 9.715GiB   1.78%
+p7-lag                                   1.60%     18.74MiB / 9.715GiB   0.19%
+p5-api                                   0.45%     59.2MiB / 9.715GiB    0.60%
+codebase-spark-stream-1                  47.65%    2.336GiB / 9.715GiB   24.05%
+codebase-datanode-1                      5.99%     331.2MiB / 9.715GiB   3.33%
+adaptive-recommender-cassandra           5.17%     1.974GiB / 9.715GiB   20.32%
+adaptive-recommender-kafka               3.09%     1.049GiB / 9.715GiB   10.79%
+codebase-namenode-1                      3.14%     403.5MiB / 9.715GiB   4.06%
+
+## 2026-12-01T13:50:00.412664+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   2.86%     51.36MiB / 9.715GiB   0.52%
+p7-lag                                   0.00%     19.38MiB / 9.715GiB   0.19%
+p5-api                                   0.22%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  4.33%     2.335GiB / 9.715GiB   24.03%
+codebase-datanode-1                      0.40%     331.2MiB / 9.715GiB   3.33%
+adaptive-recommender-cassandra           3.32%     1.959GiB / 9.715GiB   20.16%
+adaptive-recommender-kafka               3.55%     1.049GiB / 9.715GiB   10.80%
+codebase-namenode-1                      0.36%     402.8MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:50:12.472775+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.00%     51.59MiB / 9.715GiB   0.52%
+p7-lag                                   0.00%     19.27MiB / 9.715GiB   0.19%
+p5-api                                   0.14%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  1.56%     2.331GiB / 9.715GiB   24.00%
+codebase-datanode-1                      0.10%     330.9MiB / 9.715GiB   3.33%
+adaptive-recommender-cassandra           1.82%     1.959GiB / 9.715GiB   20.16%
+adaptive-recommender-kafka               103.91%   1.049GiB / 9.715GiB   10.80%
+codebase-namenode-1                      0.19%     402.9MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:50:24.673772+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.00%     51.59MiB / 9.715GiB   0.52%
+p7-lag                                   0.00%     19.21MiB / 9.715GiB   0.19%
+p5-api                                   0.10%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  5.69%     2.327GiB / 9.715GiB   23.96%
+codebase-datanode-1                      0.10%     330.8MiB / 9.715GiB   3.33%
+adaptive-recommender-cassandra           1.38%     1.959GiB / 9.715GiB   20.16%
+adaptive-recommender-kafka               163.09%   1.112GiB / 9.715GiB   11.45%
+codebase-namenode-1                      0.14%     402.8MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:50:36.805661+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.00%     51.09MiB / 9.715GiB   0.51%
+p7-lag                                   0.00%     19.02MiB / 9.715GiB   0.19%
+p5-api                                   0.17%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  2.15%     2.324GiB / 9.715GiB   23.92%
+codebase-datanode-1                      3.15%     331.8MiB / 9.715GiB   3.34%
+adaptive-recommender-cassandra           2.83%     1.959GiB / 9.715GiB   20.17%
+adaptive-recommender-kafka               54.11%    1.081GiB / 9.715GiB   11.13%
+codebase-namenode-1                      0.28%     402.8MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:50:48.976288+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   1.43%     51.83MiB / 9.715GiB   0.52%
+p7-lag                                   0.00%     18.75MiB / 9.715GiB   0.19%
+p5-api                                   0.25%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  2.69%     2.321GiB / 9.715GiB   23.89%
+codebase-datanode-1                      0.22%     330.8MiB / 9.715GiB   3.32%
+adaptive-recommender-cassandra           5.30%     1.96GiB / 9.715GiB    20.17%
+adaptive-recommender-kafka               5.21%     1.052GiB / 9.715GiB   10.83%
+codebase-namenode-1                      4.02%     403.6MiB / 9.715GiB   4.06%
+
+## 2026-12-01T13:51:00.496376+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.00%     51.84MiB / 9.715GiB   0.52%
+p7-lag                                   1.44%     19.18MiB / 9.715GiB   0.19%
+p5-api                                   0.18%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  1.80%     2.313GiB / 9.715GiB   23.81%
+codebase-datanode-1                      0.19%     331.3MiB / 9.715GiB   3.33%
+adaptive-recommender-cassandra           47.58%    1.96GiB / 9.715GiB    20.17%
+adaptive-recommender-kafka               2.72%     1.05GiB / 9.715GiB    10.81%
+codebase-namenode-1                      0.28%     402.9MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:51:12.541187+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   1.02%     51.84MiB / 9.715GiB   0.52%
+p7-lag                                   0.00%     18.86MiB / 9.715GiB   0.19%
+p5-api                                   0.28%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  2.88%     2.314GiB / 9.715GiB   23.82%
+codebase-datanode-1                      0.32%     331.6MiB / 9.715GiB   3.33%
+adaptive-recommender-cassandra           4.57%     1.959GiB / 9.715GiB   20.17%
+adaptive-recommender-kafka               2.91%     1.051GiB / 9.715GiB   10.82%
+codebase-namenode-1                      0.41%     403.1MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:51:24.698812+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   8.46%     56.82MiB / 9.715GiB   0.57%
+p7-lag                                   0.00%     18.75MiB / 9.715GiB   0.19%
+p5-api                                   0.29%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  15.05%    2.323GiB / 9.715GiB   23.91%
+codebase-datanode-1                      1.09%     331.8MiB / 9.715GiB   3.34%
+adaptive-recommender-cassandra           14.25%    1.96GiB / 9.715GiB    20.17%
+adaptive-recommender-kafka               2.41%     1.05GiB / 9.715GiB    10.81%
+codebase-namenode-1                      5.26%     403.4MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:51:36.878182+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.19%     55.98MiB / 9.715GiB   0.56%
+p7-lag                                   0.95%     19.14MiB / 9.715GiB   0.19%
+p5-api                                   0.19%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  1.73%     2.324GiB / 9.715GiB   23.92%
+codebase-datanode-1                      0.28%     332MiB / 9.715GiB     3.34%
+adaptive-recommender-cassandra           2.68%     1.953GiB / 9.715GiB   20.10%
+adaptive-recommender-kafka               2.73%     1.05GiB / 9.715GiB    10.81%
+codebase-namenode-1                      0.27%     402.9MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:51:49.058647+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   2.28%     56.25MiB / 9.715GiB   0.57%
+p7-lag                                   0.00%     18.76MiB / 9.715GiB   0.19%
+p5-api                                   0.25%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  16.41%    2.34GiB / 9.715GiB    24.09%
+codebase-datanode-1                      1.49%     332.5MiB / 9.715GiB   3.34%
+adaptive-recommender-cassandra           15.19%    1.953GiB / 9.715GiB   20.11%
+adaptive-recommender-kafka               1.87%     1.049GiB / 9.715GiB   10.80%
+codebase-namenode-1                      5.48%     403.3MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:52:00.556062+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   0.13%     55.98MiB / 9.715GiB   0.56%
+p7-lag                                   0.00%     19.26MiB / 9.715GiB   0.19%
+p5-api                                   0.12%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  1.36%     2.341GiB / 9.715GiB   24.09%
+codebase-datanode-1                      0.11%     332.4MiB / 9.715GiB   3.34%
+adaptive-recommender-cassandra           1.79%     1.953GiB / 9.715GiB   20.10%
+adaptive-recommender-kafka               136.98%   1.106GiB / 9.715GiB   11.39%
+codebase-namenode-1                      0.16%     403.3MiB / 9.715GiB   4.05%
+
+## 2026-12-01T13:52:12.629974+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-43733515bf13   4.58%     56.25MiB / 9.715GiB   0.57%
+p7-lag                                   2.19%     19.01MiB / 9.715GiB   0.19%
+p5-api                                   0.16%     58.95MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  11.40%    2.341GiB / 9.715GiB   24.09%
+codebase-datanode-1                      0.80%     333.2MiB / 9.715GiB   3.35%
+adaptive-recommender-cassandra           10.17%    1.957GiB / 9.715GiB   20.14%
+adaptive-recommender-kafka               95.28%    1.096GiB / 9.715GiB   11.28%
+codebase-namenode-1                      1.05%     403.6MiB / 9.715GiB   4.06%
+
+## 2026-12-01T13:52:24.772783+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+p7-lag                           0.00%     19.34MiB / 9.715GiB   0.19%
+p5-api                           0.22%     58.99MiB / 9.715GiB   0.59%
+codebase-spark-stream-1          1.21%     2.351GiB / 9.715GiB   24.20%
+codebase-datanode-1              0.80%     333.2MiB / 9.715GiB   3.35%
+adaptive-recommender-cassandra   30.79%    1.963GiB / 9.715GiB   20.20%
+adaptive-recommender-kafka       1.96%     1.05GiB / 9.715GiB    10.81%
+codebase-namenode-1              0.34%     402.8MiB / 9.715GiB   4.05%

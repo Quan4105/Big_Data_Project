@@ -1,0 +1,78 @@
+{
+  "provenance": {
+    "git_head": "cef684973b70546ddf1b938c787c9e8ae786da03",
+    "worktree_dirty": true,
+    "worktree_diff_sha256": "a0da2575d8548df05738ce6c34f528d8fc7c45e078ed4370abfa4500d7a972ef",
+    "untracked_count": 122
+  },
+  "job": "course_evidence",
+  "task": "P3-T5/T6",
+  "run_id": "20261130T125318Z",
+  "gold_run_id": "20261130T085535Z",
+  "report": "evidence/batch/course-evidence-20261130T125318Z.md",
+  "facts": {
+    "pivot_wide_sum": 1700955,
+    "unpivot_long_sum": 1700955,
+    "broadcast": {
+      "seconds": 2.02,
+      "has_BroadcastHashJoin": true
+    },
+    "sort_merge": {
+      "seconds": 2.88,
+      "has_SortMergeJoin": true
+    },
+    "join_results_equal": true,
+    "pruning": {
+      "day": "2019-10-15",
+      "metadata": {
+        "files_total": 459,
+        "records_total": 109950743,
+        "files_2019_10_15": 8,
+        "records_2019_10_15": 1542225
+      },
+      "snapshots": 2,
+      "partitions": 61,
+      "one_day_resultDataFiles": 8,
+      "one_day_skippedDataFiles": 222,
+      "full_resultDataFiles": 459
+    },
+    "cache_seconds": {
+      "uncached": [
+        1.65,
+        1.42,
+        1.19
+      ],
+      "cached": [
+        3.35,
+        0.14,
+        0.2
+      ]
+    },
+    "time_travel": {
+      "first_snapshot_id": 3076207895252913781,
+      "count_now": 5,
+      "count_version_as_of_first": 3
+    },
+    "partition_evolution": {
+      "specs": [
+        0,
+        1
+      ]
+    },
+    "scratch_tables": [
+      "lake.scratch.tt_demo",
+      "lake.scratch.part_demo"
+    ]
+  },
+  "runtime_seconds": {
+    "window": 10.1,
+    "pivot": 7.8,
+    "custom aggregation": 32.0,
+    "joins": 5.4,
+    "pruning": 12.8,
+    "cache": 8.1,
+    "iceberg": 8.8
+  },
+  "runtime_seconds_total": 84.9,
+  "iceberg_vectorization_enabled": false
+}

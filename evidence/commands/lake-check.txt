@@ -1,0 +1,20 @@
+# lake-check 2026-11-30T03:33:04.175937+00:00
+provenance: {"git_head": "cef684973b70546ddf1b938c787c9e8ae786da03", "worktree_dirty": true, "worktree_diff_sha256": "a582ba44fcfcf687fb6109d6743036fbad8e142ec268a67845a7875e97010fee", "untracked_count": 68}
+spark.jars.packages: org.apache.iceberg:iceberg-spark-runtime-3.5_2.12:1.6.1,com.datastax.spark:spark-cassandra-connector_2.12:3.5.1
+spark 3.5.8; iceberg Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)
+resolved jars: com.datastax.spark_spark-cassandra-connector-driver_2.12-3.5.1.jar, com.datastax.spark_spark-cassandra-connector_2.12-3.5.1.jar, org.apache.cassandra_java-driver-core-shaded-4.18.1.jar, org.apache.cassandra_java-driver-mapper-runtime-4.18.1.jar, org.apache.cassandra_java-driver-query-builder-4.18.1.jar, org.apache.iceberg_iceberg-spark-runtime-3.5_2.12-1.6.1.jar
+warehouse: hdfs://namenode:8020/warehouse
+select: [(1, 'first'), (2, 'first'), (3, 'second')]
+snapshot 144335025652914844 append 2026-11-30 03:33:42.583000
+snapshot 324120397522095297 append 2026-11-30 03:33:54.937000
+time travel VERSION AS OF 144335025652914844: 2 rows
+data files: 3; first: hdfs://namenode:8020/warehouse/scratch/probe/data/ts_day=2019-11-01/00000-4-d24b8698-ba5f-42dd-8b1d-d6bb18eaaa6a-0-00001.parquet
+dropped lake.scratch.probe (PURGE)
+cassandra ecommerce.product_stats schema: struct<product_id:bigint,average_price:double,brand:string,category_code:string,event_count:bigint,popularity_score:double,unique_users:bigint,updated_at:timestamp>
+cassandra ecommerce.product_stats rows: 4
+[PASSED] select returns 3 rows after 2 inserts
+[PASSED] 2 snapshots (append, append)
+[PASSED] time travel to first snapshot sees 2 rows
+[PASSED] data files on the HDFS warehouse
+[PASSED] cassandra connector read
+LAKE CHECK OK

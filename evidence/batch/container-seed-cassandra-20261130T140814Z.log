@@ -1,0 +1,681 @@
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+com.datastax.spark#spark-cassandra-connector_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-409e87b2-1b8c-4650-9f4e-b22f079eace7;1.0
+	confs: [default]
+	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+	found com.datastax.spark#spark-cassandra-connector_2.12;3.5.1 in central
+	found com.datastax.spark#spark-cassandra-connector-driver_2.12;3.5.1 in central
+	found org.scala-lang.modules#scala-collection-compat_2.12;2.11.0 in central
+	found org.apache.cassandra#java-driver-core-shaded;4.18.1 in central
+	found com.datastax.oss#native-protocol;1.5.1 in central
+	found com.datastax.oss#java-driver-shaded-guava;25.1-jre-graal-sub-1 in central
+	found com.typesafe#config;1.4.1 in central
+	found org.slf4j#slf4j-api;1.7.26 in central
+	found io.dropwizard.metrics#metrics-core;4.1.18 in central
+	found org.hdrhistogram#HdrHistogram;2.1.12 in central
+	found org.reactivestreams#reactive-streams;1.0.3 in central
+	found org.apache.cassandra#java-driver-mapper-runtime;4.18.1 in central
+	found org.apache.cassandra#java-driver-query-builder;4.18.1 in central
+	found org.apache.commons#commons-lang3;3.10 in central
+	found com.thoughtworks.paranamer#paranamer;2.8 in central
+	found org.scala-lang#scala-reflect;2.12.19 in central
+:: resolution report :: resolve 407ms :: artifacts dl 17ms
+	:: modules in use:
+	com.datastax.oss#java-driver-shaded-guava;25.1-jre-graal-sub-1 from central in [default]
+	com.datastax.oss#native-protocol;1.5.1 from central in [default]
+	com.datastax.spark#spark-cassandra-connector-driver_2.12;3.5.1 from central in [default]
+	com.datastax.spark#spark-cassandra-connector_2.12;3.5.1 from central in [default]
+	com.thoughtworks.paranamer#paranamer;2.8 from central in [default]
+	com.typesafe#config;1.4.1 from central in [default]
+	io.dropwizard.metrics#metrics-core;4.1.18 from central in [default]
+	org.apache.cassandra#java-driver-core-shaded;4.18.1 from central in [default]
+	org.apache.cassandra#java-driver-mapper-runtime;4.18.1 from central in [default]
+	org.apache.cassandra#java-driver-query-builder;4.18.1 from central in [default]
+	org.apache.commons#commons-lang3;3.10 from central in [default]
+	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+	org.hdrhistogram#HdrHistogram;2.1.12 from central in [default]
+	org.reactivestreams#reactive-streams;1.0.3 from central in [default]
+	org.scala-lang#scala-reflect;2.12.19 from central in [default]
+	org.scala-lang.modules#scala-collection-compat_2.12;2.11.0 from central in [default]
+	org.slf4j#slf4j-api;1.7.26 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   17  |   0   |   0   |   0   ||   17  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-409e87b2-1b8c-4650-9f4e-b22f079eace7
+	confs: [default]
+	0 artifacts copied, 17 already retrieved (0kB/10ms)
+26/11/30 14:08:19 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+  [gates] 5.8 s
+  [schema] 16.4 s
+[seed] product_stats: gold=115879 cassandra=115879 equal=True (38.2 s)
+[seed] category_popularity: gold=31883 cassandra=31883 equal=True (1.3 s)
+[seed] user_brand_affinity: gold=692480 cassandra=692480 equal=True (137.3 s)
+
+[Stage 0:>                                                          (0 + 3) / 3]
+
+                                                                                
+
+[Stage 2:>                                                          (0 + 4) / 4]
+
+                                                                                
+
+[Stage 5:>                                                         (0 + 4) / 13]
+
+[Stage 5:====>                                                     (1 + 4) / 13]
+
+[Stage 5:========>                                                 (2 + 4) / 13]
+
+[Stage 5:=================>                                        (4 + 4) / 13]
+
+[Stage 5:======================>                                   (5 + 4) / 13]
+
+[Stage 5:==========================>                               (6 + 4) / 13]
+
+[Stage 5:===============================>                          (7 + 4) / 13]
+
+[Stage 5:===================================>                      (8 + 4) / 13]
+
+[Stage 5:========================================>                 (9 + 4) / 13]
+
+[Stage 5:===========================================>             (10 + 3) / 13]
+
+[Stage 5:================================================>        (11 + 2) / 13]
+
+[Stage 5:====================================================>    (12 + 1) / 13]
+
+                                                                                
+
+[Stage 20:>                                                         (0 + 2) / 2]
+
+[Stage 20:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 27:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 34:>                                                         (0 + 1) / 1]
+
+[Stage 34:>                                                         (0 + 1) / 1]
+
+[Stage 34:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 35:=================>                                       (4 + 4) / 13]
+
+[Stage 35:==========================>                              (6 + 4) / 13]
+
+[Stage 35:==============================>                          (7 + 4) / 13]
+
+[Stage 35:===============================================>        (11 + 2) / 13]
+
+                                                                                
+
+[Stage 41:>                                                         (0 + 2) / 2]
+26/11/30 14:12:06 ERROR QueryExecutor: Failed to execute: com.datastax.spark.connector.writer.RichBatchStatementWrapper@81aef5e
+com.datastax.oss.driver.api.core.servererrors.WriteTimeoutException: Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+26/11/30 14:12:06 ERROR QueryExecutor: Failed to execute: com.datastax.spark.connector.writer.RichBatchStatementWrapper@7d062aa
+com.datastax.oss.driver.api.core.servererrors.WriteTimeoutException: Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+[Stage 41:>                                                         (0 + 2) / 2]
+
+[Stage 41:>                                                         (0 + 2) / 2]
+26/11/30 14:13:48 ERROR Utils: Aborting task
+java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.commit(CasssandraDriverDataWriterFactory.scala:46)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$5(WriteToDataSourceV2Exec.scala:464)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1397)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/11/30 14:13:48 ERROR DataWritingSparkTask: Aborting commit for partition 0 (task 120, attempt 0, stage 41.0)
+26/11/30 14:13:48 WARN Utils: Suppressing exception in catch: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.abort(CasssandraDriverDataWriterFactory.scala:51)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$10(WriteToDataSourceV2Exec.scala:487)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1408)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/11/30 14:13:48 WARN Utils: Suppressing exception in finally: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.close(CasssandraDriverDataWriterFactory.scala:56)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$13(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1419)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/11/30 14:13:48 ERROR Executor: Exception in task 0.0 in stage 41.0 (TID 120)
+java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.commit(CasssandraDriverDataWriterFactory.scala:46)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$5(WriteToDataSourceV2Exec.scala:464)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1397)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.abort(CasssandraDriverDataWriterFactory.scala:51)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$10(WriteToDataSourceV2Exec.scala:487)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1408)
+		... 15 more
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.close(CasssandraDriverDataWriterFactory.scala:56)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$13(WriteToDataSourceV2Exec.scala:491)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1419)
+		... 15 more
+26/11/30 14:13:48 ERROR Utils: Aborting task
+java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.commit(CasssandraDriverDataWriterFactory.scala:46)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$5(WriteToDataSourceV2Exec.scala:464)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1397)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/11/30 14:13:48 ERROR DataWritingSparkTask: Aborting commit for partition 1 (task 121, attempt 0, stage 41.0)
+26/11/30 14:13:48 WARN Utils: Suppressing exception in catch: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.abort(CasssandraDriverDataWriterFactory.scala:51)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$10(WriteToDataSourceV2Exec.scala:487)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1408)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/11/30 14:13:48 WARN Utils: Suppressing exception in finally: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.close(CasssandraDriverDataWriterFactory.scala:56)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$13(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1419)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/11/30 14:13:48 ERROR Executor: Exception in task 1.0 in stage 41.0 (TID 121)
+java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.commit(CasssandraDriverDataWriterFactory.scala:46)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$5(WriteToDataSourceV2Exec.scala:464)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1397)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.abort(CasssandraDriverDataWriterFactory.scala:51)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$10(WriteToDataSourceV2Exec.scala:487)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1408)
+		... 15 more
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.close(CasssandraDriverDataWriterFactory.scala:56)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$13(WriteToDataSourceV2Exec.scala:491)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1419)
+		... 15 more
+26/11/30 14:13:48 WARN TaskSetManager: Lost task 0.0 in stage 41.0 (TID 120) (6954c72457cb executor driver): java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.commit(CasssandraDriverDataWriterFactory.scala:46)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$5(WriteToDataSourceV2Exec.scala:464)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1397)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.abort(CasssandraDriverDataWriterFactory.scala:51)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$10(WriteToDataSourceV2Exec.scala:487)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1408)
+		... 15 more
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.close(CasssandraDriverDataWriterFactory.scala:56)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$13(WriteToDataSourceV2Exec.scala:491)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1419)
+		... 15 more
+
+26/11/30 14:13:48 ERROR TaskSetManager: Task 0 in stage 41.0 failed 1 times; aborting job
+26/11/30 14:13:48 ERROR AppendDataExec: Data source write support CassandraBulkWrite(org.apache.spark.sql.SparkSession@cddaefe,com.datastax.spark.connector.cql.CassandraConnector@59858326,TableDef(ecommerce,recommendation_candidates,ArrayBuffer(ColumnDef(user_id,PartitionKeyColumn,VarCharType)),ArrayBuffer(ColumnDef(rank,ClusteringColumn(0,ASC),IntType)),Stream(ColumnDef(als_score,RegularColumn,DoubleType), ColumnDef(product_id,RegularColumn,BigIntType), ColumnDef(updated_at,RegularColumn,TimestampType)),Stream(),false,false,Map()),WriteConf(RowsInBatch(50),1000,Partition,LOCAL_QUORUM,false,false,1,Some(4.0),TTLOption(DefaultValue),TimestampOption(DefaultValue),true,None),StructType(StructField(user_id,StringType,true),StructField(rank,IntegerType,true),StructField(product_id,LongType,true),StructField(als_score,DoubleType,true),StructField(updated_at,TimestampType,true)),org.apache.spark.SparkConf@599d7e8a) is aborting.
+26/11/30 14:13:48 ERROR AppendDataExec: Data source write support CassandraBulkWrite(org.apache.spark.sql.SparkSession@cddaefe,com.datastax.spark.connector.cql.CassandraConnector@59858326,TableDef(ecommerce,recommendation_candidates,ArrayBuffer(ColumnDef(user_id,PartitionKeyColumn,VarCharType)),ArrayBuffer(ColumnDef(rank,ClusteringColumn(0,ASC),IntType)),Stream(ColumnDef(als_score,RegularColumn,DoubleType), ColumnDef(product_id,RegularColumn,BigIntType), ColumnDef(updated_at,RegularColumn,TimestampType)),Stream(),false,false,Map()),WriteConf(RowsInBatch(50),1000,Partition,LOCAL_QUORUM,false,false,1,Some(4.0),TTLOption(DefaultValue),TimestampOption(DefaultValue),true,None),StructType(StructField(user_id,StringType,true),StructField(rank,IntegerType,true),StructField(product_id,LongType,true),StructField(als_score,DoubleType,true),StructField(updated_at,TimestampType,true)),org.apache.spark.SparkConf@599d7e8a) aborted.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/app/src/adaptive_recommender/batch/publish_serving.py", line 215, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/app/src/adaptive_recommender/batch/publish_serving.py", line 196, in main
+    counts = publish(spark, tables, settings.cassandra_keyspace, args.gold_run_id, args.als_run_id, evidence)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/adaptive_recommender/batch/publish_serving.py", line 134, in publish
+    keyspace=keyspace, table=table).mode("append").save()
+                                                   ^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/readwriter.py", line 1461, in save
+    self._jwrite.save()
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/errors/exceptions/captured.py", line 179, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/protocol.py", line 327, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling o235.save.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Task 0 in stage 41.0 failed 1 times, most recent failure: Lost task 0.0 in stage 41.0 (TID 120) (6954c72457cb executor driver): java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.commit(CasssandraDriverDataWriterFactory.scala:46)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$5(WriteToDataSourceV2Exec.scala:464)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1397)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.abort(CasssandraDriverDataWriterFactory.scala:51)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$10(WriteToDataSourceV2Exec.scala:487)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1408)
+		... 15 more
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.close(CasssandraDriverDataWriterFactory.scala:56)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$13(WriteToDataSourceV2Exec.scala:491)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1419)
+		... 15 more
+
+Driver stacktrace:
+	at org.apache.spark.scheduler.DAGScheduler.failJobAndIndependentStages(DAGScheduler.scala:2898)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:2834)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:2833)
+	at scala.collection.mutable.ResizableArray.foreach(ResizableArray.scala:62)
+	at scala.collection.mutable.ResizableArray.foreach$(ResizableArray.scala:55)
+	at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:49)
+	at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:2833)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:1253)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:1253)
+	at scala.Option.foreach(Option.scala:407)
+	at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:1253)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:3102)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:3036)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:3025)
+	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:49)
+	at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:995)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2393)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.writeWithV2(WriteToDataSourceV2Exec.scala:390)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.writeWithV2$(WriteToDataSourceV2Exec.scala:364)
+	at org.apache.spark.sql.execution.datasources.v2.AppendDataExec.writeWithV2(WriteToDataSourceV2Exec.scala:230)
+	at org.apache.spark.sql.execution.datasources.v2.V2ExistingTableWriteExec.run(WriteToDataSourceV2Exec.scala:342)
+	at org.apache.spark.sql.execution.datasources.v2.V2ExistingTableWriteExec.run$(WriteToDataSourceV2Exec.scala:341)
+	at org.apache.spark.sql.execution.datasources.v2.AppendDataExec.run(WriteToDataSourceV2Exec.scala:230)
+	at org.apache.spark.sql.execution.datasources.v2.V2CommandExec.result$lzycompute(V2CommandExec.scala:43)
+	at org.apache.spark.sql.execution.datasources.v2.V2CommandExec.result(V2CommandExec.scala:43)
+	at org.apache.spark.sql.execution.datasources.v2.V2CommandExec.executeCollect(V2CommandExec.scala:49)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.$anonfun$applyOrElse$1(QueryExecution.scala:107)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$6(SQLExecution.scala:125)
+	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:201)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$1(SQLExecution.scala:108)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:66)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.applyOrElse(QueryExecution.scala:107)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.applyOrElse(QueryExecution.scala:98)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.$anonfun$transformDownWithPruning$1(TreeNode.scala:461)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:76)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDownWithPruning(TreeNode.scala:461)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.org$apache$spark$sql$catalyst$plans$logical$AnalysisHelper$$super$transformDownWithPruning(LogicalPlan.scala:32)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning(AnalysisHelper.scala:267)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning$(AnalysisHelper.scala:263)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:32)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:32)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDown(TreeNode.scala:437)
+	at org.apache.spark.sql.execution.QueryExecution.eagerlyExecuteCommands(QueryExecution.scala:98)
+	at org.apache.spark.sql.execution.QueryExecution.commandExecuted$lzycompute(QueryExecution.scala:85)
+	at org.apache.spark.sql.execution.QueryExecution.commandExecuted(QueryExecution.scala:83)
+	at org.apache.spark.sql.execution.QueryExecution.assertCommandExecuted(QueryExecution.scala:142)
+	at org.apache.spark.sql.DataFrameWriter.runCommand(DataFrameWriter.scala:869)
+	at org.apache.spark.sql.DataFrameWriter.saveInternal(DataFrameWriter.scala:315)
+	at org.apache.spark.sql.DataFrameWriter.save(DataFrameWriter.scala:251)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+	at scala.Option.map(Option.scala:230)
+	at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+	at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.commit(CasssandraDriverDataWriterFactory.scala:46)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$5(WriteToDataSourceV2Exec.scala:464)
+	at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1397)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run(WriteToDataSourceV2Exec.scala:491)
+	at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.run$(WriteToDataSourceV2Exec.scala:430)
+	at org.apache.spark.sql.execution.datasources.v2.DataWritingSparkTask$.run(WriteToDataSourceV2Exec.scala:496)
+	at org.apache.spark.sql.execution.datasources.v2.V2TableWriteExec.$anonfun$writeWithV2$2(WriteToDataSourceV2Exec.scala:393)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	... 1 more
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.abort(CasssandraDriverDataWriterFactory.scala:51)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$10(WriteToDataSourceV2Exec.scala:487)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1408)
+		... 15 more
+	Suppressed: java.io.IOException: Failed to write statements to ecommerce.recommendation_candidates. The
+latest exception was
+  Cassandra timeout during SIMPLE write query at consistency LOCAL_QUORUM (1 replica were required but only 0 acknowledged the write)
+
+Please check the executor logs for more exceptions and information
+             
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.$anonfun$close$2(TableWriter.scala:282)
+		at scala.Option.map(Option.scala:230)
+		at com.datastax.spark.connector.writer.AsyncStatementWriter.close(TableWriter.scala:277)
+		at com.datastax.spark.connector.datasource.CassandraDriverDataWriter.close(CasssandraDriverDataWriterFactory.scala:56)
+		at org.apache.spark.sql.execution.datasources.v2.WritingSparkTask.$anonfun$run$13(WriteToDataSourceV2Exec.scala:491)
+		at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1419)
+		... 15 more
+

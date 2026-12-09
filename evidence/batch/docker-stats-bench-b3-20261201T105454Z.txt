@@ -1,0 +1,29 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during bench-b3 --reps 5 (every 30s after 15s)
+
+## 2026-12-01T10:55:13.536961+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b3-20261201t105454z   83.95%    195.6MiB / 9.715GiB   1.97%
+codebase-datanode-1            0.35%     281.8MiB / 9.715GiB   2.83%
+codebase-namenode-1            0.33%     389.2MiB / 9.715GiB   3.91%
+# disk free (repo drive): 44.48 GiB
+
+## 2026-12-01T10:55:45.949384+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b3-20261201t105454z   378.68%   2.199GiB / 9.715GiB   22.63%
+codebase-datanode-1            39.39%    475.2MiB / 9.715GiB   4.78%
+codebase-namenode-1            9.99%     393.6MiB / 9.715GiB   3.96%
+# disk free (repo drive): 44.48 GiB
+
+## 2026-12-01T10:56:18.472744+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b3-20261201t105454z   438.03%   2.645GiB / 9.715GiB   27.23%
+codebase-datanode-1            8.66%     567.9MiB / 9.715GiB   5.71%
+codebase-namenode-1            0.16%     414MiB / 9.715GiB     4.16%
+# disk free (repo drive): 44.48 GiB
+
+## 2026-12-01T10:56:50.926267+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b3-20261201t105454z   324.29%   2.721GiB / 9.715GiB   28.01%
+codebase-datanode-1            2.00%     612.7MiB / 9.715GiB   6.16%
+codebase-namenode-1            3.23%     422.4MiB / 9.715GiB   4.25%
+# disk free (repo drive): 44.48 GiB

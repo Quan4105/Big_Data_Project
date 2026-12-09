@@ -1,0 +1,33 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during e2e-fixture (every 10s after 20s)
+
+## 2026-12-01T09:16:55.948558+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-7c2d584c3b74   218.80%   853.5MiB / 9.715GiB   8.58%
+codebase-datanode-1                      1.82%     376.8MiB / 9.715GiB   3.79%
+adaptive-recommender-cassandra           1.63%     2.101GiB / 9.715GiB   21.63%
+adaptive-recommender-kafka               0.91%     345.7MiB / 9.715GiB   3.47%
+codebase-namenode-1                      4.66%     404.1MiB / 9.715GiB   4.06%
+
+## 2026-12-01T09:17:08.078057+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-7c2d584c3b74   11.62%    930.5MiB / 9.715GiB   9.35%
+codebase-datanode-1                      0.27%     376.8MiB / 9.715GiB   3.79%
+adaptive-recommender-cassandra           4.14%     2.101GiB / 9.715GiB   21.63%
+adaptive-recommender-kafka               2.32%     345.8MiB / 9.715GiB   3.48%
+codebase-namenode-1                      0.50%     404.9MiB / 9.715GiB   4.07%
+
+## 2026-12-01T09:17:20.231217+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-7c2d584c3b74   24.60%    997.3MiB / 9.715GiB   10.02%
+codebase-datanode-1                      0.12%     377.4MiB / 9.715GiB   3.79%
+adaptive-recommender-cassandra           49.99%    2.102GiB / 9.715GiB   21.64%
+adaptive-recommender-kafka               24.40%    348.8MiB / 9.715GiB   3.51%
+codebase-namenode-1                      2.39%     411.4MiB / 9.715GiB   4.14%
+
+## 2026-12-01T09:17:32.392794+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-7c2d584c3b74   9.77%     1017MiB / 9.715GiB    10.22%
+codebase-datanode-1                      0.58%     379.2MiB / 9.715GiB   3.81%
+adaptive-recommender-cassandra           1.60%     2.102GiB / 9.715GiB   21.63%
+adaptive-recommender-kafka               176.64%   409.4MiB / 9.715GiB   4.12%
+codebase-namenode-1                      1.05%     412MiB / 9.715GiB     4.14%

@@ -1,0 +1,45 @@
+[2026-12-02T02:52:18.730+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-02T02:52:18.750+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_batch.bronze manual__2026-12-02T02:51:45+00:00 [queued]>
+[2026-12-02T02:52:18.755+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_batch.bronze manual__2026-12-02T02:51:45+00:00 [queued]>
+[2026-12-02T02:52:18.755+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-12-02T02:52:18.928+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): bronze> on 2026-12-02 02:51:45+00:00
+[2026-12-02T02:52:18.931+0000] {standard_task_runner.py:64} INFO - Started process 368 to run task
+[2026-12-02T02:52:18.935+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'daily_batch', 'bronze', 'manual__2026-12-02T02:51:45+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/daily_batch.py', '--cfg-path', '/tmp/tmpod5fwnwc']
+[2026-12-02T02:52:18.938+0000] {standard_task_runner.py:91} INFO - Job 11: Subtask bronze
+[2026-12-02T02:52:19.119+0000] {task_command.py:426} INFO - Running <TaskInstance: daily_batch.bronze manual__2026-12-02T02:51:45+00:00 [running]> on host 7b6a527639d0
+[2026-12-02T02:52:19.591+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='adaptive-recommender' AIRFLOW_CTX_DAG_ID='daily_batch' AIRFLOW_CTX_TASK_ID='bronze' AIRFLOW_CTX_EXECUTION_DATE='2026-12-02T02:51:45+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-02T02:51:45+00:00'
+[2026-12-02T02:52:19.592+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-02T02:52:19.603+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-12-02T02:52:19.604+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'docker compose -p codebase --project-directory "$HOST_PROJECT_DIR" -f /opt/project/docker-compose.yml run --rm --no-deps -T -e SPARK_DRIVER_MEMORY=4g -e SPARK_SHUFFLE_PARTITIONS=64 spark-runner python -m adaptive_recommender.batch.build_bronze --month 10 --skip-if-loaded --run-id 20261202T025145Z']
+[2026-12-02T02:52:19.611+0000] {subprocess.py:86} INFO - Output:
+[2026-12-02T02:52:19.755+0000] {subprocess.py:93} INFO - time="2026-12-02T02:52:19Z" level=warning msg="Found orphan containers ([p3-bench-b3-20261201t103848z]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-02T02:52:40.064+0000] {subprocess.py:93} INFO - :: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+[2026-12-02T02:52:40.295+0000] {subprocess.py:93} INFO - Ivy Default Cache set to: /root/.ivy2/cache
+[2026-12-02T02:52:40.296+0000] {subprocess.py:93} INFO - The jars for the packages stored in: /root/.ivy2/jars
+[2026-12-02T02:52:40.300+0000] {subprocess.py:93} INFO - org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+[2026-12-02T02:52:40.302+0000] {subprocess.py:93} INFO - :: resolving dependencies :: org.apache.spark#spark-submit-parent-46ed73f8-1eba-41a4-a6a8-b66494d0172c;1.0
+[2026-12-02T02:52:40.302+0000] {subprocess.py:93} INFO - 	confs: [default]
+[2026-12-02T02:52:40.677+0000] {subprocess.py:93} INFO - 	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+[2026-12-02T02:52:40.729+0000] {subprocess.py:93} INFO - :: resolution report :: resolve 384ms :: artifacts dl 43ms
+[2026-12-02T02:52:40.730+0000] {subprocess.py:93} INFO - 	:: modules in use:
+[2026-12-02T02:52:40.731+0000] {subprocess.py:93} INFO - 	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+[2026-12-02T02:52:40.731+0000] {subprocess.py:93} INFO - 	---------------------------------------------------------------------
+[2026-12-02T02:52:40.732+0000] {subprocess.py:93} INFO - 	|                  |            modules            ||   artifacts   |
+[2026-12-02T02:52:40.732+0000] {subprocess.py:93} INFO - 	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+[2026-12-02T02:52:40.733+0000] {subprocess.py:93} INFO - 	---------------------------------------------------------------------
+[2026-12-02T02:52:40.734+0000] {subprocess.py:93} INFO - 	|      default     |   1   |   0   |   0   |   0   ||   1   |   0   |
+[2026-12-02T02:52:40.734+0000] {subprocess.py:93} INFO - 	---------------------------------------------------------------------
+[2026-12-02T02:52:40.738+0000] {subprocess.py:93} INFO - :: retrieving :: org.apache.spark#spark-submit-parent-46ed73f8-1eba-41a4-a6a8-b66494d0172c
+[2026-12-02T02:52:40.739+0000] {subprocess.py:93} INFO - 	confs: [default]
+[2026-12-02T02:52:40.763+0000] {subprocess.py:93} INFO - 	0 artifacts copied, 1 already retrieved (0kB/26ms)
+[2026-12-02T02:52:41.877+0000] {subprocess.py:93} INFO - 26/12/02 02:52:41 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-12-02T02:52:42.950+0000] {subprocess.py:93} INFO - Setting default log level to "WARN".
+[2026-12-02T02:52:42.950+0000] {subprocess.py:93} INFO - To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[2026-12-02T02:52:58.542+0000] {subprocess.py:93} INFO - [bronze] 2019-Oct.csv: already landed (42,448,764 rows) - skipped (--skip-if-loaded); BRONZE UP TO DATE
+[2026-12-02T02:53:08.423+0000] {subprocess.py:93} INFO - [bronze] manifest: evidence/batch/bronze-20261202T025145Z.json ; BRONZE OK
+[2026-12-02T02:53:10.674+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-12-02T02:53:10.674+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-02T02:53:10.841+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=daily_batch, task_id=bronze, run_id=manual__2026-12-02T02:51:45+00:00, execution_date=20261202T025145, start_date=20261202T025218, end_date=20261202T025310
+[2026-12-02T02:53:11.043+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-02T02:53:11.058+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-02T02:53:11.261+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,6 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during eval --stage test --test-label chosen (every 30s after 15s)
+
+## 2026-12-01T08:53:25.054074+00:00
+NAME                       CPU %     MEM USAGE / LIMIT     MEM %
+p3-eval-20261201t085307z   20.41%    118.7MiB / 9.715GiB   1.19%
+# disk free (repo drive): 49.74 GiB

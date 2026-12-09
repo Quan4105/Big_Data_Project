@@ -1,0 +1,22 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during quality --layer als --run-id 20261130T122844Z (every 30s after 15s)
+
+## 2026-11-30T12:52:07.296277+00:00
+NAME                                               CPU %     MEM USAGE / LIMIT     MEM %
+p3-quality-als-20261130t122844z-20261130t125150z   455.68%   4.302GiB / 9.715GiB   44.29%
+codebase-datanode-1                                0.23%     624.8MiB / 9.715GiB   6.28%
+codebase-namenode-1                                0.20%     428.9MiB / 9.715GiB   4.31%
+# disk free (repo drive): 50.22 GiB
+
+## 2026-11-30T12:52:39.300440+00:00
+NAME                                               CPU %     MEM USAGE / LIMIT     MEM %
+p3-quality-als-20261130t122844z-20261130t125150z   379.72%   4.588GiB / 9.715GiB   47.23%
+codebase-datanode-1                                0.08%     625.4MiB / 9.715GiB   6.29%
+codebase-namenode-1                                0.14%     429MiB / 9.715GiB     4.31%
+# disk free (repo drive): 50.22 GiB
+
+## 2026-11-30T12:53:11.721592+00:00
+NAME                                               CPU %     MEM USAGE / LIMIT     MEM %
+p3-quality-als-20261130t122844z-20261130t125150z   215.06%   2.069GiB / 9.715GiB   21.30%
+codebase-datanode-1                                6.84%     627.7MiB / 9.715GiB   6.31%
+codebase-namenode-1                                4.23%     429.2MiB / 9.715GiB   4.31%
+# disk free (repo drive): 50.22 GiB

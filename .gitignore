@@ -1,0 +1,28 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+node_modules/
+data/raw/
+data/generated/
+data/checkpoints/
+evidence/logs/
+evidence/metrics/*
+!evidence/metrics/api-metrics-sample-*.txt
+.DS_Store
+.gstack/
+*.crc
+spark-warehouse/
+metastore_db/
+derby.log
+
+# JVM crash dumps (P3: evidence/logs/hs_err_* are the kept copies)
+hs_err_pid*.log
+core.*
+replay_pid*.log
+# Course slides (lecturer's material, not part of the repository)
+Slides/

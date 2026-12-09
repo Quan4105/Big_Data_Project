@@ -1,0 +1,26 @@
+# DAG import check  2026-12-02T02:51:04.322878+00:00
+airflow version: 2.9.3
+
+$ airflow dags list-import-errors
+No data found
+
+
+$ airflow dags list -o json
+[{"dag_id": "daily_batch", "fileloc": "/opt/airflow/dags/daily_batch.py", "owners": ["adaptive-recommender"], "is_paused": "True"}]
+
+$ airflow tasks list daily_batch --tree
+<Task(BashOperator): mount_check>
+    <Task(BashSensor): sensor_raw_input>
+        <Task(BashOperator): bronze>
+            <Task(BashOperator): quality_bronze>
+                <Task(BashOperator): silver>
+                    <Task(BashOperator): quality_silver>
+                        <Task(BashOperator): gold>
+                            <Task(BashOperator): quality_gold>
+                                <Task(BashOperator): train_als>
+                                    <Task(BashOperator): quality_als>
+                                        <Task(BashOperator): publish>
+
+paused at creation: is_paused=True schedule={'__type': 'CronExpression', 'value': '@daily'} catchup=None
+
+RESULT: NO IMPORT ERRORS

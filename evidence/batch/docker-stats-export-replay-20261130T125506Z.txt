@@ -1,0 +1,36 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during export-replay  (every 30s after 15s)
+
+## 2026-11-30T12:55:23.788398+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t125506z   392.81%   928.5MiB / 9.715GiB   9.33%
+codebase-datanode-1                 2.83%     709.4MiB / 9.715GiB   7.13%
+codebase-namenode-1                 4.53%     473.2MiB / 9.715GiB   4.76%
+# disk free (repo drive): 50.22 GiB
+
+## 2026-11-30T12:55:55.900287+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t125506z   209.09%   3.604GiB / 9.715GiB   37.10%
+codebase-datanode-1                 0.23%     842.5MiB / 9.715GiB   8.47%
+codebase-namenode-1                 0.33%     472.8MiB / 9.715GiB   4.75%
+# disk free (repo drive): 50.16 GiB
+
+## 2026-11-30T12:56:27.527899+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t125506z   223.68%   4.003GiB / 9.715GiB   41.20%
+codebase-datanode-1                 0.10%     997.7MiB / 9.715GiB   10.03%
+codebase-namenode-1                 0.15%     473MiB / 9.715GiB     4.75%
+# disk free (repo drive): 50.08 GiB
+
+## 2026-11-30T12:56:59.540018+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t125506z   246.04%   3.354GiB / 9.715GiB   34.53%
+codebase-datanode-1                 0.12%     1.073GiB / 9.715GiB   11.04%
+codebase-namenode-1                 0.14%     473.2MiB / 9.715GiB   4.76%
+# disk free (repo drive): 49.99 GiB
+
+## 2026-11-30T12:57:31.632743+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t125506z   237.26%   2.695GiB / 9.715GiB   27.74%
+codebase-datanode-1                 2.41%     1.215GiB / 9.715GiB   12.51%
+codebase-namenode-1                 0.48%     473.1MiB / 9.715GiB   4.76%
+# disk free (repo drive): 49.92 GiB

@@ -1,0 +1,14 @@
+# P3-T8 seed Cassandra  run_id=20261130T140814Z
+gold_run_id=20261130T085535Z (gate gold-20261130T085535Z-20261130T122621Z)
+als_run_id=20261130T122844Z (gate als-20261130T122844Z-20261130T125309Z)
+spark.sql.iceberg.vectorization.enabled=false
+cassandra output settings: {"spark.cassandra.output.concurrent.writes": "1", "spark.cassandra.output.batch.grouping.key": "partition", "spark.cassandra.output.batch.size.rows": "50", "spark.cassandra.output.throughputMBPerSec": "4", "spark.cassandra.query.retry.count": "10"}; coalesce(2) before every write
+order: ['product_stats', 'category_popularity', 'user_brand_affinity', 'recommendation_candidates']
+truncate flag: True
+rows BEFORE truncating (all 4 published tables): {"recommendation_candidates": 9324253, "product_stats": 0, "category_popularity": 0, "user_brand_affinity": 0}
+
+additive schema changes / truncations: ["CREATE TABLE IF NOT EXISTS category_popularity", "CREATE TABLE IF NOT EXISTS user_brand_affinity", "TRUNCATE recommendation_candidates", "TRUNCATE product_stats", "TRUNCATE category_popularity", "TRUNCATE user_brand_affinity"]
+
+product_stats: gold=115879 cassandra=115879 equal=True (38.2 s)
+category_popularity: gold=31883 cassandra=31883 equal=True (1.3 s)
+user_brand_affinity: gold=692480 cassandra=692480 equal=True (137.3 s)

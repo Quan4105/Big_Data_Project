@@ -1,0 +1,34 @@
+{
+  "config_version": "2026-12-01-p6-validated",
+  "weights": {
+    "als": 0.1,
+    "session_intent": 0.65,
+    "popularity": 0.2,
+    "brand": 0.05
+  },
+  "intent_half_life_minutes": 5,
+  "candidate_expansion": true,
+  "expansion_per_category": 20,
+  "expansion_top_categories": 2,
+  "expansion_min_share": 0.2,
+  "decay_reference": "auto",
+  "exclude_purchased_in_session": false,
+  "session_weights": {
+    "view": 1.0,
+    "cart": 4.0,
+    "remove_from_cart": -3.0,
+    "purchase": 5.0
+  },
+  "als_interaction_weights": {
+    "view": 1.0,
+    "cart": 3.0,
+    "purchase": 5.0
+  },
+  "selection": {
+    "method": "plan2 section 6 / P6-T5: grid on the validation split, NDCG@10 (all points), tie -> category_shift NDCG@10",
+    "validation_ndcg10_all": 0.13137635669636485,
+    "validation_ndcg10_category_shift": 0.11981873532168624,
+    "points_run_id": "20261201T064027Z",
+    "decision": "D-30"
+  }
+}

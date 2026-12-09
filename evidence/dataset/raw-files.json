@@ -1,0 +1,39 @@
+{
+  "generated_by": "scripts/checksum_raw.py",
+  "generated_at_utc": "2026-11-30T01:38:26.603296+00:00",
+  "runtime_seconds": 704.6,
+  "expected_header": "event_time,event_type,product_id,category_id,category_code,brand,price,user_id,user_session",
+  "files": [
+    {
+      "name": "2019-Oct.csv",
+      "bytes": 5668612855,
+      "sha256": "fedd938409b5f836ec89b39c861b13dad99fc7cd9beb1fddd97a2d50488b5b80",
+      "mtime_utc": "2026-11-29T13:48:32.793631+00:00",
+      "header": "event_time,event_type,product_id,category_id,category_code,brand,price,user_id,user_session",
+      "header_columns": 9,
+      "header_ok": true
+    },
+    {
+      "name": "2019-Nov.csv",
+      "bytes": 9006762395,
+      "sha256": "addd9a27ed99abdece368019ebfba19568972c7fcbe949db3484aab8a3bcffec",
+      "mtime_utc": "2026-11-29T13:53:44.090901+00:00",
+      "header": "event_time,event_type,product_id,category_id,category_code,brand,price,user_id,user_session",
+      "header_columns": 9,
+      "header_ok": true
+    }
+  ],
+  "disk_free_at_run": {
+    "path": "D:\\",
+    "free_bytes": 81503920128,
+    "free_gib": 75.9,
+    "total_bytes": 350106939392
+  },
+  "problems": [],
+  "provenance": {
+    "git_head": "cef684973b70546ddf1b938c787c9e8ae786da03",
+    "worktree_dirty": true,
+    "worktree_diff_sha256": "a2e64e3e67e32e757b4ea728d9be0fc5d23d62fbd45cc2c6976af6783240893e",
+    "untracked_count": 59
+  }
+}

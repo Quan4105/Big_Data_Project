@@ -1,0 +1,7 @@
+{"config_version": "2026-11-29-hypothesis",
+ "weights": {"als": 0.50, "session_intent": 0.35, "popularity": 0.10, "brand": 0.05},
+ "intent_half_life_minutes": 10, "candidate_expansion": true,
+ "expansion_per_category": 20, "expansion_top_categories": 2, "expansion_min_share": 0.2,
+ "decay_reference": "auto", "exclude_purchased_in_session": false,
+ "session_weights": {"view": 1.0, "cart": 4.0, "remove_from_cart": -3.0, "purchase": 5.0},
+ "als_interaction_weights": {"view": 1.0, "cart": 3.0, "purchase": 5.0}}

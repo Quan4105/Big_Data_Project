@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: adaptive-rec
+data:
+  CASSANDRA_HOST: cassandra
+  CASSANDRA_PORT: "9042"
+  CASSANDRA_KEYSPACE: ecommerce_fixture   # D-25: the smoke deployment serves the small fixture Gold export, never the lake keyspace
+  KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+  API_PRODUCE_TO_KAFKA: "true"

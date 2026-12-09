@@ -1,0 +1,41 @@
+{
+  "partial": true,
+  "target": "silver",
+  "run_id": "20261130T070645Z",
+  "container": "p3-silver-20261130t070645z",
+  "reason": "The tasks.py wrapper (docker stats sampler, disk guard, wall clock, resources writer) was killed by Claude Code after a host low-memory event ~07:20Z; the job container kept running to completion (docker wait exit code 0, recorded by the implementer). Values below come only from the samples written before the wrapper died (and the job's own manifest).",
+  "exit_code_docker_wait": 0,
+  "job_runtime_seconds_from_manifest": 2539.9,
+  "full_data_job": true,
+  "driver_memory": "5g",
+  "shuffle_partitions": 200,
+  "services_stopped_before": [
+    "cassandra",
+    "kafka"
+  ],
+  "disk_free_gib": {
+    "first_sample": 54.16,
+    "last_sample": 39.57,
+    "min_sampled": 39.57,
+    "before_job": 54.16,
+    "before_job_source": "bronze November resources JSON ('after')",
+    "after_job_snapshot": 35.35,
+    "after_job_snapshot_source": "Get-PSDrive D after the container exited"
+  },
+  "docker_stats": {
+    "path": "evidence/batch/docker-stats-silver-20261130T070645Z.txt",
+    "first_sample_at": "2026-11-30T07:07:03.042865+00:00",
+    "last_sample_at": "2026-11-30T07:28:36.297096+00:00",
+    "samples": 40,
+    "peak_gib": {
+      "codebase-datanode-1": 2.649,
+      "codebase-namenode-1": 0.392,
+      "p3-silver-20261130t070645z": 6.859
+    },
+    "max_simultaneous_total_gib": 7.926,
+    "max_total_at": "2026-11-30T07:16:45.310430+00:00",
+    "job_container_peak_gib": 6.859
+  },
+  "vectorization": "spark.sql.iceberg.vectorization.enabled=false",
+  "recorded_by": "manual reconstruction, no value invented"
+}

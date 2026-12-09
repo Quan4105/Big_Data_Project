@@ -1,0 +1,25 @@
+{
+  "target": "e2e-v2",
+  "run_id": "20261201T051946Z",
+  "exit_code": 0,
+  "wall_seconds": 78.8,
+  "keyspace": "lake",
+  "stream_driver_memory": "3g",
+  "docker_stats": {
+    "path": "evidence/batch/docker-stats-e2e-v2-20261201T051946Z.txt",
+    "samples": 7,
+    "peak_gib": {
+      "adaptive-recommender-cassandra": 2.001,
+      "adaptive-recommender-kafka": 0.33,
+      "codebase-datanode-1": 0.305,
+      "codebase-namenode-1": 0.293,
+      "codebase-spark-runner-run-cf74b6661966": 0.061,
+      "codebase-spark-stream-1": 1.553
+    },
+    "max_simultaneous_total_gib": 4.41,
+    "max_total_at": "2026-12-01T05:22:20.478919+00:00"
+  },
+  "evidence": "evidence/commands/e2e-v2-20261201T051946Z.txt",
+  "stream_summary": "evidence/batch/stream-summary-20261201T051946Z.json",
+  "recorded_at_utc": "2026-12-01T05:22:32.829630+00:00"
+}

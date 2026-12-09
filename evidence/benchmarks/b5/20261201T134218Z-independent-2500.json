@@ -1,0 +1,293 @@
+{
+  "benchmark": "B5_streaming",
+  "run_id": "20261201T134218Z-independent-2500",
+  "suite_run_id": "20261201T134218Z",
+  "git_commit": "cef684973b70546ddf1b938c787c9e8ae786da03",
+  "worktree_dirty": true,
+  "git_note": "D-19: nothing is committed; the result belongs to HEAD plus the dirty worktree",
+  "measured": true,
+  "started_at": "2026-12-01T13:42:19.992017+00:00",
+  "finished_at": "2026-12-01T14:05:26.906014+00:00",
+  "machine": {
+    "host_os": "Windows 10 (10.0.19045)",
+    "cpu": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "logical_cores": 8,
+    "ram_gb": 15.9,
+    "docker_mem_limit_gb": 9.71,
+    "docker_cpus": 6,
+    "container_os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "container_cpu_model": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "container_logical_cores": 6,
+    "container_mem_total_mb": 9948,
+    "single_physical_machine": true
+  },
+  "versions": {
+    "python": "3.11.18",
+    "iceberg": "1.6.1",
+    "kafka": "3.7.0",
+    "cassandra": "4.1",
+    "spark": "3.5.8",
+    "pyspark": "3.5.8"
+  },
+  "spark_conf": {
+    "spark.master": "local[4]",
+    "spark.driver.memory": "3g",
+    "spark.sql.shuffle.partitions": "4",
+    "spark.sql.streaming.stateStore.providerClass": "org.apache.spark.sql.execution.streaming.state.RocksDBStateStoreProvider",
+    "trigger.processingTime": "2 seconds",
+    "watermark": "10 minutes",
+    "window": "30 minutes",
+    "maxOffsetsPerTrigger": "200000",
+    "kafka.replay.partitions": "6",
+    "spark.sql.adaptive.enabled": "true",
+    "spark.sql.iceberg.vectorization.enabled": "false"
+  },
+  "workload": {
+    "dataset": "replay S10 November export (data/generated/replay/S10)",
+    "sample": "S10",
+    "month": 11,
+    "events_sent": 712500,
+    "keyspace": "ecommerce_fixture",
+    "replay_partitions": 6,
+    "master": "local[4]",
+    "trigger": "2 seconds",
+    "state_store": "rocksdb",
+    "watermark": "10 minutes",
+    "window": "30 minutes",
+    "mode": "rate"
+  },
+  "factor": {
+    "name": "target_rate_events_per_s",
+    "value": 2500
+  },
+  "warmups": [],
+  "repetitions": [
+    {
+      "i": 1,
+      "run_id": "20261201T134219Z",
+      "runtime_s": 10.5379,
+      "latency_p50_ms": 5568.5,
+      "latency_p95_ms": 10537.9,
+      "latency_p99_ms": 11505.5,
+      "processed_rows_per_s": 2488.5,
+      "input_rows_per_s": 2533.2,
+      "lag_slope_rows_per_s": -159.97,
+      "batch_duration_p95_ms": 11719.5,
+      "state_rows_max": 56383,
+      "saturated": false
+    },
+    {
+      "i": 2,
+      "run_id": "20261201T135255Z",
+      "runtime_s": 10.2361,
+      "latency_p50_ms": 5067.7,
+      "latency_p95_ms": 10236.1,
+      "latency_p99_ms": 11274.2,
+      "processed_rows_per_s": 2468.5,
+      "input_rows_per_s": 2619.5,
+      "lag_slope_rows_per_s": -4.683,
+      "batch_duration_p95_ms": 11008.4,
+      "state_rows_max": 45181,
+      "saturated": false
+    },
+    {
+      "i": 3,
+      "run_id": "20261201T135913Z",
+      "runtime_s": 10.8537,
+      "latency_p50_ms": 6020.1,
+      "latency_p95_ms": 10853.7,
+      "latency_p99_ms": 11816.7,
+      "processed_rows_per_s": 2493.1,
+      "input_rows_per_s": 2555.9,
+      "lag_slope_rows_per_s": -205.161,
+      "batch_duration_p95_ms": 11436.2,
+      "state_rows_max": 51062,
+      "saturated": false
+    }
+  ],
+  "summary": {
+    "independent_runs": 3,
+    "spread": {
+      "latency_p50_ms": {
+        "n": 3,
+        "median": 5568.5,
+        "min": 5067.7,
+        "max": 6020.1,
+        "p95": 5974.94,
+        "stdev": 388.9886
+      },
+      "latency_p95_ms": {
+        "n": 3,
+        "median": 10537.9,
+        "min": 10236.1,
+        "max": 10853.7,
+        "p95": 10822.12,
+        "stdev": 252.1557
+      },
+      "latency_p99_ms": {
+        "n": 3,
+        "median": 11505.5,
+        "min": 11274.2,
+        "max": 11816.7,
+        "p95": 11785.58,
+        "stdev": 222.274
+      },
+      "processed_rows_per_s": {
+        "n": 3,
+        "median": 2488.5,
+        "min": 2468.5,
+        "max": 2493.1,
+        "p95": 2492.64,
+        "stdev": 10.6787
+      },
+      "input_rows_per_s": {
+        "n": 3,
+        "median": 2555.9,
+        "min": 2533.2,
+        "max": 2619.5,
+        "p95": 2613.14,
+        "stdev": 36.5269
+      },
+      "batch_duration_p95_ms": {
+        "n": 3,
+        "median": 11436.2,
+        "min": 11008.4,
+        "max": 11719.5,
+        "p95": 11691.17,
+        "stdev": 292.2965
+      }
+    },
+    "run_ids": [
+      "20261201T134219Z",
+      "20261201T135255Z",
+      "20261201T135913Z"
+    ],
+    "latency_p95_ms_median": 10537.9,
+    "note": "each repetition = one independent run (fresh checkpoint, fresh Kafka): value = median of its 3 windows"
+  },
+  "units": {
+    "runtime": "s",
+    "bytes": "B",
+    "rate": "events/s",
+    "latency": "ms"
+  },
+  "notes": "Run-to-run spread at 2500 events/s: 3 independent runs, each with its own `down`/`up`, fresh checkpoint and fresh Kafka topic (D-32). runtime_s of a repetition is its p95 latency in seconds (kept so the generic runtime summary works).",
+  "raw_paths": [
+    "data/generated/metrics/stream_progress/20261201T134219Z.jsonl",
+    "data/generated/metrics/stream_lag/20261201T134219Z.jsonl",
+    "data/generated/metrics/stream_latency/20261201T134219Z",
+    "data/generated/manifests/replay-20261201T134434971867Z.json",
+    "evidence/batch/docker-stats-bench-b5-20261201T134219Z.txt"
+  ],
+  "host_resources": {
+    "host_free_memory_mb": {
+      "before": 4001,
+      "min_sampled": 1038,
+      "after": 2764,
+      "per_run": [
+        {
+          "run_id": "20261201T134219Z",
+          "before": 4001,
+          "min_sampled": 1431,
+          "after": 2690
+        },
+        {
+          "run_id": "20261201T135255Z",
+          "before": 2191,
+          "min_sampled": 1038,
+          "after": 1106
+        },
+        {
+          "run_id": "20261201T135913Z",
+          "before": 1199,
+          "min_sampled": 1111,
+          "after": 2764
+        }
+      ],
+      "note": "aggregate of the 3 independent runs; samples are in the individual run files"
+    },
+    "docker_stats": {
+      "samples": 40,
+      "peak_gib": {
+        "adaptive-recommender-cassandra": 1.987,
+        "adaptive-recommender-kafka": 1.112,
+        "codebase-datanode-1": 0.325,
+        "codebase-namenode-1": 0.394,
+        "codebase-spark-runner-run-43733515bf13": 0.055,
+        "codebase-spark-stream-1": 2.351,
+        "p5-api": 0.058,
+        "p7-lag": 0.019,
+        "p7-producer": 0.188
+      },
+      "max_simultaneous_total_gib": 6.428,
+      "max_total_at": "2026-12-01T13:49:12.459805+00:00"
+    },
+    "services_stopped": [],
+    "stack": "kafka, cassandra, hdfs, spark-stream (3g driver), producer"
+  },
+  "warmup": {
+    "seconds": 30
+  },
+  "windows": null,
+  "window_definition": {
+    "warmup_s": 30,
+    "window_s": 60,
+    "n": 3,
+    "t0_producer_start": "2026-12-01T13:44:34.971867+00:00"
+  },
+  "producer": {
+    "mode": "rate",
+    "rate": 2500.0,
+    "speedup": 0.0,
+    "workers": 1,
+    "limit": 712500,
+    "events_sent": 712500,
+    "events_failed": 0,
+    "achieved_rate_per_s": 2398.6,
+    "elapsed_seconds": 297.048,
+    "inject_late": 0.0,
+    "late_by": "15m",
+    "late_injected": 0
+  },
+  "series": "independent_runs",
+  "aborted": false,
+  "stream_args": {
+    "keyspace": "ecommerce_fixture",
+    "watermark": "10 minutes",
+    "checkpoint_run": "20261201T134219Z"
+  },
+  "live_clicks": {
+    "run_id": "20261201T134219Z",
+    "clicks": [
+      {
+        "click": 1,
+        "session": "live-load-20261201T134219Z-1",
+        "found": true,
+        "click_to_state_s": 5.46,
+        "post_s": 0.3,
+        "route": "known_user"
+      },
+      {
+        "click": 2,
+        "session": "live-load-20261201T134219Z-2",
+        "found": true,
+        "click_to_state_s": 3.18,
+        "post_s": 0.02,
+        "route": "known_user"
+      },
+      {
+        "click": 3,
+        "session": "live-load-20261201T134219Z-3",
+        "found": true,
+        "click_to_state_s": 3.74,
+        "post_s": 0.03,
+        "route": "known_user"
+      }
+    ],
+    "all_found": true,
+    "min_s": 3.18,
+    "max_s": 5.46,
+    "mean_s": 4.13,
+    "within_ui_limit_15s": true
+  }
+}

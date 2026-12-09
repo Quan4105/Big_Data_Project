@@ -1,0 +1,39 @@
+{
+  "target": "bench-b1",
+  "run_id": "20261201T101303Z",
+  "command": "docker compose run -d --name p3-bench-b1-20261201t101303z -e SPARK_DRIVER_MEMORY=4g -e SPARK_SHUFFLE_PARTITIONS=64 spark-runner python -m adaptive_recommender.bench.b1_storage --reps 5 --run-id 20261201T101303Z",
+  "exit_code": 1,
+  "wall_seconds": 851.6,
+  "full_data_job": false,
+  "driver_memory": "4g",
+  "shuffle_partitions": 64,
+  "services_stopped_before": [],
+  "disk_free_gib": {
+    "before": 49.73,
+    "after": 44.52,
+    "min_during": 44.52,
+    "guard_threshold": 15.0,
+    "guard_triggered": false,
+    "drive": "D:\\"
+  },
+  "docker_stats": {
+    "path": "evidence/batch/docker-stats-bench-b1-20261201T101303Z.txt",
+    "samples": 26,
+    "peak_gib": {
+      "codebase-datanode-1": 5.768,
+      "codebase-namenode-1": 0.35,
+      "p3-bench-b1-20261201t101303z": 5.068
+    },
+    "max_simultaneous_total_gib": 8.055,
+    "max_total_at": "2026-12-01T10:26:51.375248+00:00",
+    "job_container_peak_gib": 5.068
+  },
+  "host_free_memory_mb": {
+    "before": 3135,
+    "after": 543,
+    "min_sampled": 344,
+    "note": "Windows free physical memory (P5-C2); samples every 30 s"
+  },
+  "log": "evidence/logs/bench-b1-20261201T101305Z.log",
+  "recorded_at_utc": "2026-12-01T10:27:17.623572+00:00"
+}

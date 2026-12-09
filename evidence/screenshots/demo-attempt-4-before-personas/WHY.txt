@@ -1,0 +1,4 @@
+P12.6 (2026-12-07): the demo recorded on 2026-12-04 16:30:13-16:31:17 UTC (verified run of P12.1/P12.2, steps 1-8) is kept here
+unchanged. It was replaced because the UI changed: personas now come from GET /personas (config/demo_personas.json, 5 dataset users +
+anonymous, user-1/2/3 removed from the lake demo) and "Explore products" has category chips (GET /categories, /products?category_key=).
+The new recording in evidence/screenshots/ keeps steps 1-8 and adds the optional step 9 (a second dataset persona).

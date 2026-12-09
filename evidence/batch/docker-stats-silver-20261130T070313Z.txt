@@ -1,0 +1,35 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during silver --month 10 (every 30s after 15s)
+
+## 2026-11-30T07:03:30.366267+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-silver-20261130t070313z   248.26%   643MiB / 9.715GiB     6.46%
+codebase-datanode-1          6.33%     2.187GiB / 9.715GiB   22.51%
+codebase-namenode-1          0.88%     401.1MiB / 9.715GiB   4.03%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T07:04:02.479251+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-silver-20261130t070313z   2.04%     826MiB / 9.715GiB     8.30%
+codebase-datanode-1          0.23%     2.187GiB / 9.715GiB   22.51%
+codebase-namenode-1          0.55%     401.6MiB / 9.715GiB   4.04%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T07:04:34.578076+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-silver-20261130t070313z   3.50%     826MiB / 9.715GiB     8.30%
+codebase-datanode-1          5.93%     2.187GiB / 9.715GiB   22.51%
+codebase-namenode-1          0.21%     401.6MiB / 9.715GiB   4.04%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T07:05:06.727349+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-silver-20261130t070313z   1.63%     826MiB / 9.715GiB     8.30%
+codebase-datanode-1          0.16%     2.187GiB / 9.715GiB   22.51%
+codebase-namenode-1          0.21%     401.3MiB / 9.715GiB   4.03%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T07:05:39.305172+00:00
+NAME                  CPU %     MEM USAGE / LIMIT     MEM %
+codebase-datanode-1   0.17%     2.182GiB / 9.715GiB   22.46%
+codebase-namenode-1   0.83%     400.7MiB / 9.715GiB   4.03%
+# disk free (repo drive): 54.16 GiB

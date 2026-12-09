@@ -1,0 +1,273 @@
+{
+  "provenance": {
+    "git_head": "cef684973b70546ddf1b938c787c9e8ae786da03",
+    "worktree_dirty": true,
+    "worktree_diff_sha256": "8e4507e3068fceb7ff08acce1ee1667d625b644f498198d5e268ca0eafee1dfc",
+    "untracked_count": 100
+  },
+  "job": "gold",
+  "task": "P3-T4",
+  "run_id": "20261130T085535Z",
+  "ranking_config": "config/ranking.json",
+  "tables": {
+    "product_stats": "lake.gold.product_stats",
+    "category_popularity": "lake.gold.category_popularity",
+    "pivot_categories": "lake.gold.pivot_categories",
+    "user_profiles": "lake.gold.user_profiles",
+    "user_category_long": "lake.gold.user_category_long",
+    "user_brand_affinity": "lake.gold.user_brand_affinity",
+    "implicit_feedback": "lake.gold.implicit_feedback"
+  },
+  "sample": "S10",
+  "input": {
+    "rows": 4243275,
+    "min_event_time": "2019-10-01 00:00:08",
+    "max_event_time": "2019-10-31 23:59:55",
+    "max_lt_october_end": true,
+    "silver_run_ids": [
+      "20261130T070645Z"
+    ]
+  },
+  "silver_gates": {
+    "20261130T070645Z": {
+      "passed": true,
+      "check_run_id": "silver-20261130T070645Z-20261130T074855Z",
+      "checks": 12,
+      "failed": [],
+      "reason": "all checks PASS"
+    }
+  },
+  "updated_at": "2026-11-30T08:56:24+00:00",
+  "row_counts": {
+    "product_stats": 115879,
+    "category_popularity": 31883,
+    "pivot_categories": 10,
+    "user_profiles": 302369,
+    "user_category_long": 277288,
+    "user_brand_affinity": 692480,
+    "implicit_feedback": 2327564
+  },
+  "popularity_log1p_bounds": {
+    "log1p_min": 0.6931471805599453,
+    "log1p_max": 11.19103834651716
+  },
+  "pivot_mapping": [
+    {
+      "position": 1,
+      "column_name": "cat01_events",
+      "category_key": "electronics.smartphone",
+      "events": 1147157
+    },
+    {
+      "position": 2,
+      "column_name": "cat02_events",
+      "category_key": "cid:2053013553559896355",
+      "events": 191057
+    },
+    {
+      "position": 3,
+      "column_name": "cat03_events",
+      "category_key": "electronics.clocks",
+      "events": 133913
+    },
+    {
+      "position": 4,
+      "column_name": "cat04_events",
+      "category_key": "computers.notebook",
+      "events": 115769
+    },
+    {
+      "position": 5,
+      "column_name": "cat05_events",
+      "category_key": "electronics.video.tv",
+      "events": 113059
+    },
+    {
+      "position": 6,
+      "column_name": "cat06_events",
+      "category_key": "electronics.audio.headphone",
+      "events": 110505
+    },
+    {
+      "position": 7,
+      "column_name": "cat07_events",
+      "category_key": "appliances.kitchen.washer",
+      "events": 90582
+    },
+    {
+      "position": 8,
+      "column_name": "cat08_events",
+      "category_key": "appliances.kitchen.refrigerators",
+      "events": 90556
+    },
+    {
+      "position": 9,
+      "column_name": "cat09_events",
+      "category_key": "appliances.environment.vacuum",
+      "events": 78978
+    },
+    {
+      "position": 10,
+      "column_name": "cat10_events",
+      "category_key": "cid:2053013563651392361",
+      "events": 76578
+    }
+  ],
+  "pivot_unpivot_consistency": {
+    "wide_cell_sum": 2148154,
+    "long_events_sum": 2148154,
+    "equal": true
+  },
+  "custom_aggregation": {
+    "name": "median_intra_session_gap_s",
+    "method": "groupBy(user_id).applyInPandas",
+    "users_with_gap": 216947,
+    "median_of_medians": 40.0
+  },
+  "weights": {
+    "popularity": {
+      "view": 1.0,
+      "cart": 3.0,
+      "purchase": 5.0
+    },
+    "als_interaction_weights": {
+      "view": 1.0,
+      "cart": 3.0,
+      "purchase": 5.0
+    }
+  },
+  "quality_gate": {
+    "layer": "gold",
+    "run_id": "20261130T085535Z",
+    "check_run_id": "gold-20261130T085535Z-20261130T090434Z",
+    "checked_at": "2026-11-30T09:04:34+00:00",
+    "passed": true,
+    "results": [
+      {
+        "check": "row_count_positive[product_stats]",
+        "status": "PASS",
+        "observed": "115879",
+        "threshold": "> 0"
+      },
+      {
+        "check": "row_count_positive[category_popularity]",
+        "status": "PASS",
+        "observed": "31883",
+        "threshold": "> 0"
+      },
+      {
+        "check": "row_count_positive[user_profiles]",
+        "status": "PASS",
+        "observed": "302369",
+        "threshold": "> 0"
+      },
+      {
+        "check": "row_count_positive[user_category_long]",
+        "status": "PASS",
+        "observed": "277288",
+        "threshold": "> 0"
+      },
+      {
+        "check": "row_count_positive[user_brand_affinity]",
+        "status": "PASS",
+        "observed": "692480",
+        "threshold": "> 0"
+      },
+      {
+        "check": "row_count_positive[implicit_feedback]",
+        "status": "PASS",
+        "observed": "2327564",
+        "threshold": "> 0"
+      },
+      {
+        "check": "freshness_single_updated_at",
+        "status": "PASS",
+        "observed": "['2026-11-30 08:56:24']",
+        "threshold": "every Gold row of this run carries the run's single updated_at"
+      },
+      {
+        "check": "popularity_in_0_1[product_stats]",
+        "status": "PASS",
+        "observed": "min=0.0 max=1.0 nulls=0",
+        "threshold": "[0, 1]"
+      },
+      {
+        "check": "unique_product_id[product_stats]",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "popularity_in_0_1[category_popularity]",
+        "status": "PASS",
+        "observed": "min=0.0 max=1.0",
+        "threshold": "[0, 1]"
+      },
+      {
+        "check": "rank_le_100[category_popularity]",
+        "status": "PASS",
+        "observed": "100",
+        "threshold": "<= 100"
+      },
+      {
+        "check": "october_only[user_profiles]",
+        "status": "PASS",
+        "observed": "2019-10-31 23:59:55",
+        "threshold": "max(last_event_time) < 2019-11-01 00:00:00"
+      },
+      {
+        "check": "october_only[implicit_feedback]",
+        "status": "PASS",
+        "observed": "2019-10-31 23:59:55",
+        "threshold": "max(last_event_time) < 2019-11-01 00:00:00"
+      },
+      {
+        "check": "rating_positive[implicit_feedback]",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "unique_user_product[implicit_feedback]",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "share_in_0_1[user_brand_affinity]",
+        "status": "PASS",
+        "observed": "min=0.001388888888888889 max=1.0 max_rank=5",
+        "threshold": "(0, 1], top-5 per user"
+      },
+      {
+        "check": "pivot_unpivot_consistent",
+        "status": "PASS",
+        "observed": "{\"wide_cell_sum\": 2148154, \"long_events_sum\": 2148154, \"equal\": true}",
+        "threshold": "wide sum == long sum"
+      },
+      {
+        "check": "october_only_input",
+        "status": "PASS",
+        "observed": "2019-10-31 23:59:55",
+        "threshold": "max(event_time) < 2019-11-01 00:00:00 (asserted before writing)"
+      }
+    ]
+  },
+  "spark_conf": {
+    "spark.master": "local[4]",
+    "spark.driver.memory": "4g",
+    "spark.sql.shuffle.partitions": "64"
+  },
+  "runtime_seconds": {
+    "input + October guard": 27.1,
+    "product_stats": 22.2,
+    "category_popularity": 3.1,
+    "user_profiles (pivot + custom aggregation)": 440.2,
+    "user_category_long (unpivot)": 3.5,
+    "user_brand_affinity": 7.5,
+    "implicit_feedback": 6.8,
+    "quality gate": 11.6
+  },
+  "runtime_seconds_total": 521.9,
+  "ok": true
+}

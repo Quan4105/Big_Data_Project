@@ -1,0 +1,101 @@
+{
+  "test": "r1-kill-restart",
+  "run_id": "20261201T160755Z",
+  "description": "Pre-load 500000 replay events, start the stream, kill it after >= 3 completed replay batches, wait 20 s, restart from the same checkpoint, drain, compare Cassandra with the ground truth.",
+  "started_at": "2026-12-01T16:07:55.566559+00:00",
+  "finished_at": "2026-12-01T16:14:55.650690+00:00",
+  "git_commit": "cef684973b70546ddf1b938c787c9e8ae786da03",
+  "worktree_dirty": true,
+  "note": "D-19: nothing is committed; the result belongs to HEAD plus the dirty worktree",
+  "keyspace": "ecommerce_fixture",
+  "aborted_low_memory": false,
+  "host_free_memory_mb": {
+    "before": 8605,
+    "min_sampled": 1785,
+    "after": 3321,
+    "interval_s": 10,
+    "stop_below_mb": 1000
+  },
+  "timeline": [
+    {
+      "t": "2026-12-01T16:09:40.545611+00:00",
+      "event": "clean stack up, fixture table truncated",
+      "run_id": "20261201T160755Z"
+    },
+    {
+      "t": "2026-12-01T16:10:10.557479+00:00",
+      "event": "pre-load finished",
+      "producer_exit": 0,
+      "events": 500000
+    },
+    {
+      "t": "2026-12-01T16:10:13.284501+00:00",
+      "event": "stream started (earliest offsets)",
+      "max_offsets_per_trigger": 50000
+    },
+    {
+      "t": "2026-12-01T16:11:44.394422+00:00",
+      "event": "docker kill spark-stream",
+      "completed_batches": 3,
+      "last_batch_id": 2,
+      "input_rows_in_completed_batches": 149987
+    },
+    {
+      "t": "2026-12-01T16:12:07.159529+00:00",
+      "event": "restart (same run id = same checkpoint)"
+    },
+    {
+      "t": "2026-12-01T16:12:44.581303+00:00",
+      "event": "first completed batch after restart",
+      "at": "2026-12-01T16:12:41.966756+00:00"
+    },
+    {
+      "t": "2026-12-01T16:14:14.608600+00:00",
+      "event": "lag drained to 0 (two samples)",
+      "at": "2026-12-01T16:14:05.644193+00:00"
+    }
+  ],
+  "results": {
+    "events_preloaded": 500000,
+    "max_offsets_per_trigger": 50000,
+    "completed_batches_before_kill": 3,
+    "input_rows_before_kill": 149987,
+    "first_batch_after_restart_s": 34.8,
+    "recovery_time_restart_to_first_batch_s": 34.8,
+    "lag_drain_time_restart_to_zero_s": 118.5,
+    "input_rows_after_restart": 350013,
+    "rows_dropped_by_watermark_total": 0,
+    "comparison": {
+      "segments": "500000",
+      "keyspace": "ecommerce_fixture",
+      "ground_truth": {
+        "events_sent": 500000,
+        "invalid": 0,
+        "duplicate_event_ids": 0,
+        "accepted": 500000,
+        "invalid_by_reason": {}
+      },
+      "expected_rows": 161740,
+      "actual_rows": 161740,
+      "expected_event_count_sum": 500000,
+      "actual_event_count_sum": 500000,
+      "missing_keys": 0,
+      "extra_keys": 0,
+      "raw_score_mismatches": 0,
+      "event_count_mismatches": 0,
+      "equal": true,
+      "samples": {
+        "missing": [],
+        "extra": [],
+        "raw_score": [],
+        "event_count": []
+      }
+    }
+  },
+  "claim": "At-least-once processing with checkpointed state and idempotent upsert keys: the final state equals the ground truth after a kill and restart.",
+  "verdict": "final session_intent_v2 equals the ground truth (0 missing, 0 extra, 0 mismatches)",
+  "notes": [
+    "Processing is at-least-once from the checkpoint (the batch in flight at the kill is read again); the sink is an idempotent upsert on the primary key and Spark restores the aggregation state from the checkpoint, so the final table can equal the ground truth. This test shows one kill, not a proof.",
+    "Kill timing: after 3 completed replay batches (>= 3 required); a batch may have been in flight."
+  ]
+}

@@ -1,0 +1,58 @@
+# HDFS integrity after unplanned host shutdown (P2, 2026-11-30T03:29:27Z)
+# commands: python scripts/tasks.py hdfs-check; docker exec codebase-namenode-1 hdfs fsck /raw/rees46 -files -blocks
+provenance: {"git_head": "cef684973b70546ddf1b938c787c9e8ae786da03", "worktree_dirty": true, "worktree_diff_sha256": "1afc926d34de008b32b98dbc7465bfbcab0ad5bf37e554af76d2168f3e987f51", "untracked_count": 68}
+
+== hdfs-check (exit 0)
+write: hdfs://namenode:8020/tmp/probe.txt bytes=38 replication=1 blocksize=134217728
+NameNode JMX NumLiveDataNodes: 1
+[PASSED] replication == HDFS_REPLICATION (1)
+[PASSED] spark write/read round trip
+[PASSED] dir /raw/rees46
+[PASSED] dir /warehouse
+[PASSED] dir /checkpoints
+[PASSED] dir /models
+[PASSED] 1 live DataNode
+HDFS CHECK OK
+
+== hdfs fsck /raw/rees46 -files -blocks (exit 0; per-block lines omitted, 111 block lines in full output)
+Connecting to namenode via http://namenode:9870/fsck?ugi=hadoop&files=1&blocks=1&path=%2Fraw%2Frees46
+FSCK started by hadoop (auth:SIMPLE) from /172.18.0.4 for path /raw/rees46 at Mon Nov 30 03:29:19 UTC 2026
+/raw/rees46 <dir>
+/raw/rees46/2019-Nov.csv 9006762395 bytes, replicated: replication=1, 68 block(s):  OK
+/raw/rees46/2019-Oct.csv 5668612855 bytes, replicated: replication=1, 43 block(s):  OK
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			1
+ Total symlinks:		0
+Replicated Blocks:
+ Total size:	14675375250 B
+ Total files:	2
+ Total blocks (validated):	111 (avg. block size 132210587 B)
+ Minimally replicated blocks:	111 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Mon Nov 30 03:29:19 UTC 2026 in 5 milliseconds
+The filesystem under path '/raw/rees46' is HEALTHY
+
+expected blocks (evidence/dataset/hdfs-raw.json): 2019-Oct.csv 43, 2019-Nov.csv 68

@@ -1,0 +1,183 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during bench-b1 --reps 5 (every 30s after 15s)
+
+## 2026-12-01T10:13:22.886712+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   372.51%   1.865GiB / 9.715GiB   19.19%
+codebase-datanode-1            38.82%    361.6MiB / 9.715GiB   3.63%
+codebase-namenode-1            0.68%     354MiB / 9.715GiB     3.56%
+# disk free (repo drive): 49.73 GiB
+
+## 2026-12-01T10:13:55.486025+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   2.38%     2.702GiB / 9.715GiB   27.82%
+codebase-datanode-1            2.97%     375.4MiB / 9.715GiB   3.77%
+codebase-namenode-1            0.38%     354.2MiB / 9.715GiB   3.56%
+# disk free (repo drive): 49.73 GiB
+
+## 2026-12-01T10:14:27.071645+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   58.34%    2.743GiB / 9.715GiB   28.24%
+codebase-datanode-1            7.67%     388.8MiB / 9.715GiB   3.91%
+codebase-namenode-1            0.43%     354.3MiB / 9.715GiB   3.56%
+# disk free (repo drive): 49.73 GiB
+
+## 2026-12-01T10:14:59.855698+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   181.04%   2.761GiB / 9.715GiB   28.42%
+codebase-datanode-1            6.05%     395MiB / 9.715GiB     3.97%
+codebase-namenode-1            0.37%     354.4MiB / 9.715GiB   3.56%
+# disk free (repo drive): 49.73 GiB
+
+## 2026-12-01T10:15:32.770601+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   253.96%   2.766GiB / 9.715GiB   28.47%
+codebase-datanode-1            14.88%    396.1MiB / 9.715GiB   3.98%
+codebase-namenode-1            0.74%     354.1MiB / 9.715GiB   3.56%
+# disk free (repo drive): 49.73 GiB
+
+## 2026-12-01T10:16:05.196926+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   145.39%   2.689GiB / 9.715GiB   27.68%
+codebase-datanode-1            6.21%     398.8MiB / 9.715GiB   4.01%
+codebase-namenode-1            0.21%     354MiB / 9.715GiB     3.56%
+# disk free (repo drive): 49.73 GiB
+
+## 2026-12-01T10:16:37.196604+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   127.59%   2.693GiB / 9.715GiB   27.72%
+codebase-datanode-1            6.24%     401.1MiB / 9.715GiB   4.03%
+codebase-namenode-1            0.16%     354.5MiB / 9.715GiB   3.56%
+# disk free (repo drive): 49.73 GiB
+
+## 2026-12-01T10:17:09.272189+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   0.32%     2.698GiB / 9.715GiB   27.78%
+codebase-datanode-1            0.20%     402.4MiB / 9.715GiB   4.04%
+codebase-namenode-1            0.26%     354.2MiB / 9.715GiB   3.56%
+# disk free (repo drive): 48.33 GiB
+
+## 2026-12-01T10:17:41.693541+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   128.25%   3.179GiB / 9.715GiB   32.72%
+codebase-datanode-1            0.36%     402.4MiB / 9.715GiB   4.04%
+codebase-namenode-1            0.25%     354.1MiB / 9.715GiB   3.56%
+# disk free (repo drive): 47.67 GiB
+
+## 2026-12-01T10:18:14.141741+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   198.70%   3.245GiB / 9.715GiB   33.41%
+codebase-datanode-1            0.12%     402.4MiB / 9.715GiB   4.05%
+codebase-namenode-1            0.16%     354.6MiB / 9.715GiB   3.56%
+# disk free (repo drive): 47.06 GiB
+
+## 2026-12-01T10:18:46.993861+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   308.96%   3.62GiB / 9.715GiB    37.26%
+codebase-datanode-1            0.11%     402.3MiB / 9.715GiB   4.04%
+codebase-namenode-1            0.18%     354.4MiB / 9.715GiB   3.56%
+# disk free (repo drive): 46.66 GiB
+
+## 2026-12-01T10:19:19.415501+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   42.72%    3.993GiB / 9.715GiB   41.10%
+codebase-datanode-1            0.09%     402.5MiB / 9.715GiB   4.05%
+codebase-namenode-1            0.14%     354.2MiB / 9.715GiB   3.56%
+# disk free (repo drive): 46.3 GiB
+
+## 2026-12-01T10:19:52.072302+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   21.96%    4.335GiB / 9.715GiB   44.62%
+codebase-datanode-1            0.10%     402.3MiB / 9.715GiB   4.04%
+codebase-namenode-1            0.13%     354.4MiB / 9.715GiB   3.56%
+# disk free (repo drive): 46.07 GiB
+
+## 2026-12-01T10:20:24.496779+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   40.35%    4.582GiB / 9.715GiB   47.16%
+codebase-datanode-1            0.23%     402.2MiB / 9.715GiB   4.04%
+codebase-namenode-1            6.33%     354.5MiB / 9.715GiB   3.56%
+# disk free (repo drive): 45.9 GiB
+
+## 2026-12-01T10:20:57.122842+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   131.44%   4.681GiB / 9.715GiB   48.18%
+codebase-datanode-1            0.11%     401.9MiB / 9.715GiB   4.04%
+codebase-namenode-1            0.26%     354.7MiB / 9.715GiB   3.57%
+# disk free (repo drive): 45.55 GiB
+
+## 2026-12-01T10:21:29.598251+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   58.03%    4.852GiB / 9.715GiB   49.95%
+codebase-datanode-1            0.26%     402.5MiB / 9.715GiB   4.05%
+codebase-namenode-1            0.26%     354.6MiB / 9.715GiB   3.56%
+# disk free (repo drive): 45.53 GiB
+
+## 2026-12-01T10:22:02.098195+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   120.06%   4.802GiB / 9.715GiB   49.43%
+codebase-datanode-1            0.15%     402.3MiB / 9.715GiB   4.04%
+codebase-namenode-1            0.18%     354.8MiB / 9.715GiB   3.57%
+# disk free (repo drive): 45.16 GiB
+
+## 2026-12-01T10:22:33.637638+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   30.16%    5.034GiB / 9.715GiB   51.82%
+codebase-datanode-1            0.09%     402.3MiB / 9.715GiB   4.04%
+codebase-namenode-1            0.13%     354.6MiB / 9.715GiB   3.56%
+# disk free (repo drive): 44.98 GiB
+
+## 2026-12-01T10:23:06.333680+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   19.99%    5.068GiB / 9.715GiB   52.17%
+codebase-datanode-1            0.25%     402.3MiB / 9.715GiB   4.04%
+codebase-namenode-1            0.18%     354.4MiB / 9.715GiB   3.56%
+# disk free (repo drive): 44.52 GiB
+
+## 2026-12-01T10:23:38.620442+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   74.79%    2.015GiB / 9.715GiB   20.74%
+codebase-datanode-1            7.73%     413.9MiB / 9.715GiB   4.16%
+codebase-namenode-1            3.67%     358.1MiB / 9.715GiB   3.60%
+# disk free (repo drive): 44.52 GiB
+
+## 2026-12-01T10:24:11.071062+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   82.91%    1.903GiB / 9.715GiB   19.59%
+codebase-datanode-1            10.72%    420.1MiB / 9.715GiB   4.22%
+codebase-namenode-1            0.29%     354.9MiB / 9.715GiB   3.57%
+# disk free (repo drive): 44.52 GiB
+
+## 2026-12-01T10:24:42.705249+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   22.23%    1.898GiB / 9.715GiB   19.54%
+codebase-datanode-1            3.96%     425.2MiB / 9.715GiB   4.27%
+codebase-namenode-1            0.29%     355.1MiB / 9.715GiB   3.57%
+# disk free (repo drive): 44.52 GiB
+
+## 2026-12-01T10:25:14.787371+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   26.77%    1.898GiB / 9.715GiB   19.54%
+codebase-datanode-1            3.55%     426.6MiB / 9.715GiB   4.29%
+codebase-namenode-1            0.51%     354.5MiB / 9.715GiB   3.56%
+# disk free (repo drive): 44.52 GiB
+
+## 2026-12-01T10:25:47.212576+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   107.32%   1.905GiB / 9.715GiB   19.61%
+codebase-datanode-1            1.58%     428.2MiB / 9.715GiB   4.30%
+codebase-namenode-1            0.14%     354.7MiB / 9.715GiB   3.57%
+# disk free (repo drive): 44.52 GiB
+
+## 2026-12-01T10:26:18.845884+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   366.77%   1.936GiB / 9.715GiB   19.93%
+codebase-datanode-1            42.20%    5.754GiB / 9.715GiB   59.23%
+codebase-namenode-1            0.35%     354.1MiB / 9.715GiB   3.56%
+# disk free (repo drive): 44.52 GiB
+
+## 2026-12-01T10:26:51.375248+00:00
+NAME                           CPU %     MEM USAGE / LIMIT     MEM %
+p3-bench-b1-20261201t101303z   370.07%   1.942GiB / 9.715GiB   19.99%
+codebase-datanode-1            19.69%    5.768GiB / 9.715GiB   59.38%
+codebase-namenode-1            7.02%     353.7MiB / 9.715GiB   3.56%
+# disk free (repo drive): 44.52 GiB

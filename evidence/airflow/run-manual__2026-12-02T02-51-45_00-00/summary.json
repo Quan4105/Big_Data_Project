@@ -1,0 +1,100 @@
+{
+  "dag": "daily_batch",
+  "dag_run_id": "manual__2026-12-02T02:51:45+00:00",
+  "state": "success",
+  "wall_seconds": 0.0,
+  "tasks": [
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "mount_check",
+      "state": "success",
+      "start_date": "2026-12-02T02:51:49.994262+00:00",
+      "end_date": "2026-12-02T02:52:07.074041+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "sensor_raw_input",
+      "state": "success",
+      "start_date": "2026-12-02T02:52:11.351205+00:00",
+      "end_date": "2026-12-02T02:52:14.037611+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "bronze",
+      "state": "success",
+      "start_date": "2026-12-02T02:52:18.750721+00:00",
+      "end_date": "2026-12-02T02:53:10.841250+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "quality_bronze",
+      "state": "success",
+      "start_date": "2026-12-02T02:53:15.562445+00:00",
+      "end_date": "2026-12-02T02:53:59.816843+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "silver",
+      "state": "success",
+      "start_date": "2026-12-02T02:54:04.170564+00:00",
+      "end_date": "2026-12-02T02:54:35.282027+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "quality_silver",
+      "state": "success",
+      "start_date": "2026-12-02T02:54:39.839601+00:00",
+      "end_date": "2026-12-02T03:02:24.508135+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "gold",
+      "state": "success",
+      "start_date": "2026-12-02T03:02:32.426938+00:00",
+      "end_date": "2026-12-02T03:10:41.093114+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "quality_gold",
+      "state": "success",
+      "start_date": "2026-12-02T03:10:49.779629+00:00",
+      "end_date": "2026-12-02T03:11:44.917287+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "train_als",
+      "state": "success",
+      "start_date": "2026-12-02T03:11:49.746358+00:00",
+      "end_date": "2026-12-02T03:38:59.130580+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "quality_als",
+      "state": "success",
+      "start_date": "2026-12-02T03:39:10.824840+00:00",
+      "end_date": "2026-12-02T03:41:35.565535+00:00"
+    },
+    {
+      "dag_id": "daily_batch",
+      "execution_date": "2026-12-02T02:51:45+00:00",
+      "task_id": "publish",
+      "state": "success",
+      "start_date": "2026-12-02T03:41:41.015211+00:00",
+      "end_date": "2026-12-02T03:45:56.846110+00:00"
+    }
+  ],
+  "aborted_low_memory": false,
+  "host_free_memory_mb": null,
+  "finished_at": "2026-12-02T04:20:12.261377+00:00",
+  "scratch_keyspace": "ecommerce_airflow_demo"
+}

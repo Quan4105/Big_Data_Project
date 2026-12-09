@@ -1,0 +1,67 @@
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-5106a7d8-5946-463f-9895-cebd6f09fbb5;1.0
+	confs: [default]
+	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+:: resolution report :: resolve 89ms :: artifacts dl 3ms
+	:: modules in use:
+	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   1   |   0   |   0   |   0   ||   1   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-5106a7d8-5946-463f-9895-cebd6f09fbb5
+	confs: [default]
+	0 artifacts copied, 1 already retrieved (0kB/4ms)
+26/11/30 12:26:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+  [PASS] gold.row_count_positive[product_stats]: observed 115879 (threshold > 0)
+  [PASS] gold.row_count_positive[category_popularity]: observed 31883 (threshold > 0)
+  [PASS] gold.row_count_positive[user_profiles]: observed 302369 (threshold > 0)
+  [PASS] gold.row_count_positive[user_category_long]: observed 277288 (threshold > 0)
+  [PASS] gold.row_count_positive[user_brand_affinity]: observed 692480 (threshold > 0)
+  [PASS] gold.row_count_positive[implicit_feedback]: observed 2327564 (threshold > 0)
+  [PASS] gold.freshness_single_updated_at: observed ['2026-11-30 08:56:24'] (threshold every Gold row of this run carries the run's single updated_at)
+  [PASS] gold.popularity_in_0_1[product_stats]: observed min=0.0 max=1.0 nulls=0 (threshold [0, 1])
+  [PASS] gold.unique_product_id[product_stats]: observed 0 (threshold == 0)
+  [PASS] gold.popularity_in_0_1[category_popularity]: observed min=0.0 max=1.0 (threshold [0, 1])
+  [PASS] gold.rank_le_100[category_popularity]: observed 100 (threshold <= 100)
+  [PASS] gold.october_only[user_profiles]: observed 2019-10-31 23:59:55 (threshold max(last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.october_only[implicit_feedback]: observed 2019-10-31 23:59:55 (threshold max(last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.rating_positive[implicit_feedback]: observed 0 (threshold == 0)
+  [PASS] gold.unique_user_product[implicit_feedback]: observed 0 (threshold == 0)
+  [PASS] gold.pivot_unpivot_consistent: observed {"wide_cell_sum": 2148154, "long_events_sum": 2148154, "equal": true} (threshold wide sum == long sum)
+  [PASS] gold.october_only_input: observed 2019-10-31 23:59:55 (threshold max(event_time) of the run's input (= max last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.share_in_0_1[user_brand_affinity]: observed min=0.001388888888888889 max=1.0 max_rank=5 (threshold (0, 1], top-5 per user)
+[quality] gold gate for run 20261130T085535Z: PASS (gold-20261130T085535Z-20261130T122621Z)
+
+[Stage 0:>                                                         (0 + 4) / 16]
+
+[Stage 0:=============================>                            (8 + 4) / 16]
+
+[Stage 0:==============================================>          (13 + 3) / 16]
+
+                                                                                
+
+[Stage 18:==============>                                          (4 + 5) / 16]
+
+[Stage 18:==========================================>             (12 + 4) / 16]
+
+                                                                                
+
+[Stage 33:===================>                                      (1 + 2) / 3]
+
+[Stage 35:===========================================>              (3 + 1) / 4]
+
+                                                                                
+
+[Stage 51:>                                                         (0 + 4) / 4]
+
+[Stage 51:==============>                                           (1 + 3) / 4]
+
+                                                                                

@@ -1,0 +1,54 @@
+{
+  "benchmark": "producer-ceiling",
+  "recorded_at": "20261201T051828Z",
+  "input": "data/generated/replay/S10",
+  "days": "1-2",
+  "limit": 300000,
+  "topic": "ecommerce.replay",
+  "mode": "--max (unthrottled)",
+  "producer_config": "confluent-kafka linger.ms=5 batch.size=262144 compression=lz4 acks=all idempotence=true",
+  "machine": {
+    "cpu_count": 6,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "note": "Docker Desktop VM 6 CPU / 9.7 GiB; Kafka, Cassandra and HDFS running"
+  },
+  "expected": ">= 20k/s with --max --workers 2 (plan); recorded as measured",
+  "runs": [
+    {
+      "label": "dry-run (serialization only)",
+      "workers": 1,
+      "dry_run": true,
+      "sent": 297132,
+      "delivered": 297132,
+      "failed": 0,
+      "elapsed_seconds": 10.824,
+      "achieved_rate_per_s": 27451.2,
+      "errors": [],
+      "manifest": "replay-bench-20261201T051828Z-1d.json"
+    },
+    {
+      "label": "kafka, 1 worker",
+      "workers": 1,
+      "dry_run": false,
+      "sent": 297132,
+      "delivered": 297132,
+      "failed": 0,
+      "elapsed_seconds": 11.193,
+      "achieved_rate_per_s": 26546.2,
+      "errors": [],
+      "manifest": "replay-bench-20261201T051828Z-1k.json"
+    },
+    {
+      "label": "kafka, 2 workers",
+      "workers": 2,
+      "dry_run": false,
+      "sent": 297132,
+      "delivered": 297132,
+      "failed": 0,
+      "elapsed_seconds": 10.272,
+      "achieved_rate_per_s": 28926.4,
+      "errors": [],
+      "manifest": "replay-bench-20261201T051828Z-2k.json"
+    }
+  ]
+}

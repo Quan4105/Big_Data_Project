@@ -1,0 +1,12 @@
+# `kubectl apply -k deploy/k8s` (tasks.py deploy-smoke applies a generated overlay that pins the image tags to the git sha).
+# Not included: a streaming Deployment (Spark is not run in Kubernetes, D-17; the memory reasoning is in evidence/deploy/*.txt).
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - namespace.yaml
+  - config.yaml
+  - cassandra.yaml
+  - kafka.yaml
+  - jobs.yaml
+  - api.yaml
+  - web.yaml

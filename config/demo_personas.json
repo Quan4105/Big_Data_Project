@@ -1,0 +1,64 @@
+{
+  "gold_run_id": "20261130T085535Z",
+  "als_run_id": "20261130T122844Z",
+  "keyspace": "ecommerce",
+  "selected_at": "2026-12-07T06:41:48.568702+00:00",
+  "personas": [
+    {
+      "user_id": "251924925",
+      "label": "251924925 · kitchen hob",
+      "favorite_category_key": "appliances.kitchen.hob",
+      "favorite_brand": "aerocool",
+      "october_events": 10,
+      "sessions": 2,
+      "als_candidates": 50,
+      "rule": "fixed: the recorded demo persona"
+    },
+    {
+      "user_id": "244951053",
+      "label": "244951053 · smartphone",
+      "favorite_category_key": "electronics.smartphone",
+      "favorite_brand": "samsung",
+      "october_events": 15,
+      "sessions": 7,
+      "als_candidates": 50,
+      "rule": "smallest user_id of group 'electronics' with candidates"
+    },
+    {
+      "user_id": "301823874",
+      "label": "301823874 · notebook",
+      "favorite_category_key": "computers.notebook",
+      "favorite_brand": "acer",
+      "october_events": 12,
+      "sessions": 6,
+      "als_candidates": 50,
+      "rule": "smallest user_id of group 'computers' with candidates"
+    },
+    {
+      "user_id": "447867972",
+      "label": "447867972 · shoes keds",
+      "favorite_category_key": "apparel.shoes.keds",
+      "favorite_brand": "nexpero",
+      "october_events": 31,
+      "sessions": 1,
+      "als_candidates": 50,
+      "rule": "smallest user_id of group 'apparel' with candidates"
+    },
+    {
+      "user_id": "394300322",
+      "label": "394300322 · living room sofa",
+      "favorite_category_key": "furniture.living_room.sofa",
+      "favorite_brand": "rals",
+      "october_events": 26,
+      "sessions": 5,
+      "als_candidates": 50,
+      "rule": "smallest user_id of group 'furniture' with candidates"
+    },
+    {
+      "user_id": "anonymous",
+      "label": "anonymous · Cold start",
+      "favorite_category_key": null,
+      "rule": "no ALS candidates: fallback route"
+    }
+  ]
+}

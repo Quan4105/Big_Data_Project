@@ -1,0 +1,62 @@
+# hdfs-put-raw (P2-T2) 2026-11-30T02:15:24.768042+00:00
+provenance: {"git_head": "cef684973b70546ddf1b938c787c9e8ae786da03", "worktree_dirty": true, "worktree_diff_sha256": "7a1e325fd4cdf3b2414663906d44df3c1ce137556eb9237e9ea9fc0ec2e419a7", "untracked_count": 62}
+command: docker compose --profile hdfs-put run --rm hdfs-put (exit 0); runtime 2115 s
+local checksums: evidence/dataset/raw-files.json (generated 2026-11-30T01:38:26.603296+00:00)
+
+== verification (local data/raw vs HDFS /raw/rees46)
+name | bytes local | bytes hdfs | replication | blocks | all blocks live | sha256 local | sha256 hdfs | result
+2019-Oct.csv | 5668612855 | 5668612855 | 1 | 43 | True | fedd938409b5f836ec89b39c861b13dad99fc7cd9beb1fddd97a2d50488b5b80 | fedd938409b5f836ec89b39c861b13dad99fc7cd9beb1fddd97a2d50488b5b80 | MATCH
+2019-Nov.csv | 9006762395 | 9006762395 | 1 | 68 | True | addd9a27ed99abdece368019ebfba19568972c7fcbe949db3484aab8a3bcffec | addd9a27ed99abdece368019ebfba19568972c7fcbe949db3484aab8a3bcffec | MATCH
+fsck HEALTHY: True
+HDFS RAW OK
+
+== container output (put, ls -h, stat, fsck per-file and summary lines; per-block lines omitted)
+PUT 2019-Oct.csv (5668612855 bytes) start 2026-11-30T01:40:17Z
+PUT 2019-Oct.csv done 2026-11-30T01:50:48Z
+PUT 2019-Nov.csv (9006762395 bytes) start 2026-11-30T01:50:48Z
+PUT 2019-Nov.csv done 2026-11-30T02:10:06Z
+== hdfs dfs -ls -h /raw/rees46
+Found 2 items
+-rw-r--r--   1 hadoop supergroup      8.4 G 2026-11-30 02:10 /raw/rees46/2019-Nov.csv
+-rw-r--r--   1 hadoop supergroup      5.3 G 2026-11-30 01:50 /raw/rees46/2019-Oct.csv
+== hdfs dfs -stat (bytes replication blocksize name)
+9006762395 1 134217728 2019-Nov.csv
+5668612855 1 134217728 2019-Oct.csv
+== hdfs fsck /raw/rees46 -files -blocks
+Connecting to namenode via http://namenode:9870/fsck?ugi=hadoop&files=1&blocks=1&path=%2Fraw%2Frees46
+FSCK started by hadoop (auth:SIMPLE) from /172.18.0.5 for path /raw/rees46 at Mon Nov 30 02:10:11 UTC 2026
+/raw/rees46 <dir>
+/raw/rees46/2019-Nov.csv 9006762395 bytes, replicated: replication=1, 68 block(s):  OK
+/raw/rees46/2019-Oct.csv 5668612855 bytes, replicated: replication=1, 43 block(s):  OK
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			1
+ Total symlinks:		0
+ Total size:	14675375250 B
+ Total files:	2
+ Total blocks (validated):	111 (avg. block size 132210587 B)
+ Minimally replicated blocks:	111 (100.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Mon Nov 30 02:10:11 UTC 2026 in 7 milliseconds
+The filesystem under path '/raw/rees46' is HEALTHY
+== sha256 re-read from HDFS
+HDFS_SHA256 fedd938409b5f836ec89b39c861b13dad99fc7cd9beb1fddd97a2d50488b5b80 2019-Oct.csv
+HDFS_SHA256 addd9a27ed99abdece368019ebfba19568972c7fcbe949db3484aab8a3bcffec 2019-Nov.csv
+(full log incl. block lines: evidence/logs/hdfs-put-raw-20261130T014009Z.log, git-ignored)

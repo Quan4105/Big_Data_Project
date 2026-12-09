@@ -1,0 +1,8 @@
+# live clicks under replay load  run_id=20261201T134219Z  keyspace=ecommerce_fixture  user=user-1
+stream alive: None
+{"click": 1, "session": "live-load-20261201T134219Z-1", "found": true, "click_to_state_s": 5.46, "post_s": 0.3, "route": "known_user"}
+{"click": 2, "session": "live-load-20261201T134219Z-2", "found": true, "click_to_state_s": 3.18, "post_s": 0.02, "route": "known_user"}
+{"click": 3, "session": "live-load-20261201T134219Z-3", "found": true, "click_to_state_s": 3.74, "post_s": 0.03, "route": "known_user"}
+
+summary: {"run_id": "20261201T134219Z", "clicks": [{"click": 1, "session": "live-load-20261201T134219Z-1", "found": true, "click_to_state_s": 5.46, "post_s": 0.3, "route": "known_user"}, {"click": 2, "session": "live-load-20261201T134219Z-2", "found": true, "click_to_state_s": 3.18, "post_s": 0.02, "route": "known_user"}, {"click": 3, "session": "live-load-20261201T134219Z-3", "found": true, "click_to_state_s": 3.74, "post_s": 0.03, "route": "known_user"}], "all_found": true, "min_s": 3.18, "max_s": 5.46, "mean_s": 4.13, "within_ui_limit_15s": true}
+VERDICT: LIVE UNDER REPLAY LOAD OK

@@ -1,0 +1,480 @@
+{
+  "benchmark": "B7_watermark",
+  "run_id": "20261201T124925Z",
+  "suite_run_id": "20261201T124923Z",
+  "git_commit": "cef684973b70546ddf1b938c787c9e8ae786da03",
+  "worktree_dirty": true,
+  "git_note": "D-19: nothing is committed; the result belongs to HEAD plus the dirty worktree",
+  "measured": true,
+  "started_at": "2026-12-01T12:49:25.192124+00:00",
+  "finished_at": "2026-12-01T13:00:34.337734+00:00",
+  "machine": {
+    "host_os": "Windows 10 (10.0.19045)",
+    "cpu": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "logical_cores": 8,
+    "ram_gb": 15.9,
+    "docker_mem_limit_gb": 9.71,
+    "docker_cpus": 6,
+    "container_os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "container_cpu_model": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "container_logical_cores": 6,
+    "container_mem_total_mb": 9948,
+    "single_physical_machine": true
+  },
+  "versions": {
+    "python": "3.11.18",
+    "iceberg": "1.6.1",
+    "kafka": "3.7.0",
+    "cassandra": "4.1",
+    "spark": "3.5.8",
+    "pyspark": "3.5.8"
+  },
+  "spark_conf": {
+    "spark.master": "local[4]",
+    "spark.driver.memory": "3g",
+    "spark.sql.shuffle.partitions": "4",
+    "spark.sql.streaming.stateStore.providerClass": "org.apache.spark.sql.execution.streaming.state.RocksDBStateStoreProvider",
+    "trigger.processingTime": "2 seconds",
+    "watermark": "2 minutes",
+    "window": "30 minutes",
+    "maxOffsetsPerTrigger": "200000",
+    "kafka.replay.partitions": "6",
+    "spark.sql.adaptive.enabled": "true",
+    "spark.sql.iceberg.vectorization.enabled": "false"
+  },
+  "workload": {
+    "dataset": "replay S10 November export (data/generated/replay/S10)",
+    "sample": "S10",
+    "month": 11,
+    "events_sent": 12012,
+    "keyspace": "ecommerce_fixture",
+    "replay_partitions": 6,
+    "master": "local[4]",
+    "trigger": "2 seconds",
+    "state_store": "rocksdb",
+    "watermark": "2 minutes",
+    "window": "30 minutes",
+    "mode": "speedup"
+  },
+  "factor": {
+    "name": "watermark_minutes",
+    "value": 2
+  },
+  "warmups": [],
+  "repetitions": [],
+  "summary": {
+    "produced_rows_per_s_median": 9.5,
+    "produced_rows_per_s_min": 7.1,
+    "produced_rows_per_s_max": 10.4,
+    "input_rows_per_s_median": 8.9,
+    "input_rows_per_s_min": 7.1,
+    "input_rows_per_s_max": 9.6,
+    "processed_rows_per_s_median": 10.7,
+    "processed_rows_per_s_min": 7.0,
+    "processed_rows_per_s_max": 11.2,
+    "lag_slope_rows_per_s_median": 0.931,
+    "lag_slope_rows_per_s_min": -0.446,
+    "lag_slope_rows_per_s_max": 5.828,
+    "latency_p50_ms_median": 3679.7,
+    "latency_p50_ms_min": 3655.4,
+    "latency_p50_ms_max": 4303.0,
+    "latency_p95_ms_median": 8619.0,
+    "latency_p95_ms_min": 8495.9,
+    "latency_p95_ms_max": 9428.0,
+    "latency_p99_ms_median": 9299.4,
+    "latency_p99_ms_min": 8952.2,
+    "latency_p99_ms_max": 10316.5,
+    "batch_duration_p95_ms_median": 9246.8,
+    "batch_duration_p95_ms_min": 9018.8,
+    "batch_duration_p95_ms_max": 9944.0,
+    "state_rows_max": 464,
+    "state_memory_bytes_max": 554556,
+    "saturated_windows": 1,
+    "saturated": false,
+    "window_kind": "consecutive windows of ONE run (same JVM / state / Kafka backlog): not independent repetitions (D-32)",
+    "achieved_producer_rate": 23.5,
+    "events_sent": 12012,
+    "events_failed": 0,
+    "state_rows_max_run": 1673,
+    "rows_dropped_by_watermark_run": 42,
+    "late_injected": 232,
+    "late_dropped": 42,
+    "late_accepted": 190,
+    "late_unaccounted": 0,
+    "spark_rows_dropped_by_watermark": 42,
+    "latency_p95_ms": 8619.0
+  },
+  "units": {
+    "runtime": "s",
+    "bytes": "B",
+    "rate": "events/s",
+    "latency": "ms"
+  },
+  "notes": "B7: watermark 2 min, --inject-late 0.02 --late-by 7m, speedup 30.0 (event time compressed), 1 producer worker",
+  "raw_paths": [
+    "data/generated/metrics/stream_progress/20261201T124925Z.jsonl",
+    "data/generated/metrics/stream_lag/20261201T124925Z.jsonl",
+    "data/generated/metrics/stream_latency/20261201T124925Z",
+    "data/generated/manifests/replay-20261201T125108409420Z.json",
+    "evidence/batch/docker-stats-bench-b7-20261201T124925Z.txt"
+  ],
+  "host_resources": {
+    "host_free_memory_mb": {
+      "before": 2213,
+      "min_sampled": 2097,
+      "after": 5292,
+      "samples": [
+        {
+          "t": "2026-12-01T12:51:02.083445+00:00",
+          "mb": 2213,
+          "phase": "before"
+        },
+        {
+          "t": "2026-12-01T12:51:12.429260+00:00",
+          "mb": 2146
+        },
+        {
+          "t": "2026-12-01T12:51:22.823936+00:00",
+          "mb": 2109
+        },
+        {
+          "t": "2026-12-01T12:51:33.136650+00:00",
+          "mb": 2107
+        },
+        {
+          "t": "2026-12-01T12:51:43.481512+00:00",
+          "mb": 2107
+        },
+        {
+          "t": "2026-12-01T12:51:53.856305+00:00",
+          "mb": 2097
+        },
+        {
+          "t": "2026-12-01T12:52:04.225868+00:00",
+          "mb": 2111
+        },
+        {
+          "t": "2026-12-01T12:52:14.542132+00:00",
+          "mb": 2112
+        },
+        {
+          "t": "2026-12-01T12:52:24.904553+00:00",
+          "mb": 2146
+        },
+        {
+          "t": "2026-12-01T12:52:35.201644+00:00",
+          "mb": 2148
+        },
+        {
+          "t": "2026-12-01T12:52:45.602798+00:00",
+          "mb": 2151
+        },
+        {
+          "t": "2026-12-01T12:52:55.933580+00:00",
+          "mb": 2152
+        },
+        {
+          "t": "2026-12-01T12:53:06.246265+00:00",
+          "mb": 3271
+        },
+        {
+          "t": "2026-12-01T12:53:16.562548+00:00",
+          "mb": 3255
+        },
+        {
+          "t": "2026-12-01T12:53:26.871418+00:00",
+          "mb": 3249
+        },
+        {
+          "t": "2026-12-01T12:53:37.289134+00:00",
+          "mb": 3246
+        },
+        {
+          "t": "2026-12-01T12:53:47.579080+00:00",
+          "mb": 3270
+        },
+        {
+          "t": "2026-12-01T12:53:57.936056+00:00",
+          "mb": 3271
+        },
+        {
+          "t": "2026-12-01T12:54:08.249356+00:00",
+          "mb": 3272
+        },
+        {
+          "t": "2026-12-01T12:54:18.575616+00:00",
+          "mb": 5415
+        },
+        {
+          "t": "2026-12-01T12:54:28.925003+00:00",
+          "mb": 5323
+        },
+        {
+          "t": "2026-12-01T12:54:39.255243+00:00",
+          "mb": 5267
+        },
+        {
+          "t": "2026-12-01T12:54:49.604955+00:00",
+          "mb": 5250
+        },
+        {
+          "t": "2026-12-01T12:54:59.914734+00:00",
+          "mb": 5240
+        },
+        {
+          "t": "2026-12-01T12:55:10.224336+00:00",
+          "mb": 5229
+        },
+        {
+          "t": "2026-12-01T12:55:20.585375+00:00",
+          "mb": 5235
+        },
+        {
+          "t": "2026-12-01T12:55:30.902570+00:00",
+          "mb": 5224
+        },
+        {
+          "t": "2026-12-01T12:55:41.204932+00:00",
+          "mb": 5211
+        },
+        {
+          "t": "2026-12-01T12:55:51.531666+00:00",
+          "mb": 5223
+        },
+        {
+          "t": "2026-12-01T12:56:01.870764+00:00",
+          "mb": 5212
+        },
+        {
+          "t": "2026-12-01T12:56:12.252241+00:00",
+          "mb": 5159
+        },
+        {
+          "t": "2026-12-01T12:56:22.563390+00:00",
+          "mb": 5158
+        },
+        {
+          "t": "2026-12-01T12:56:32.952043+00:00",
+          "mb": 5131
+        },
+        {
+          "t": "2026-12-01T12:56:43.273195+00:00",
+          "mb": 5135
+        },
+        {
+          "t": "2026-12-01T12:56:53.675910+00:00",
+          "mb": 5127
+        },
+        {
+          "t": "2026-12-01T12:57:04.035534+00:00",
+          "mb": 5133
+        },
+        {
+          "t": "2026-12-01T12:57:14.370825+00:00",
+          "mb": 5119
+        },
+        {
+          "t": "2026-12-01T12:57:24.697994+00:00",
+          "mb": 5100
+        },
+        {
+          "t": "2026-12-01T12:57:35.079569+00:00",
+          "mb": 5128
+        },
+        {
+          "t": "2026-12-01T12:57:45.415300+00:00",
+          "mb": 5133
+        },
+        {
+          "t": "2026-12-01T12:57:55.732048+00:00",
+          "mb": 5132
+        },
+        {
+          "t": "2026-12-01T12:58:06.057962+00:00",
+          "mb": 5318
+        },
+        {
+          "t": "2026-12-01T12:58:16.421092+00:00",
+          "mb": 5315
+        },
+        {
+          "t": "2026-12-01T12:58:26.738943+00:00",
+          "mb": 5325
+        },
+        {
+          "t": "2026-12-01T12:58:37.047392+00:00",
+          "mb": 5319
+        },
+        {
+          "t": "2026-12-01T12:58:47.426737+00:00",
+          "mb": 5321
+        },
+        {
+          "t": "2026-12-01T12:58:57.720877+00:00",
+          "mb": 5322
+        },
+        {
+          "t": "2026-12-01T12:59:08.008320+00:00",
+          "mb": 5319
+        },
+        {
+          "t": "2026-12-01T12:59:18.437620+00:00",
+          "mb": 5322
+        },
+        {
+          "t": "2026-12-01T12:59:28.781702+00:00",
+          "mb": 5309
+        },
+        {
+          "t": "2026-12-01T12:59:39.143823+00:00",
+          "mb": 5275
+        },
+        {
+          "t": "2026-12-01T12:59:49.498041+00:00",
+          "mb": 5268
+        },
+        {
+          "t": "2026-12-01T12:59:59.850504+00:00",
+          "mb": 5287
+        },
+        {
+          "t": "2026-12-01T13:00:10.210870+00:00",
+          "mb": 5301
+        }
+      ],
+      "interval_s": 10,
+      "note": "Windows free physical memory (P5-C2); stop below ~1000 MB"
+    },
+    "docker_stats": {
+      "samples": 46,
+      "peak_gib": {
+        "adaptive-recommender-cassandra": 2.061,
+        "adaptive-recommender-kafka": 0.525,
+        "codebase-datanode-1": 0.357,
+        "codebase-namenode-1": 0.375,
+        "codebase-spark-stream-1": 1.403,
+        "p7-lag": 0.019,
+        "p7-producer": 0.109
+      },
+      "max_simultaneous_total_gib": 4.634,
+      "max_total_at": "2026-12-01T12:59:06.184439+00:00"
+    },
+    "services_stopped": [],
+    "stack": "kafka, cassandra, hdfs, spark-stream (3g driver), producer"
+  },
+  "warmup": {
+    "seconds": 30,
+    "note": "first 30 s after the producer starts are excluded from the windows"
+  },
+  "windows": [
+    {
+      "i": 1,
+      "start": "2026-12-01T12:51:38.409420+00:00",
+      "end": "2026-12-01T12:52:38.409420+00:00",
+      "seconds": 60,
+      "batches": 7,
+      "batches_with_input": 7,
+      "produced_rows_per_s": 7.1,
+      "input_rows_per_s": 7.1,
+      "processed_rows_per_s": 7.0,
+      "lag_start": 26.0,
+      "lag_end": 110.0,
+      "lag_slope_rows_per_s": 0.931,
+      "latency_rows": 210,
+      "latency_p50_ms": 3679.7,
+      "latency_p95_ms": 8619.0,
+      "latency_p99_ms": 9299.4,
+      "batch_duration_p95_ms": 9018.8,
+      "batch_duration_median_ms": 8674.0,
+      "state_rows_max": 257,
+      "state_memory_bytes_max": 221364,
+      "saturated": false
+    },
+    {
+      "i": 2,
+      "start": "2026-12-01T12:52:38.409420+00:00",
+      "end": "2026-12-01T12:53:38.409420+00:00",
+      "seconds": 60,
+      "batches": 7,
+      "batches_with_input": 6,
+      "produced_rows_per_s": 9.5,
+      "input_rows_per_s": 9.6,
+      "processed_rows_per_s": 11.2,
+      "lag_start": 100.0,
+      "lag_end": 71.0,
+      "lag_slope_rows_per_s": -0.446,
+      "latency_rows": 270,
+      "latency_p50_ms": 4303.0,
+      "latency_p95_ms": 8495.9,
+      "latency_p99_ms": 8952.2,
+      "batch_duration_p95_ms": 9246.8,
+      "batch_duration_median_ms": 8356.5,
+      "state_rows_max": 405,
+      "state_memory_bytes_max": 444260,
+      "saturated": false
+    },
+    {
+      "i": 3,
+      "start": "2026-12-01T12:53:38.409420+00:00",
+      "end": "2026-12-01T12:54:38.409420+00:00",
+      "seconds": 60,
+      "batches": 7,
+      "batches_with_input": 6,
+      "produced_rows_per_s": 10.4,
+      "input_rows_per_s": 8.9,
+      "processed_rows_per_s": 10.7,
+      "lag_start": 7.0,
+      "lag_end": 311.0,
+      "lag_slope_rows_per_s": 5.828,
+      "latency_rows": 259,
+      "latency_p50_ms": 3655.4,
+      "latency_p95_ms": 9428.0,
+      "latency_p99_ms": 10316.5,
+      "batch_duration_p95_ms": 9944.0,
+      "batch_duration_median_ms": 8432.5,
+      "state_rows_max": 464,
+      "state_memory_bytes_max": 554556,
+      "saturated": true
+    }
+  ],
+  "window_definition": {
+    "warmup_s": 30,
+    "window_s": 60,
+    "n": 3,
+    "t0_producer_start": "2026-12-01T12:51:08.409420+00:00"
+  },
+  "producer": {
+    "mode": "speedup",
+    "rate": 0.0,
+    "speedup": 30.0,
+    "workers": 1,
+    "limit": 12000,
+    "events_sent": 12012,
+    "events_failed": 0,
+    "achieved_rate_per_s": 23.5,
+    "elapsed_seconds": 511.441,
+    "inject_late": 0.02,
+    "late_by": "7m",
+    "late_injected": 232
+  },
+  "series": "watermark",
+  "aborted": false,
+  "stream_args": {
+    "keyspace": "ecommerce_fixture",
+    "watermark": "2 minutes",
+    "checkpoint_run": "20261201T124925Z"
+  },
+  "late_events": {
+    "late_injected": 232,
+    "late_dropped": 42,
+    "late_dropped_source": "sum of stateRowsDroppedByWatermark over the replay query's progress lines",
+    "late_accepted": 190,
+    "cassandra_event_count_sum": 11970,
+    "original_events_expected": 11780,
+    "late_unaccounted": 0,
+    "watermark_minutes": 2,
+    "late_by": "7m",
+    "late_ids_file": "data/generated/manifests/replay-20261201T125108409420Z-late-ids.jsonl",
+    "note": "End of replay flushes copies still pending (last <= late_by of event time) early: they are less late than late_by."
+  }
+}

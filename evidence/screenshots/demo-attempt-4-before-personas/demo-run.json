@@ -1,0 +1,131 @@
+{
+  "recorded_at": "2026-12-04T16:31:17.487Z",
+  "browser": "158.0.4370.61",
+  "url": "http://localhost:5173",
+  "steps": [
+    {
+      "step": "0-warmup",
+      "at": "2026-12-04T16:30:13.489Z",
+      "latency_message": "updated in 4.4 s"
+    },
+    {
+      "step": "1-shelf",
+      "at": "2026-12-04T16:30:16.743Z",
+      "persona": "251924925",
+      "session": "sess-5l63a85c",
+      "route": "Known user",
+      "top5": [
+        "Apple Smartphone #1005115",
+        "Dauscher Product #2601299",
+        "Generic Product #38900019",
+        "Dauscher Product #2601260",
+        "Generic Sofa #17200570"
+      ],
+      "health": "Healthy"
+    },
+    {
+      "step": "2-click-update",
+      "at": "2026-12-04T16:30:27.608Z",
+      "clicks": [
+        "View on smartphone #1",
+        "View on smartphone #1",
+        "View on smartphone #2",
+        "Add to cart on smartphone #1"
+      ],
+      "latency_phase": "updated",
+      "latency_message_ui_last_click": "updated in 6.6 s",
+      "wall_ms_first_click_to_shelf_change": 9775,
+      "wall_ms_last_click_to_shelf_change": 6660,
+      "route": "Known user",
+      "top5_before": [
+        "Apple Smartphone #1005115",
+        "Dauscher Product #2601299",
+        "Generic Product #38900019",
+        "Dauscher Product #2601260",
+        "Generic Sofa #17200570"
+      ],
+      "top5_after": [
+        "Apple Smartphone #1005115",
+        "Samsung Smartphone #1004856",
+        "Samsung Smartphone #1004767",
+        "Samsung Smartphone #1004833",
+        "Samsung Smartphone #1004870"
+      ],
+      "shelf_changed": true,
+      "badges": [
+        "session intent",
+        "session category popular",
+        "session category popular",
+        "session category popular",
+        "session category popular"
+      ]
+    },
+    {
+      "step": "3-fallback",
+      "at": "2026-12-04T16:30:31.232Z",
+      "persona": "anonymous",
+      "route": "Cold-start fallback",
+      "top5": [
+        "Samsung Smartphone #1004856",
+        "Samsung Smartphone #1004767",
+        "Apple Smartphone #1005115",
+        "Samsung Smartphone #1004833",
+        "Apple Headphone #4804056"
+      ]
+    },
+    {
+      "step": "4-api-killed",
+      "at": "2026-12-04T16:30:47.677Z",
+      "shelf_error_text": "Recommendation service unavailable.Check that the API and serving layer are running.",
+      "ms_kill_to_error_state": 9740,
+      "health_pill": "Warning",
+      "ms_kill_to_health_warning": 9746
+    },
+    {
+      "step": "5-api-back",
+      "at": "2026-12-04T16:30:52.804Z",
+      "ms_start_to_health_200": 2474,
+      "top5_before_kill": [
+        "Apple Smartphone #1005115",
+        "Dauscher Product #2601299",
+        "Generic Product #38900019",
+        "Dauscher Product #2601260",
+        "Generic Sofa #17200570"
+      ],
+      "top5_after_restart": [
+        "Apple Smartphone #1005115",
+        "Dauscher Product #2601299",
+        "Generic Product #38900019",
+        "Dauscher Product #2601260",
+        "Generic Sofa #17200570"
+      ],
+      "identical": true,
+      "route": "Known user"
+    },
+    {
+      "step": "6-kafka-down",
+      "at": "2026-12-04T16:30:59.680Z",
+      "event_status": "View failed (503 KAFKA_UNAVAILABLE) · recommendation shelf not updated",
+      "ms_click_to_error": 2390,
+      "shelf_still_visible": true,
+      "latency_phase": "idle"
+    },
+    {
+      "step": "7-kafka-back",
+      "at": "2026-12-04T16:31:16.239Z",
+      "ms_kafka_start_to_healthy": 8344,
+      "ms_click_to_accepted": 272,
+      "event_status": "Stream updated the session intent 5.5 s after the click",
+      "latency_phase": "updated",
+      "latency_message": "updated in 5.5 s"
+    },
+    {
+      "step": "8-metrics",
+      "at": "2026-12-04T16:31:17.405Z",
+      "has_requests_total": true,
+      "kafka_failures_lines": [
+        "api_kafka_produce_failures_total{reason=\"timeout\"} 3.0"
+      ]
+    }
+  ]
+}

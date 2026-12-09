@@ -1,0 +1,49 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during bronze --month 10 (every 30s after 15s)
+
+## 2026-11-30T06:54:31.767107+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-bronze-20261130t065409z   315.80%   549.6MiB / 9.715GiB   5.52%
+codebase-datanode-1          7.11%     314.1MiB / 9.715GiB   3.16%
+codebase-namenode-1          9.57%     409.1MiB / 9.715GiB   4.11%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T06:55:04.162285+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-bronze-20261130t065409z   409.71%   2.362GiB / 9.715GiB   24.31%
+codebase-datanode-1          16.82%    341.9MiB / 9.715GiB   3.44%
+codebase-namenode-1          0.24%     409.5MiB / 9.715GiB   4.12%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T06:55:36.303271+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-bronze-20261130t065409z   320.37%   2.491GiB / 9.715GiB   25.64%
+codebase-datanode-1          63.19%    374.1MiB / 9.715GiB   3.76%
+codebase-namenode-1          0.45%     409.7MiB / 9.715GiB   4.12%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T06:56:08.450695+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-bronze-20261130t065409z   289.69%   2.523GiB / 9.715GiB   25.97%
+codebase-datanode-1          39.22%    1.246GiB / 9.715GiB   12.83%
+codebase-namenode-1          12.61%    409.1MiB / 9.715GiB   4.11%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T06:56:40.038328+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-bronze-20261130t065409z   143.58%   2.52GiB / 9.715GiB    25.94%
+codebase-datanode-1          64.31%    1.585GiB / 9.715GiB   16.31%
+codebase-namenode-1          4.06%     408.8MiB / 9.715GiB   4.11%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T06:57:12.125445+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-bronze-20261130t065409z   78.07%    2.515GiB / 9.715GiB   25.89%
+codebase-datanode-1          7.13%     2.008GiB / 9.715GiB   20.67%
+codebase-namenode-1          1.02%     406.2MiB / 9.715GiB   4.08%
+# disk free (repo drive): 54.16 GiB
+
+## 2026-11-30T06:57:43.234443+00:00
+NAME                  CPU %     MEM USAGE / LIMIT     MEM %
+codebase-datanode-1   0.70%     2.241GiB / 9.715GiB   23.07%
+codebase-namenode-1   0.55%     404.2MiB / 9.715GiB   4.06%
+# disk free (repo drive): 54.16 GiB

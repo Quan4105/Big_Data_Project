@@ -1,0 +1,1135 @@
++ docker compose run --rm spark-runner python -m unittest discover -s tests -p test_*.py -v
+time="2026-12-06T10:16:19+07:00" level=warning msg="Found orphan containers (p12-api, p3-bench-b3-20261201t103848z) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container codebase-spark-runner-run-b61b7349f1f6 Creating 
+ Container codebase-spark-runner-run-b61b7349f1f6 Created 
+/usr/local/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_build_replayed_event_generates_deterministic_id (streaming.test_replay.ReplayProducerTests.test_build_replayed_event_generates_deterministic_id) ... ok
+test_build_replayed_event_preserves_existing_id (streaming.test_replay.ReplayProducerTests.test_build_replayed_event_preserves_existing_id) ... ok
+test_replay_dry_run_produces_manifest (streaming.test_replay.ReplayProducerTests.test_replay_dry_run_produces_manifest) ... ok
+test_watermark_drops_since_start_of_run (streaming.test_replay_v2.DropReportTests.test_watermark_drops_since_start_of_run) ... ok
+test_parse_duration (streaming.test_replay_v2.PacingTests.test_parse_duration) ... ok
+test_token_bucket_refills_in_bursts_and_never_exceeds_the_rate (streaming.test_replay_v2.PacingTests.test_token_bucket_refills_in_bursts_and_never_exceeds_the_rate) ... ok
+test_export_root_slice_and_days (streaming.test_replay_v2.SourceTests.test_export_root_slice_and_days) ... ok
+test_canonical_event_key_and_ingest_time (streaming.test_replay_v2.WorkerTests.test_canonical_event_key_and_ingest_time) ... ok
+test_duplicate_fraction_resends_the_same_event_id (streaming.test_replay_v2.WorkerTests.test_duplicate_fraction_resends_the_same_event_id) ... ok
+test_late_injection_waits_for_the_event_time_cursor (streaming.test_replay_v2.WorkerTests.test_late_injection_waits_for_the_event_time_cursor) ... ok
+test_limit_is_the_total_across_workers (streaming.test_replay_v2.WorkerTests.test_limit_is_the_total_across_workers) ... ok
+test_manifest_histogram_and_offsets (streaming.test_replay_v2.WorkerTests.test_manifest_histogram_and_offsets) ... ok
+test_workers_partition_users_stably_and_cover_everything_once (streaming.test_replay_v2.WorkerTests.test_workers_partition_users_stably_and_cover_everything_once) ... ok
+test_spark_and_python_keys_agree (streaming.test_stream_contract.KeyParityTests.test_spark_and_python_keys_agree) ... :: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-4ac1fc55-b826-4c4f-b599-a8700c502803;1.0
+	confs: [default]
+	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+:: resolution report :: resolve 368ms :: artifacts dl 2ms
+	:: modules in use:
+	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   1   |   0   |   0   |   0   ||   1   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-4ac1fc55-b826-4c4f-b599-a8700c502803
+	confs: [default]
+	0 artifacts copied, 1 already retrieved (0kB/5ms)
+26/12/06 03:17:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+
+[Stage 0:>                                                          (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 54786), raddr=('127.0.0.1', 38695)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_anonymous_user_uses_the_anon_key (streaming.test_stream_contract.StreamContractTests.test_anonymous_user_uses_the_anon_key) ... 
+[Stage 2:>                                                          (0 + 2) / 2]
+
+[Stage 2:=============================>                             (1 + 1) / 2]
+
+[Stage 3:>                                                          (0 + 2) / 2]
+
+[Stage 3:=============================>                             (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 45776), raddr=('127.0.0.1', 46649)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 6:>                                                          (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 34336), raddr=('127.0.0.1', 42337)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=11, family=2, type=1, proto=6, laddr=('127.0.0.1', 36906), raddr=('127.0.0.1', 43633)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_clock_skew_tolerance_of_five_seconds (streaming.test_stream_contract.StreamContractTests.test_clock_skew_tolerance_of_five_seconds) ... 
+[Stage 9:>                                                          (0 + 2) / 2]
+
+[Stage 9:=============================>                             (1 + 1) / 2]
+
+[Stage 10:>                                                         (0 + 2) / 2]
+
+[Stage 10:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=13, family=2, type=1, proto=6, laddr=('127.0.0.1', 34952), raddr=('127.0.0.1', 39241)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 13:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=13, family=2, type=1, proto=6, laddr=('127.0.0.1', 47378), raddr=('127.0.0.1', 34795)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=14, family=2, type=1, proto=6, laddr=('127.0.0.1', 32926), raddr=('127.0.0.1', 46507)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_duplicate_event_id_is_counted_once (streaming.test_stream_contract.StreamContractTests.test_duplicate_event_id_is_counted_once) ... 
+[Stage 16:>                                                         (0 + 2) / 2]
+
+[Stage 16:=============================>                            (1 + 1) / 2]
+
+[Stage 17:>                                                         (0 + 2) / 2]
+
+[Stage 17:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=15, family=2, type=1, proto=6, laddr=('127.0.0.1', 46952), raddr=('127.0.0.1', 40415)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 20:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=15, family=2, type=1, proto=6, laddr=('127.0.0.1', 56164), raddr=('127.0.0.1', 35563)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=16, family=2, type=1, proto=6, laddr=('127.0.0.1', 47912), raddr=('127.0.0.1', 36489)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_invalid_json_is_routed_with_unparseable_json (streaming.test_stream_contract.StreamContractTests.test_invalid_json_is_routed_with_unparseable_json) ... 
+[Stage 23:>                                                         (0 + 2) / 2]
+
+[Stage 23:=============================>                            (1 + 1) / 2]
+
+[Stage 24:>                                                         (0 + 2) / 2]
+
+[Stage 24:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 33378), raddr=('127.0.0.1', 45533)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 27:>                                                         (0 + 2) / 2]
+
+[Stage 27:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 39864), raddr=('127.0.0.1', 33361)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 34908), raddr=('127.0.0.1', 33243)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_late_event_beyond_the_watermark_is_dropped (streaming.test_stream_contract.StreamContractTests.test_late_event_beyond_the_watermark_is_dropped) ... 
+[Stage 30:>                                                         (0 + 2) / 2]
+
+[Stage 30:=============================>                            (1 + 1) / 2]
+
+[Stage 31:>                                                         (0 + 2) / 2]
+
+[Stage 31:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 33298), raddr=('127.0.0.1', 42239)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 33:=============================>                            (1 + 1) / 2]
+
+[Stage 34:>                                                         (0 + 2) / 2]
+
+[Stage 34:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 48040), raddr=('127.0.0.1', 46159)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 51664), raddr=('127.0.0.1', 38819)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 37:>                                                         (0 + 2) / 2]
+
+[Stage 38:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=21, family=2, type=1, proto=6, laddr=('127.0.0.1', 54640), raddr=('127.0.0.1', 40693)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=22, family=2, type=1, proto=6, laddr=('127.0.0.1', 36042), raddr=('127.0.0.1', 38277)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_null_category_code_uses_the_cid_key (streaming.test_stream_contract.StreamContractTests.test_null_category_code_uses_the_cid_key) ... 
+[Stage 41:>                                                         (0 + 2) / 2]
+
+[Stage 42:>                                                         (0 + 2) / 2]
+
+[Stage 42:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=23, family=2, type=1, proto=6, laddr=('127.0.0.1', 37786), raddr=('127.0.0.1', 41701)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 45:>                                                         (0 + 2) / 2]
+
+[Stage 45:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=23, family=2, type=1, proto=6, laddr=('127.0.0.1', 35810), raddr=('127.0.0.1', 37933)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=24, family=2, type=1, proto=6, laddr=('127.0.0.1', 40322), raddr=('127.0.0.1', 40427)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_other_reason_codes_are_kept (streaming.test_stream_contract.StreamContractTests.test_other_reason_codes_are_kept) ... 
+[Stage 48:>                                                         (0 + 2) / 2]
+
+[Stage 49:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=25, family=2, type=1, proto=6, laddr=('127.0.0.1', 33344), raddr=('127.0.0.1', 34059)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=26, family=2, type=1, proto=6, laddr=('127.0.0.1', 35352), raddr=('127.0.0.1', 39561)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_replay_rows_survive_a_live_event_with_separate_queries (streaming.test_stream_contract.StreamContractTests.test_replay_rows_survive_a_live_event_with_separate_queries) ... 
+[Stage 52:>                                                         (0 + 2) / 2]
+
+[Stage 52:=============================>                            (1 + 1) / 2]
+
+[Stage 53:>                                                         (0 + 2) / 2]
+
+[Stage 53:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=27, family=2, type=1, proto=6, laddr=('127.0.0.1', 49030), raddr=('127.0.0.1', 34757)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 56:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=27, family=2, type=1, proto=6, laddr=('127.0.0.1', 48774), raddr=('127.0.0.1', 41409)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=28, family=2, type=1, proto=6, laddr=('127.0.0.1', 44114), raddr=('127.0.0.1', 40221)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 59:>                                                         (0 + 2) / 2]
+
+[Stage 60:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=29, family=2, type=1, proto=6, laddr=('127.0.0.1', 34884), raddr=('127.0.0.1', 42853)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=30, family=2, type=1, proto=6, laddr=('127.0.0.1', 37840), raddr=('127.0.0.1', 41293)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 63:>                                                         (0 + 2) / 2]
+
+[Stage 63:=============================>                            (1 + 1) / 2]
+
+[Stage 64:>                                                         (0 + 2) / 2]
+
+[Stage 64:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=31, family=2, type=1, proto=6, laddr=('127.0.0.1', 53360), raddr=('127.0.0.1', 38485)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 67:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=31, family=2, type=1, proto=6, laddr=('127.0.0.1', 34516), raddr=('127.0.0.1', 36335)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=32, family=2, type=1, proto=6, laddr=('127.0.0.1', 60136), raddr=('127.0.0.1', 34239)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 70:>                                                         (0 + 2) / 2]
+
+[Stage 70:=============================>                            (1 + 1) / 2]
+
+[Stage 71:>                                                         (0 + 2) / 2]
+
+[Stage 71:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=33, family=2, type=1, proto=6, laddr=('127.0.0.1', 35230), raddr=('127.0.0.1', 45851)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 74:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=33, family=2, type=1, proto=6, laddr=('127.0.0.1', 43196), raddr=('127.0.0.1', 44477)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=34, family=2, type=1, proto=6, laddr=('127.0.0.1', 50578), raddr=('127.0.0.1', 34597)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_sink_windows_equal_the_python_aggregation_on_the_fixture (streaming.test_stream_contract.StreamContractTests.test_sink_windows_equal_the_python_aggregation_on_the_fixture) ... 
+[Stage 77:>                                                         (0 + 2) / 2]
+
+[Stage 77:=============================>                            (1 + 1) / 2]
+
+[Stage 78:>                                                         (0 + 2) / 2]
+
+[Stage 78:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=35, family=2, type=1, proto=6, laddr=('127.0.0.1', 47198), raddr=('127.0.0.1', 36383)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 80:>                                                         (0 + 2) / 2]
+
+[Stage 80:=============================>                            (1 + 1) / 2]
+
+[Stage 81:>                                                         (0 + 2) / 2]
+
+[Stage 81:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=35, family=2, type=1, proto=6, laddr=('127.0.0.1', 44072), raddr=('127.0.0.1', 42353)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=36, family=2, type=1, proto=6, laddr=('127.0.0.1', 33842), raddr=('127.0.0.1', 42753)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_weights_come_from_ranking_config (streaming.test_stream_contract.StreamContractTests.test_weights_come_from_ranking_config) ... 
+[Stage 84:>                                                         (0 + 2) / 2]
+
+[Stage 84:=============================>                            (1 + 1) / 2]
+
+[Stage 85:>                                                         (0 + 2) / 2]
+
+[Stage 85:=============================>                            (1 + 1) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=37, family=2, type=1, proto=6, laddr=('127.0.0.1', 35570), raddr=('127.0.0.1', 35711)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 88:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=37, family=2, type=1, proto=6, laddr=('127.0.0.1', 45794), raddr=('127.0.0.1', 46415)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 55170), raddr=('127.0.0.1', 46799)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_checkpoint_paths_keep_uris_and_support_a_fresh_run (streaming.test_stream_contract.StreamPureTests.test_checkpoint_paths_keep_uris_and_support_a_fresh_run) ... ok
+test_progress_summary (streaming.test_stream_contract.StreamPureTests.test_progress_summary) ... ok
+test_starting_offsets_are_narrowed_to_the_subscribed_topic (streaming.test_stream_contract.StreamPureTests.test_starting_offsets_are_narrowed_to_the_subscribed_topic) ... ok
+test_compose_removes_stale_airflow_pid_files_at_start (unit.test_airflow_dag.AirflowDemoScriptTests.test_compose_removes_stale_airflow_pid_files_at_start) ... ok
+test_run_follows_the_run_and_records_it (unit.test_airflow_dag.AirflowDemoScriptTests.test_run_follows_the_run_and_records_it) ... Loaded API auth backend: airflow.api.auth.backend.session
+[{"conf": {}, "dag_id": "daily_batch", "dag_run_id": "manual__2026-12-02T02:51:45+00:00", "state": "queued"}] 
+# daily_batch run manual__2026-12-02T02:51:45+00:00
+
+state: **success**, wall 0.2 s
+
+| task | state | start | end | seconds |
+|---|---|---|---|---|
+| gold | success | 2026-12-02T03:00:00+00:00 | 2026-12-02T03:08:00+00:00 | 480 |
+
+host free memory MB before / min / after: 5000 / 5000 / 5000
+/tmp/tmpmiibb3ty/run-manual__2026-12-02T02-51-45_00-00
+ok
+test_the_guard_stops_the_run_when_memory_is_low (unit.test_airflow_dag.AirflowDemoScriptTests.test_the_guard_stops_the_run_when_memory_is_low) ... Loaded API auth backend: airflow.api.auth.backend.session
+[{"conf": {}, "dag_id": "daily_batch", "dag_run_id": "manual__2026-12-02T02:51:45+00:00", "state": "queued"}] 
+ABORT: host free memory 800 MB < 1000 MB: pausing the DAG and stopping the job containers
+# daily_batch run manual__2026-12-02T02:51:45+00:00
+
+state: **queued**, wall 0.1 s
+
+| task | state | start | end | seconds |
+|---|---|---|---|---|
+| gold | success | 2026-12-02T03:00:00+00:00 | 2026-12-02T03:08:00+00:00 | 480 |
+
+host free memory MB before / min / after: 5000 / 800 / 5000
+/tmp/tmpfc_dpa1c/run-manual__2026-12-02T02-51-45_00-00
+ok
+test_trigger_output_with_a_leading_log_line_is_parsed (unit.test_airflow_dag.AirflowDemoScriptTests.test_trigger_output_with_a_leading_log_line_is_parsed) ... ok
+test_unparseable_trigger_output_does_not_end_the_run_or_the_guard (unit.test_airflow_dag.AirflowDemoScriptTests.test_unparseable_trigger_output_does_not_end_the_run_or_the_guard)
+The old bug: 'could not trigger the DAG' -> exit while the DAG kept running unguarded. Now: fall back to the newest run, keep guarding. ... totally unparseable 
+could not read the run id from the trigger output; using the newest DAG run
+# daily_batch run manual__2026-12-02T02:51:45+00:00
+
+state: **success**, wall 0.2 s
+
+| task | state | start | end | seconds |
+|---|---|---|---|---|
+| gold | success | 2026-12-02T03:00:00+00:00 | 2026-12-02T03:08:00+00:00 | 480 |
+
+host free memory MB before / min / after: 5000 / 5000 / 5000
+/tmp/tmpdcdemd67/run-manual__2026-12-02T02-51-45_00-00
+ok
+test_als_is_built_from_the_new_gold_run_and_gated (unit.test_airflow_dag.DagSpecTests.test_als_is_built_from_the_new_gold_run_and_gated) ... ok
+test_compose_airflow_service_is_a_profile_and_pinned (unit.test_airflow_dag.DagSpecTests.test_compose_airflow_service_is_a_profile_and_pinned) ... ok
+test_dag_file_parses_and_is_paused_without_catchup (unit.test_airflow_dag.DagSpecTests.test_dag_file_parses_and_is_paused_without_catchup) ... ok
+test_demo_is_s10_and_never_touches_the_serving_keyspace (unit.test_airflow_dag.DagSpecTests.test_demo_is_s10_and_never_touches_the_serving_keyspace) ... ok
+test_every_pipeline_task_calls_a_repo_module_in_the_runner (unit.test_airflow_dag.DagSpecTests.test_every_pipeline_task_calls_a_repo_module_in_the_runner) ... ok
+test_logic_flags_live_in_the_modules_not_the_dag (unit.test_airflow_dag.DagSpecTests.test_logic_flags_live_in_the_modules_not_the_dag) ... ok
+test_task_order_is_the_planned_pipeline (unit.test_airflow_dag.DagSpecTests.test_task_order_is_the_planned_pipeline) ... ok
+test_init_tables_are_retargeted_to_the_scratch_keyspace (unit.test_airflow_dag.ModuleRuleTests.test_init_tables_are_retargeted_to_the_scratch_keyspace) ... ok
+test_silver_is_current_rule (unit.test_airflow_dag.ModuleRuleTests.test_silver_is_current_rule) ... ok
+test_a_slow_broker_is_503_within_the_delivery_deadline (unit.test_api.ApiContractTests.test_a_slow_broker_is_503_within_the_delivery_deadline)
+P8-R4: creating the producer or waiting for the ack must not hold the request longer than timeout + 0.3 s. ... ok
+test_event_accepted_returns_kafka_coordinates_and_server_ingest_time (unit.test_api.ApiContractTests.test_event_accepted_returns_kafka_coordinates_and_server_ingest_time) ... ok
+test_event_time_10_seconds_ahead_is_rejected (unit.test_api.ApiContractTests.test_event_time_10_seconds_ahead_is_rejected) ... /usr/local/lib/python3.11/site-packages/fastapi/routing.py:381: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+  return await dependant.call(**values)
+ok
+test_event_time_within_skew_tolerance_is_accepted (unit.test_api.ApiContractTests.test_event_time_within_skew_tolerance_is_accepted) ... ok
+test_health_endpoint_healthy (unit.test_api.ApiContractTests.test_health_endpoint_healthy) ... ok
+test_intent_endpoint_returns_shares_and_update_time (unit.test_api.ApiContractTests.test_intent_endpoint_returns_shares_and_update_time) ... ok
+test_intent_endpoint_without_rows_or_session_is_empty (unit.test_api.ApiContractTests.test_intent_endpoint_without_rows_or_session_is_empty) ... ok
+test_intent_updated_at_always_carries_a_utc_offset (unit.test_api.ApiContractTests.test_intent_updated_at_always_carries_a_utc_offset) ... ok
+test_invalid_event_is_422_with_stable_error_shape (unit.test_api.ApiContractTests.test_invalid_event_is_422_with_stable_error_shape) ... /usr/local/lib/python3.11/site-packages/fastapi/routing.py:381: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+  return await dependant.call(**values)
+ok
+test_kafka_delivery_failure_is_503_and_nothing_is_written (unit.test_api.ApiContractTests.test_kafka_delivery_failure_is_503_and_nothing_is_written) ... ok
+test_missing_ingest_time_is_fine_because_the_server_sets_it (unit.test_api.ApiContractTests.test_missing_ingest_time_is_fine_because_the_server_sets_it) ... ok
+test_no_producer_is_503_kafka_unavailable (unit.test_api.ApiContractTests.test_no_producer_is_503_kafka_unavailable) ... ok
+test_non_json_and_non_object_bodies_are_400 (unit.test_api.ApiContractTests.test_non_json_and_non_object_bodies_are_400) ... ok
+test_products_endpoint_invalid_limit (unit.test_api.ApiContractTests.test_products_endpoint_invalid_limit) ... ok
+test_products_endpoint_success_and_limit (unit.test_api.ApiContractTests.test_products_endpoint_success_and_limit) ... ok
+test_recommendations_anonymous_and_unknown_user_are_global_popular (unit.test_api.ApiContractTests.test_recommendations_anonymous_and_unknown_user_are_global_popular) ... ok
+test_recommendations_invalid_limit (unit.test_api.ApiContractTests.test_recommendations_invalid_limit) ... ok
+test_recommendations_known_user (unit.test_api.ApiContractTests.test_recommendations_known_user) ... ok
+test_recommendations_unknown_user_with_seeded_intent_is_session_only (unit.test_api.ApiContractTests.test_recommendations_unknown_user_with_seeded_intent_is_session_only) ... ok
+test_recommendations_with_session_carry_intent_fields (unit.test_api.ApiContractTests.test_recommendations_with_session_carry_intent_fields) ... ok
+test_the_api_never_writes_intent (unit.test_api.ApiContractTests.test_the_api_never_writes_intent) ... ok
+test_accepted_events_do_not_count_as_kafka_failures (unit.test_api_metrics.MetricsTests.test_accepted_events_do_not_count_as_kafka_failures) ... ok
+test_kafka_errors_are_counted_as_error (unit.test_api_metrics.MetricsTests.test_kafka_errors_are_counted_as_error) ... ok
+test_recommendation_route_counter_separates_known_users_from_fallbacks (unit.test_api_metrics.MetricsTests.test_recommendation_route_counter_separates_known_users_from_fallbacks) ... ok
+test_requests_are_counted_per_route_template_not_per_user (unit.test_api_metrics.MetricsTests.test_requests_are_counted_per_route_template_not_per_user) ... ok
+test_scrape_is_prometheus_text_and_each_app_has_its_own_registry (unit.test_api_metrics.MetricsTests.test_scrape_is_prometheus_text_and_each_app_has_its_own_registry) ... ok
+test_status_codes_and_unmatched_paths (unit.test_api_metrics.MetricsTests.test_status_codes_and_unmatched_paths) ... ok
+test_the_d34_deadline_is_counted_as_timeout (unit.test_api_metrics.MetricsTests.test_the_d34_deadline_is_counted_as_timeout) ... ok
+test_plan_signature_finds_strategy_and_ignores_ids (unit.test_bench.CommonTests.test_plan_signature_finds_strategy_and_ignores_ids) ... ok
+test_attach_host_resources_writes_through_code (unit.test_bench.SchemaTests.test_attach_host_resources_writes_through_code) ... ok
+test_each_rule_is_enforced (unit.test_bench.SchemaTests.test_each_rule_is_enforced) ... ok
+test_result_path_per_benchmark (unit.test_bench.SchemaTests.test_result_path_per_benchmark) ... ok
+test_spread_and_summary_ignore_failed_repetitions (unit.test_bench.SchemaTests.test_spread_and_summary_ignore_failed_repetitions) ... ok
+test_streaming_warmup_object_counts (unit.test_bench.SchemaTests.test_streaming_warmup_object_counts) ... ok
+test_valid_document_passes (unit.test_bench.SchemaTests.test_valid_document_passes) ... ok
+test_aggregate_group_sums_only_this_group_and_completed_stages (unit.test_bench.SparkMetricsTests.test_aggregate_group_sums_only_this_group_and_completed_stages) ... ok
+test_num_parses_plain_numbers_only (unit.test_bench.SparkMetricsTests.test_num_parses_plain_numbers_only) ... ok
+test_newer_run_of_the_same_variant_supersedes_the_older (unit.test_bench.SummaryTests.test_newer_run_of_the_same_variant_supersedes_the_older) ... ok
+test_summary_is_generated_from_valid_files_and_flags_invalid_ones (unit.test_bench.SummaryTests.test_summary_is_generated_from_valid_files_and_flags_invalid_ones) ... ok
+test_accepted_late_events_show_in_the_state_total (unit.test_bench_stream.LateEventTests.test_accepted_late_events_show_in_the_state_total) ... ok
+test_all_three_sources_agree (unit.test_bench_stream.LateEventTests.test_all_three_sources_agree) ... ok
+test_mismatch_is_reported_not_hidden (unit.test_bench_stream.LateEventTests.test_mismatch_is_reported_not_hidden) ... ok
+test_without_cassandra_sum_only_the_two_known_counts (unit.test_bench_stream.LateEventTests.test_without_cassandra_sum_only_the_two_known_counts) ... ok
+test_parse_ts_accepts_z_and_offset (unit.test_bench_stream.StatsTests.test_parse_ts_accepts_z_and_offset) ... ok
+test_slope_is_least_squares (unit.test_bench_stream.StatsTests.test_slope_is_least_squares) ... ok
+test_window_bounds_skip_the_warmup (unit.test_bench_stream.StatsTests.test_window_bounds_skip_the_warmup) ... ok
+test_two_windows_are_not_enough (unit.test_bench_stream.ValidationTests.test_two_windows_are_not_enough) ... ok
+test_windows_alone_are_accepted_when_labelled (unit.test_bench_stream.ValidationTests.test_windows_alone_are_accepted_when_labelled) ... ok
+test_windows_without_the_label_are_rejected (unit.test_bench_stream.ValidationTests.test_windows_without_the_label_are_rejected) ... ok
+test_falling_behind_with_growing_lag_is_saturated_in_every_window (unit.test_bench_stream.WindowTests.test_falling_behind_with_growing_lag_is_saturated_in_every_window) ... ok
+test_keeping_up_is_not_saturated (unit.test_bench_stream.WindowTests.test_keeping_up_is_not_saturated) ... ok
+test_latency_percentiles_use_the_batches_of_the_window (unit.test_bench_stream.WindowTests.test_latency_percentiles_use_the_batches_of_the_window) ... ok
+test_slow_consumption_without_lag_growth_is_not_saturation (unit.test_bench_stream.WindowTests.test_slow_consumption_without_lag_growth_is_not_saturation) ... ok
+test_load_dotenv_does_not_override (unit.test_config.DotenvTests.test_load_dotenv_does_not_override) ... ok
+test_missing_file_is_noop (unit.test_config.DotenvTests.test_missing_file_is_noop) ... ok
+test_checkpoint_path_joins_uri (unit.test_config.SettingsDefaultsTests.test_checkpoint_path_joins_uri) ... ok
+test_defaults_target_compose_network (unit.test_config.SettingsDefaultsTests.test_defaults_target_compose_network) ... ok
+test_env_example_lists_every_setting (unit.test_config.SettingsDefaultsTests.test_env_example_lists_every_setting) ... ok
+test_settings_are_frozen (unit.test_config.SettingsDefaultsTests.test_settings_are_frozen) ... ok
+test_api_produce_flag_explicit (unit.test_config.SettingsOverrideTests.test_api_produce_flag_explicit) ... ok
+test_blank_values_fall_back_to_defaults (unit.test_config.SettingsOverrideTests.test_blank_values_fall_back_to_defaults) ... ok
+test_env_overrides_and_types (unit.test_config.SettingsOverrideTests.test_env_overrides_and_types) ... ok
+test_invalid_values_raise (unit.test_config.SettingsOverrideTests.test_invalid_values_raise) ... ok
+test_base_conf_without_packages (unit.test_config.SparkConfTests.test_base_conf_without_packages) ... ok
+test_iceberg_and_cassandra (unit.test_config.SparkConfTests.test_iceberg_and_cassandra) ... ok
+test_kafka_package_matches_pyspark_version (unit.test_config.SparkConfTests.test_kafka_package_matches_pyspark_version) ... ok
+test_unknown_package_rejected (unit.test_config.SparkConfTests.test_unknown_package_rejected) ... ok
+test_future_event_time_is_rejected (unit.test_contracts.ContractTests.test_future_event_time_is_rejected) ... ok
+test_invalid_type_is_rejected (unit.test_contracts.ContractTests.test_invalid_type_is_rejected) ... ok
+test_missing_required_field_is_rejected (unit.test_contracts.ContractTests.test_missing_required_field_is_rejected) ... ok
+test_negative_price_is_rejected (unit.test_contracts.ContractTests.test_negative_price_is_rejected) ... ok
+test_replay_id_is_deterministic (unit.test_contracts.ContractTests.test_replay_id_is_deterministic) ... ok
+test_valid_event_is_parsed_with_timezone (unit.test_contracts.ContractTests.test_valid_event_is_parsed_with_timezone) ... ok
+test_crlf_header_ok_and_wrong_header_fails (unit.test_dataset_checks.ChecksumRawTests.test_crlf_header_ok_and_wrong_header_fails) ... ok
+test_main_reports_missing_file (unit.test_dataset_checks.ChecksumRawTests.test_main_reports_missing_file) ... PROBLEM: missing /tmp/tmp81pj1pap/2019-Oct.csv
+PROBLEM: missing /tmp/tmp81pj1pap/2019-Nov.csv
+evidence: /tmp/tmp81pj1pap/raw.json
+CHECKSUM FAILED
+ok
+test_sha256_header_and_size (unit.test_dataset_checks.ChecksumRawTests.test_sha256_header_and_size) ... ok
+test_missing_hash_and_unhealthy (unit.test_dataset_checks.HdfsPutParsingTests.test_missing_hash_and_unhealthy) ... ok
+test_parse_and_compare (unit.test_dataset_checks.HdfsPutParsingTests.test_parse_and_compare) ... ok
+test_overlap (unit.test_dataset_checks.OverlapAndSampleTests.test_overlap) ... ok
+test_ratio (unit.test_dataset_checks.OverlapAndSampleTests.test_ratio) ... ok
+test_sample_sizes (unit.test_dataset_checks.OverlapAndSampleTests.test_sample_sizes) ... ok
+test_render_dataset_md (unit.test_dataset_checks.RenderTests.test_render_dataset_md) ... ok
+test_render_with_remove_from_cart_present (unit.test_dataset_checks.RenderTests.test_render_with_remove_from_cart_present) ... ok
+test_summary_contains_numbers_from_json (unit.test_dataset_checks.RenderTests.test_summary_contains_numbers_from_json) ... ok
+test_memory_gb_and_registered_targets (unit.test_dataset_checks.TasksProfileGuardTests.test_memory_gb_and_registered_targets) ... ok
+test_api_waits_for_the_seed_and_uses_the_fixture_keyspace (unit.test_deploy.ManifestTests.test_api_waits_for_the_seed_and_uses_the_fixture_keyspace) ... ok
+test_every_object_is_in_the_namespace_and_no_latest_tags (unit.test_deploy.ManifestTests.test_every_object_is_in_the_namespace_and_no_latest_tags) ... ok
+test_kafka_service_publishes_not_ready_addresses (unit.test_deploy.ManifestTests.test_kafka_service_publishes_not_ready_addresses) ... ok
+test_kustomization_lists_existing_files (unit.test_deploy.ManifestTests.test_kustomization_lists_existing_files) ... ok
+test_seed_export_is_small (unit.test_deploy.ManifestTests.test_seed_export_is_small) ... ok
+test_smoke_level_resources_and_replicas (unit.test_deploy.ManifestTests.test_smoke_level_resources_and_replicas) ... ok
+test_all_checks_pass (unit.test_e2e_report.RenderReportTests.test_all_checks_pass) ... ok
+test_dlq_not_observed_is_unconfirmed_and_fails_gate (unit.test_e2e_report.RenderReportTests.test_dlq_not_observed_is_unconfirmed_and_fails_gate) ... ok
+test_fallback_and_health_failures (unit.test_e2e_report.RenderReportTests.test_fallback_and_health_failures) ... ok
+test_missing_adapted_recs_are_unconfirmed (unit.test_e2e_report.RenderReportTests.test_missing_adapted_recs_are_unconfirmed) ... ok
+test_score_must_rise_by_the_intent_weight_times_the_share (unit.test_e2e_report.RenderReportTests.test_score_must_rise_by_the_intent_weight_times_the_share) ... ok
+test_unchanged_rank_fails (unit.test_e2e_report.RenderReportTests.test_unchanged_rank_fails) ... ok
+test_wrong_top_product_fails (unit.test_e2e_report.RenderReportTests.test_wrong_top_product_fails) ... ok
+test_zero_intent_fails (unit.test_e2e_report.RenderReportTests.test_zero_intent_fails) ... ok
+test_mapping (unit.test_e2e_report.StatusLabelTests.test_mapping) ... ok
+test_choice_rule_and_tie_breaks (unit.test_eval_scorers.GridAndTestGuardTests.test_choice_rule_and_tie_breaks) ... ok
+test_grid_is_the_frozen_plan_grid (unit.test_eval_scorers.GridAndTestGuardTests.test_grid_is_the_frozen_plan_grid) ... ok
+test_test_split_is_refused_before_the_chosen_config_and_allowed_once_per_label (unit.test_eval_scorers.GridAndTestGuardTests.test_test_split_is_refused_before_the_chosen_config_and_allowed_once_per_label) ... ok
+test_time_to_adapt_counts_unreachable_explicitly (unit.test_eval_scorers.GridAndTestGuardTests.test_time_to_adapt_counts_unreachable_explicitly) ... ok
+test_evaluate_values_ci_and_determinism (unit.test_eval_scorers.MetricTests.test_evaluate_values_ci_and_determinism) ... ok
+test_metric_values_by_hand (unit.test_eval_scorers.MetricTests.test_metric_values_by_hand) ... ok
+test_pool_ceiling_and_coverage_and_cold (unit.test_eval_scorers.MetricTests.test_pool_ceiling_and_coverage_and_cold) ... ok
+test_sampling_threshold_follows_the_recorded_rule (unit.test_eval_scorers.PointsRuleTests.test_sampling_threshold_follows_the_recorded_rule) ... ok
+test_als_system_keeps_the_candidate_order_and_ignores_the_session (unit.test_eval_scorers.ScorerTests.test_als_system_keeps_the_candidate_order_and_ignores_the_session) ... ok
+test_expansion_adds_items_outside_the_als_pool (unit.test_eval_scorers.ScorerTests.test_expansion_adds_items_outside_the_als_pool) ... ok
+test_features_are_reused_for_several_configs (unit.test_eval_scorers.ScorerTests.test_features_are_reused_for_several_configs) ... ok
+test_popularity_systems_use_no_user_data (unit.test_eval_scorers.ScorerTests.test_popularity_systems_use_no_user_data) ... ok
+test_score_point_rows_and_dominant_category (unit.test_eval_scorers.ScorerTests.test_score_point_rows_and_dominant_category) ... ok
+test_session_intent_moves_the_shelf_and_decays_from_the_target_time (unit.test_eval_scorers.ScorerTests.test_session_intent_moves_the_shelf_and_decays_from_the_target_time) ... ok
+test_system_config_and_unknown_system (unit.test_eval_scorers.ScorerTests.test_system_config_and_unknown_system) ... ok
+test_compose_kafka_init_matches_contract (unit.test_kafka_topics.KafkaTopicContractTests.test_compose_kafka_init_matches_contract) ... ok
+test_expected_partitions_follow_d15 (unit.test_kafka_topics.KafkaTopicContractTests.test_expected_partitions_follow_d15) ... ok
+test_missing_topics (unit.test_kafka_topics.KafkaTopicContractTests.test_missing_topics) ... ok
+test_no_topic_auto_creation_in_code (unit.test_kafka_topics.KafkaTopicContractTests.test_no_topic_auto_creation_in_code) ... ok
+test_partition_mismatches (unit.test_kafka_topics.KafkaTopicContractTests.test_partition_mismatches) ... ok
+test_anonymous_key_is_anon_plus_session_not_the_product (unit.test_keys_and_producer.ApiKafkaKeyTests.test_anonymous_key_is_anon_plus_session_not_the_product) ... ok
+test_known_user_key_is_the_user_id (unit.test_keys_and_producer.ApiKafkaKeyTests.test_known_user_key_is_the_user_id) ... ok
+test_no_user_and_no_session_has_no_key (unit.test_keys_and_producer.ApiKafkaKeyTests.test_no_user_and_no_session_has_no_key) ... ok
+test_category_and_session_keys (unit.test_keys_and_producer.KeyRuleTests.test_category_and_session_keys) ... ok
+test_replay_producer_uses_the_same_function_as_the_api (unit.test_keys_and_producer.KeyRuleTests.test_replay_producer_uses_the_same_function_as_the_api) ... ok
+test_user_key_rule (unit.test_keys_and_producer.KeyRuleTests.test_user_key_rule) ... ok
+test_creation_failure_then_recovery (unit.test_keys_and_producer.LazyProducerTests.test_creation_failure_then_recovery) ... ok
+test_send_failure_drops_the_producer_and_the_next_request_rebuilds_it (unit.test_keys_and_producer.LazyProducerTests.test_send_failure_drops_the_producer_and_the_next_request_rebuilds_it) ... ok
+test_start_up_does_not_need_kafka (unit.test_keys_and_producer.LazyProducerTests.test_start_up_does_not_need_kafka) ... ok
+
+[Stage 93:>                                                         (0 + 1) / 1]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 46462), raddr=('127.0.0.1', 41605)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 44200), raddr=('127.0.0.1', 44389)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 40974), raddr=('127.0.0.1', 36091)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_bronze_refuses_reload_then_replace_makes_new_snapshot (unit.test_lake_jobs.LakeJobTests.test_bronze_refuses_reload_then_replace_makes_new_snapshot) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 35620), raddr=('127.0.0.1', 44043)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 57428), raddr=('127.0.0.1', 39173)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_bronze_rows_and_strings (unit.test_lake_jobs.LakeJobTests.test_bronze_rows_and_strings) ... ok
+test_duplicates_kept_with_distinct_ordinals (unit.test_lake_jobs.LakeJobTests.test_duplicates_kept_with_distinct_ordinals) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 48780), raddr=('127.0.0.1', 41555)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 44124), raddr=('127.0.0.1', 33557)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_event_id_matches_python_reference_and_null_session (unit.test_lake_jobs.LakeJobTests.test_event_id_matches_python_reference_and_null_session) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 56828), raddr=('127.0.0.1', 39107)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 41170), raddr=('127.0.0.1', 37125)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_reconciliation_and_reasons (unit.test_lake_jobs.LakeJobTests.test_reconciliation_and_reasons) ... ok
+test_rerun_is_idempotent (unit.test_lake_jobs.LakeJobTests.test_rerun_is_idempotent) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 44222), raddr=('127.0.0.1', 39747)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 58798), raddr=('127.0.0.1', 41455)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 56072), raddr=('127.0.0.1', 40317)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 39728), raddr=('127.0.0.1', 37775)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 34202), raddr=('127.0.0.1', 39265)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_sample_bucket_hashes_the_user_id_string (unit.test_lake_jobs.LakeJobTests.test_sample_bucket_hashes_the_user_id_string)
+P2-C1: Silver bucket == pmod(xxhash64(<string>), 100), which differs from the bigint hash. ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 53328), raddr=('127.0.0.1', 40913)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 50488), raddr=('127.0.0.1', 46819)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 37424), raddr=('127.0.0.1', 34899)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 44624), raddr=('127.0.0.1', 43819)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 41128), raddr=('127.0.0.1', 33373)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_zz_gate_then_gold (unit.test_lake_jobs.LakeJobTests.test_zz_gate_then_gold) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 52332), raddr=('127.0.0.1', 45977)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [input + October guard] 0.4 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 33346), raddr=('127.0.0.1', 39177)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 55496), raddr=('127.0.0.1', 34169)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 42012), raddr=('127.0.0.1', 37147)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 49996), raddr=('127.0.0.1', 44579)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 42508), raddr=('127.0.0.1', 35419)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [PASS] silver.not_null_event_id: observed 0 (threshold == 0)
+  [PASS] silver.not_null_event_time: observed 0 (threshold == 0)
+  [PASS] silver.not_null_product_id: observed 0 (threshold == 0)
+  [PASS] silver.not_null_user_id: observed 0 (threshold == 0)
+  [PASS] silver.unique_event_id: observed 0 duplicated ids (0 surplus rows) (threshold 0 duplicated ids)
+  [PASS] silver.accepted_values_event_type: observed 0 (threshold 0 rows outside ['view', 'cart', 'remove_from_cart', 'purchase'])
+  [PASS] silver.price_non_negative: observed 0 (threshold 0 rows with price < 0)
+  [PASS] silver.sample_bucket_in_0_99: observed 0 (threshold == 0)
+  [PASS] silver.rows_present: observed 9 (threshold > 0)
+  [PASS] silver.row_count_reconciliation[2019-Oct.csv]: observed bronze=14 silver=9 invalid=5 (threshold bronze == silver + invalid)
+[quality] silver gate for run R2: PASS (silver-R2-20261206T031906Z)
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 38014), raddr=('127.0.0.1', 46157)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [input + October guard] 0.2 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 44754), raddr=('127.0.0.1', 32843)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 47266), raddr=('127.0.0.1', 44365)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [product_stats] 1.3 s
+  [category_popularity] 0.4 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 38272), raddr=('127.0.0.1', 37813)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+[Stage 282:>                                                        (0 + 1) / 1]
+
+                                                                                
+  [user_profiles (pivot + custom aggregation)] 4.7 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 56114), raddr=('127.0.0.1', 45349)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [user_category_long (unpivot)] 0.5 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 60228), raddr=('127.0.0.1', 37631)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [user_brand_affinity] 0.4 s
+  [implicit_feedback] 0.4 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 43466), raddr=('127.0.0.1', 44925)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 42652), raddr=('127.0.0.1', 45195)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 47708), raddr=('127.0.0.1', 32995)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 48866), raddr=('127.0.0.1', 33017)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 43480), raddr=('127.0.0.1', 40017)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 49536), raddr=('127.0.0.1', 36929)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 38704), raddr=('127.0.0.1', 39421)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 46198), raddr=('127.0.0.1', 42101)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 41214), raddr=('127.0.0.1', 34293)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 33174), raddr=('127.0.0.1', 45171)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 39276), raddr=('127.0.0.1', 45791)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 49882), raddr=('127.0.0.1', 37159)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 60598), raddr=('127.0.0.1', 45361)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 36326), raddr=('127.0.0.1', 33309)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 41558), raddr=('127.0.0.1', 40195)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 40646), raddr=('127.0.0.1', 33729)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 50778), raddr=('127.0.0.1', 34489)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 51904), raddr=('127.0.0.1', 42757)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 34664), raddr=('127.0.0.1', 38273)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 36128), raddr=('127.0.0.1', 34499)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [PASS] gold.row_count_positive[product_stats]: observed 5 (threshold > 0)
+  [PASS] gold.row_count_positive[category_popularity]: observed 5 (threshold > 0)
+  [PASS] gold.row_count_positive[user_profiles]: observed 4 (threshold > 0)
+  [PASS] gold.row_count_positive[user_category_long]: observed 6 (threshold > 0)
+  [PASS] gold.row_count_positive[user_brand_affinity]: observed 5 (threshold > 0)
+  [PASS] gold.row_count_positive[implicit_feedback]: observed 6 (threshold > 0)
+  [PASS] gold.freshness_single_updated_at: observed ['2026-12-06 03:19:06'] (threshold every Gold row of this run carries the run's single updated_at)
+  [PASS] gold.popularity_in_0_1[product_stats]: observed min=0.0 max=1.0 nulls=0 (threshold [0, 1])
+  [PASS] gold.unique_product_id[product_stats]: observed 0 (threshold == 0)
+  [PASS] gold.popularity_in_0_1[category_popularity]: observed min=0.0 max=1.0 (threshold [0, 1])
+  [PASS] gold.rank_le_100[category_popularity]: observed 2 (threshold <= 100)
+  [PASS] gold.october_only[user_profiles]: observed 2019-10-31 23:59:59 (threshold max(last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.october_only[implicit_feedback]: observed 2019-10-31 23:59:59 (threshold max(last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.rating_positive[implicit_feedback]: observed 0 (threshold == 0)
+  [PASS] gold.unique_user_product[implicit_feedback]: observed 0 (threshold == 0)
+  [PASS] gold.pivot_unpivot_consistent: observed {"wide_cell_sum": 9, "long_events_sum": 9, "equal": true} (threshold wide sum == long sum)
+  [PASS] gold.october_only_input: observed 2019-10-31 23:59:59 (threshold max(event_time) of the run's input (= max last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.share_in_0_1[user_brand_affinity]: observed min=0.42857142857142855 max=1.0 max_rank=2 (threshold (0, 1], top-5 per user)
+[quality] gold gate for run G1: PASS (gold-G1-20261206T031916Z)
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 52908), raddr=('127.0.0.1', 32965)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 49098), raddr=('127.0.0.1', 45527)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 58808), raddr=('127.0.0.1', 45671)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 46380), raddr=('127.0.0.1', 38119)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 54748), raddr=('127.0.0.1', 40955)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 47730), raddr=('127.0.0.1', 41413)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 57104), raddr=('127.0.0.1', 39559)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 41830), raddr=('127.0.0.1', 40749)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 48050), raddr=('127.0.0.1', 32969)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 46734), raddr=('127.0.0.1', 43661)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 50292), raddr=('127.0.0.1', 33861)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 36040), raddr=('127.0.0.1', 40493)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 46736), raddr=('127.0.0.1', 37961)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 50796), raddr=('127.0.0.1', 40829)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 52208), raddr=('127.0.0.1', 44825)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [PASS] gold.row_count_positive[product_stats]: observed 5 (threshold > 0)
+  [PASS] gold.row_count_positive[category_popularity]: observed 5 (threshold > 0)
+  [PASS] gold.row_count_positive[user_profiles]: observed 4 (threshold > 0)
+  [PASS] gold.row_count_positive[user_category_long]: observed 6 (threshold > 0)
+  [PASS] gold.row_count_positive[user_brand_affinity]: observed 5 (threshold > 0)
+  [PASS] gold.row_count_positive[implicit_feedback]: observed 6 (threshold > 0)
+  [PASS] gold.freshness_single_updated_at: observed ['2026-12-06 03:19:06'] (threshold every Gold row of this run carries the run's single updated_at)
+  [PASS] gold.popularity_in_0_1[product_stats]: observed min=0.0 max=1.0 nulls=0 (threshold [0, 1])
+  [PASS] gold.unique_product_id[product_stats]: observed 0 (threshold == 0)
+  [PASS] gold.popularity_in_0_1[category_popularity]: observed min=0.0 max=1.0 (threshold [0, 1])
+  [PASS] gold.rank_le_100[category_popularity]: observed 2 (threshold <= 100)
+  [PASS] gold.october_only[user_profiles]: observed 2019-10-31 23:59:59 (threshold max(last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.october_only[implicit_feedback]: observed 2019-10-31 23:59:59 (threshold max(last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.rating_positive[implicit_feedback]: observed 0 (threshold == 0)
+  [PASS] gold.unique_user_product[implicit_feedback]: observed 0 (threshold == 0)
+  [PASS] gold.pivot_unpivot_consistent: observed {"wide_cell_sum": 9, "long_events_sum": 9, "equal": true} (threshold wide sum == long sum)
+  [PASS] gold.october_only_input: observed 2019-10-31 23:59:59 (threshold max(event_time) of the run's input (= max last_event_time) < 2019-11-01 00:00:00)
+  [PASS] gold.share_in_0_1[user_brand_affinity]: observed min=0.42857142857142855 max=1.0 max_rank=2 (threshold (0, 1], top-5 per user)
+[quality] gold gate for run G1: PASS (gold-G1-20261206T031917Z)
+ok
+test_gate_fails_closed (unit.test_lake_jobs.QualityGateFailTests.test_gate_fails_closed) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 38622), raddr=('127.0.0.1', 37207)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 45216), raddr=('127.0.0.1', 41757)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 54768), raddr=('127.0.0.1', 42071)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 37458), raddr=('127.0.0.1', 45969)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [PASS] silver.not_null_event_id: observed 0 (threshold == 0)
+  [PASS] silver.not_null_event_time: observed 0 (threshold == 0)
+  [PASS] silver.not_null_product_id: observed 0 (threshold == 0)
+  [PASS] silver.not_null_user_id: observed 0 (threshold == 0)
+  [FAIL] silver.unique_event_id: observed 1 duplicated ids (1 surplus rows) (threshold 0 duplicated ids)
+  [PASS] silver.accepted_values_event_type: observed 0 (threshold 0 rows outside ['view', 'cart', 'remove_from_cart', 'purchase'])
+  [FAIL] silver.price_non_negative: observed 1 (threshold 0 rows with price < 0)
+  [PASS] silver.sample_bucket_in_0_99: observed 0 (threshold == 0)
+  [PASS] silver.rows_present: observed 2 (threshold > 0)
+  [PASS] silver.row_count_reconciliation[2019-Oct.csv]: observed bronze=2 silver=2 invalid=0 (threshold bronze == silver + invalid)
+[quality] silver gate for run BAD: FAIL (silver-BAD-20261206T031918Z)
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 45564), raddr=('127.0.0.1', 41491)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 45062), raddr=('127.0.0.1', 40037)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 35362), raddr=('127.0.0.1', 36415)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 50432), raddr=('127.0.0.1', 43401)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [input + October guard] 0.2 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 44880), raddr=('127.0.0.1', 44867)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_october_guard_rejects_november_rows (unit.test_lake_jobs.QualityGateFailTests.test_october_guard_rejects_november_rows) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 47814), raddr=('127.0.0.1', 38505)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 51692), raddr=('127.0.0.1', 35437)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_index_mappings_are_dataframes_and_skip_unknown (unit.test_lake_part_b.AlsTests.test_index_mappings_are_dataframes_and_skip_unknown) ... 
+[Stage 478:>                                                        (0 + 2) / 2]
+
+                                                                                
+ok
+test_tune_refit_publish_gate_and_reload (unit.test_lake_part_b.AlsTests.test_tune_refit_publish_gate_and_reload) ... 
+[Stage 884:============================>                         (52 + 2) / 100]
+
+[Stage 884:===========================================>          (80 + 2) / 100]
+
+                                                                                
+[als] {'rank': 16, 'regParam': 0.01, 'alpha': 10.0, 'maxIter': 10} -> {'ndcgAtK': 0.3719204862281039, 'precisionAtK': 0.08249999999999999, 'users_evaluated': 40} fit 3.4s eval 1.5s
+
+[Stage 1360:====================================>                (69 + 2) / 100]
+
+[Stage 1360:==================================================>  (95 + 2) / 100]
+
+                                                                                
+[als] {'rank': 16, 'regParam': 0.1, 'alpha': 10.0, 'maxIter': 10} -> {'ndcgAtK': 0.3039016106224789, 'precisionAtK': 0.065, 'users_evaluated': 40} fit 2.4s eval 1.2s
+
+[Stage 1836:====================================================>(99 + 1) / 100]
+
+                                                                                
+[als] {'rank': 32, 'regParam': 0.01, 'alpha': 10.0, 'maxIter': 10} -> {'ndcgAtK': 0.3719204862281039, 'precisionAtK': 0.08249999999999999, 'users_evaluated': 40} fit 2.2s eval 1.1s
+[als] {'rank': 32, 'regParam': 0.1, 'alpha': 10.0, 'maxIter': 10} -> {'ndcgAtK': 0.3719204862281039, 'precisionAtK': 0.08249999999999999, 'users_evaluated': 40} fit 2.1s eval 1.0s
+  [PASS] gold.t: observed 0 (threshold 0)
+[quality] gold gate for run G1: PASS (gold-G1-20261206T031941Z)
+
+[Stage 2529:>                                                      (0 + 2) / 10]
+
+[Stage 2529:======================================>                (7 + 2) / 10]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 59832), raddr=('127.0.0.1', 34959)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 39196), raddr=('127.0.0.1', 37901)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 50332), raddr=('127.0.0.1', 44143)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 55444), raddr=('127.0.0.1', 40377)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [PASS] als.candidates_non_empty: observed rows=480 users=40 (threshold > 0 rows)
+  [PASS] als.single_gold_run: observed ['G1'] (threshold exactly one source Gold run)
+  [PASS] als.model_run_id_matches: observed ['A1'] (threshold == ['A1'])
+  [PASS] als.rank_in_1_50: observed min=1 max=12 (threshold [1, 50])
+  [PASS] als.als_score_not_null: observed 0 (threshold == 0)
+  [PASS] als.unique_user_rank: observed 0 (threshold == 0)
+  [PASS] als.unique_user_product: observed 0 (threshold == 0)
+  [PASS] als.freshness_single_updated_at: observed ['2026-12-06 03:19:41'] (threshold one updated_at per run)
+  [PASS] als.source_gold_gate_passed: observed G1: all checks PASS (threshold Gold gate PASS)
+  [PASS] als.candidate_product_in_product_stats: observed 0 (threshold == 0)
+  [PASS] als.candidate_users_have_3_interactions: observed 0 (threshold == 0)
+  [PASS] als.model_reloads: observed rank=16 (threshold ALSModel.load succeeds)
+[quality] als gate for run A1: PASS (als-A1-20261206T031949Z)
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 59274), raddr=('127.0.0.1', 39761)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 39236), raddr=('127.0.0.1', 43675)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 42952), raddr=('127.0.0.1', 33737)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 37412), raddr=('127.0.0.1', 36261)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [PASS] als.candidates_non_empty: observed rows=481 users=40 (threshold > 0 rows)
+  [PASS] als.single_gold_run: observed ['G1'] (threshold exactly one source Gold run)
+  [PASS] als.model_run_id_matches: observed ['A1'] (threshold == ['A1'])
+  [FAIL] als.rank_in_1_50: observed min=1 max=99 (threshold [1, 50])
+  [PASS] als.als_score_not_null: observed 0 (threshold == 0)
+  [PASS] als.unique_user_rank: observed 0 (threshold == 0)
+  [PASS] als.unique_user_product: observed 0 (threshold == 0)
+  [FAIL] als.freshness_single_updated_at: observed ['2026-12-06 03:19:41', '2026-12-06 03:19:50.180747'] (threshold one updated_at per run)
+  [PASS] als.source_gold_gate_passed: observed G1: all checks PASS (threshold Gold gate PASS)
+  [FAIL] als.candidate_product_in_product_stats: observed 1 (threshold == 0)
+  [PASS] als.candidate_users_have_3_interactions: observed 0 (threshold == 0)
+  [PASS] als.model_reloads: observed rank=16 (threshold ALSModel.load succeeds)
+[quality] als gate for run A1: FAIL (als-A1-20261206T031951Z)
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 40484), raddr=('127.0.0.1', 39335)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_global_rows_are_the_top_200_in_serving_order (unit.test_lake_part_b.GlobalPopularPublishTests.test_global_rows_are_the_top_200_in_serving_order) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 37890), raddr=('127.0.0.1', 37535)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 36242), raddr=('127.0.0.1', 45595)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_projection_is_gold_rows_plus_200 (unit.test_lake_part_b.GlobalPopularPublishTests.test_projection_is_gold_rows_plus_200) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 37404), raddr=('127.0.0.1', 44819)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_grid_is_d18_and_rank16_first (unit.test_lake_part_b.PureTests.test_grid_is_d18_and_rank16_first) ... ok
+test_publisher_truncates_only_the_four_tables (unit.test_lake_part_b.PureTests.test_publisher_truncates_only_the_four_tables) ... ok
+test_replay_order_check (unit.test_lake_part_b.PureTests.test_replay_order_check) ... ok
+test_write_ordered_single_file_and_sha (unit.test_lake_part_b.PureTests.test_write_ordered_single_file_and_sha) ... ok
+test_spark_reads_written_file (unit.test_lake_part_b.ReplayReadBackTests.test_spark_reads_written_file) ... /usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 35854), raddr=('127.0.0.1', 38395)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_parse_and_peaks (unit.test_lake_rules.DockerStatsTests.test_parse_and_peaks) ... ok
+test_bucket_expression_hashes_strings (unit.test_lake_rules.LakeRulesTests.test_bucket_expression_hashes_strings) ... ok
+test_natural_event_id_formula (unit.test_lake_rules.LakeRulesTests.test_natural_event_id_formula) ... ok
+test_sample_filter_and_bounds (unit.test_lake_rules.LakeRulesTests.test_sample_filter_and_bounds) ... ok
+test_driver_and_partition_guards (unit.test_lake_rules.TasksLakeGuardTests.test_driver_and_partition_guards) ... ok
+== month 10: /tmp/tmpry4gay9c/10.csv
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 53728), raddr=('127.0.0.1', 34059)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [scan1_basic] 0.4 s
+  [scan2_keys_write] 0.4 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 56906), raddr=('127.0.0.1', 45521)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [users_stats] 0.2 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 37564), raddr=('127.0.0.1', 41071)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [products_stats] 0.2 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 39422), raddr=('127.0.0.1', 37857)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 36074), raddr=('127.0.0.1', 35623)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [categories_stats] 0.4 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 46732), raddr=('127.0.0.1', 39689)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [sessions_stats] 0.2 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 34788), raddr=('127.0.0.1', 41993)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [duplicates_stats] 0.1 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 53716), raddr=('127.0.0.1', 41171)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [samples_stats] 0.2 s
+== month 11: /tmp/tmpry4gay9c/11.csv
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 45992), raddr=('127.0.0.1', 43005)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [scan1_basic] 0.2 s
+  [scan2_keys_write] 0.2 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 37600), raddr=('127.0.0.1', 40483)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [users_stats] 0.1 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 51664), raddr=('127.0.0.1', 34193)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [products_stats] 0.2 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 50582), raddr=('127.0.0.1', 35677)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 49908), raddr=('127.0.0.1', 33765)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [categories_stats] 0.2 s
+  [sessions_stats] 0.1 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 38218), raddr=('127.0.0.1', 46549)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 50134), raddr=('127.0.0.1', 33241)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [duplicates_stats] 0.2 s
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 49820), raddr=('127.0.0.1', 44767)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  [samples_stats] 0.2 s
+== overlap October/November
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=38, family=2, type=1, proto=6, laddr=('127.0.0.1', 54698), raddr=('127.0.0.1', 42825)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_event_types_and_remove_from_cart (unit.test_profile_dataset.ProfileDatasetSparkTests.test_event_types_and_remove_from_cart) ... ok
+test_nulls_price_duplicates_sessions (unit.test_profile_dataset.ProfileDatasetSparkTests.test_nulls_price_duplicates_sessions) ... ok
+test_overlap (unit.test_profile_dataset.ProfileDatasetSparkTests.test_overlap) ... ok
+test_rows_parse_failures_and_time_range (unit.test_profile_dataset.ProfileDatasetSparkTests.test_rows_parse_failures_and_time_range) ... ok
+test_samples_are_nested (unit.test_profile_dataset.ProfileDatasetSparkTests.test_samples_are_nested) ... ok
+test_git_missing_returns_unknown (unit.test_provenance.ProvenanceFallbackTests.test_git_missing_returns_unknown) ... ok
+test_not_a_repository_returns_unknown (unit.test_provenance.ProvenanceFallbackTests.test_not_a_repository_returns_unknown) ... ok
+test_clean_repo (unit.test_provenance.TempRepoProvenanceTests.test_clean_repo) ... ok
+test_hash_matches_documented_formula (unit.test_provenance.TempRepoProvenanceTests.test_hash_matches_documented_formula) ... ok
+test_ignored_files_do_not_change_hash (unit.test_provenance.TempRepoProvenanceTests.test_ignored_files_do_not_change_hash) ... ok
+test_result_does_not_depend_on_subdirectory (unit.test_provenance.TempRepoProvenanceTests.test_result_does_not_depend_on_subdirectory) ... ok
+test_tracked_change_changes_hash (unit.test_provenance.TempRepoProvenanceTests.test_tracked_change_changes_hash) ... ok
+test_untracked_file_create_and_modify_change_hash (unit.test_provenance.TempRepoProvenanceTests.test_untracked_file_create_and_modify_change_hash) ... ok
+test_abort_finish_writes_aborted_evidence_and_exit_3 (unit.test_recovery.AbortTests.test_abort_finish_writes_aborted_evidence_and_exit_3) ... [recovery 03:20:02] rx-test: verdict=ABORTED (host free memory < 1000 MB); evidence /tmp/tmp157fy_3z/rx-test-20261206T032002Z.json
+ok
+test_after_an_abort_every_wait_and_mark_raises (unit.test_recovery.AbortTests.test_after_an_abort_every_wait_and_mark_raises) ... ok
+test_equal (unit.test_recovery.CompareTests.test_equal) ... ok
+test_float_tolerance (unit.test_recovery.CompareTests.test_float_tolerance) ... ok
+test_missing_extra_and_mismatch_are_counted_separately (unit.test_recovery.CompareTests.test_missing_extra_and_mismatch_are_counted_separately) ... ok
+test_aggregates_per_30_min_window (unit.test_recovery.ExpectedTests.test_aggregates_per_30_min_window) ... ok
+test_anonymous_user_key (unit.test_recovery.ExpectedTests.test_anonymous_user_key) ... ok
+test_invalid_and_duplicate_events_are_not_counted (unit.test_recovery.ExpectedTests.test_invalid_and_duplicate_events_are_not_counted) ... ok
+test_parse (unit.test_recovery.SegmentTests.test_parse) ... ok
+test_windows_are_epoch_aligned_and_weighted (unit.test_scoring.AggregationTests.test_windows_are_epoch_aligned_and_weighted) ... ok
+test_bad_file_and_half_life (unit.test_scoring.ConfigTests.test_bad_file_and_half_life) ... ok
+test_repo_config_is_valid (unit.test_scoring.ConfigTests.test_repo_config_is_valid) ... ok
+test_weight_keys_and_signs_validated (unit.test_scoring.ConfigTests.test_weight_keys_and_signs_validated) ... ok
+test_weights_must_sum_to_one (unit.test_scoring.ConfigTests.test_weights_must_sum_to_one) ... ok
+test_empty_and_all_zero_intent (unit.test_scoring.DecayAndIntentTests.test_empty_and_all_zero_intent) ... ok
+test_future_rows_are_not_amplified (unit.test_scoring.DecayAndIntentTests.test_future_rows_are_not_amplified) ... ok
+test_negative_raw_intent_clamps_to_zero (unit.test_scoring.DecayAndIntentTests.test_negative_raw_intent_clamps_to_zero) ... ok
+test_reference_time_modes (unit.test_scoring.DecayAndIntentTests.test_reference_time_modes) ... ok
+test_rows_of_one_category_are_summed_before_clamping (unit.test_scoring.DecayAndIntentTests.test_rows_of_one_category_are_summed_before_clamping) ... ok
+test_score_halves_after_one_half_life (unit.test_scoring.DecayAndIntentTests.test_score_halves_after_one_half_life) ... ok
+test_shares_are_proportional_and_sum_to_one (unit.test_scoring.DecayAndIntentTests.test_shares_are_proportional_and_sum_to_one) ... ok
+test_brand_shares_change_the_global_ranking (unit.test_scoring.GlobalPopularWeightsTests.test_brand_shares_change_the_global_ranking) ... ok
+test_known_user_without_candidates_uses_brand_in_request (unit.test_scoring.GlobalPopularWeightsTests.test_known_user_without_candidates_uses_brand_in_request) ... ok
+test_precomputed_shares_are_used_not_recomputed (unit.test_scoring.GlobalPopularWeightsTests.test_precomputed_shares_are_used_not_recomputed) ... ok
+test_weights_with_and_without_brand (unit.test_scoring.GlobalPopularWeightsTests.test_weights_with_and_without_brand) ... ok
+test_zero_pop_and_brand_weights_fall_back_to_popularity_only (unit.test_scoring.GlobalPopularWeightsTests.test_zero_pop_and_brand_weights_fall_back_to_popularity_only) ... ok
+test_expansion_limits_top_categories_dedupes_and_can_be_disabled (unit.test_scoring.NormalizeAndExpansionTests.test_expansion_limits_top_categories_dedupes_and_can_be_disabled) ... ok
+test_expansion_only_for_categories_with_enough_share (unit.test_scoring.NormalizeAndExpansionTests.test_expansion_only_for_categories_with_enough_share) ... ok
+test_minmax_cases (unit.test_scoring.NormalizeAndExpansionTests.test_minmax_cases) ... ok
+test_global_popular_request_orders_by_popularity (unit.test_scoring.RequestTests.test_global_popular_request_orders_by_popularity) ... ok
+test_known_user_request_does_not_pull_the_global_pool (unit.test_scoring.RequestTests.test_known_user_request_does_not_pull_the_global_pool) ... ok
+test_session_only_request_uses_expansion_and_global_pool (unit.test_scoring.RequestTests.test_session_only_request_uses_expansion_and_global_pool) ... ok
+test_deterministic_tie_break_by_product_id (unit.test_scoring.ScoringTests.test_deterministic_tie_break_by_product_id) ... ok
+test_empty_candidates (unit.test_scoring.ScoringTests.test_empty_candidates) ... ok
+test_exclude_purchased_in_session_flag (unit.test_scoring.ScoringTests.test_exclude_purchased_in_session_flag) ... ok
+test_missing_product_metadata_scores_zero_components (unit.test_scoring.ScoringTests.test_missing_product_metadata_scores_zero_components) ... ok
+test_reason_is_the_largest_weighted_contribution (unit.test_scoring.ScoringTests.test_reason_is_the_largest_weighted_contribution) ... ok
+test_routes (unit.test_scoring.ScoringTests.test_routes) ... ok
+test_score_formula_and_components (unit.test_scoring.ScoringTests.test_score_formula_and_components) ... ok
+test_session_only_redistributes_the_als_weight (unit.test_scoring.ScoringTests.test_session_only_redistributes_the_als_weight) ... ok
+test_no_other_module_combines_weights (unit.test_scoring.SingleSourceTests.test_no_other_module_combines_weights)
+The old reranker constants are gone and only scoring.py reads the weights. ... ok
+test_falls_back_to_the_scan_when_the_partition_is_empty (unit.test_serving.GlobalPopularRepositoryTests.test_falls_back_to_the_scan_when_the_partition_is_empty) ... ok
+test_reads_the_precomputed_partition_and_keeps_its_order (unit.test_serving.GlobalPopularRepositoryTests.test_reads_the_precomputed_partition_and_keeps_its_order) ... ok
+test_anonymous_user_ignores_brand_data (unit.test_serving.GlobalPopularServiceTests.test_anonymous_user_ignores_brand_data) ... ok
+test_intent_shares_are_computed_once_per_request (unit.test_serving.GlobalPopularServiceTests.test_intent_shares_are_computed_once_per_request) ... ok
+test_known_user_without_candidates_and_with_brand_shares (unit.test_serving.GlobalPopularServiceTests.test_known_user_without_candidates_and_with_brand_shares) ... ok
+test_known_user_without_candidates_and_without_brand_shares (unit.test_serving.GlobalPopularServiceTests.test_known_user_without_candidates_and_without_brand_shares) ... ok
+test_brand_affinity_and_session_windows (unit.test_serving.RepositoryTests.test_brand_affinity_and_session_windows) ... ok
+test_bulk_products_one_call_unknown_absent (unit.test_serving.RepositoryTests.test_bulk_products_one_call_unknown_absent) ... ok
+test_candidates_sorted_by_rank_and_limited (unit.test_serving.RepositoryTests.test_candidates_sorted_by_rank_and_limited) ... ok
+test_category_popular_derived_from_products (unit.test_serving.RepositoryTests.test_category_popular_derived_from_products) ... ok
+test_explicit_category_popularity_wins (unit.test_serving.RepositoryTests.test_explicit_category_popularity_wins) ... ok
+test_global_popular_order (unit.test_serving.RepositoryTests.test_global_popular_order) ... ok
+test_interface_is_read_only (unit.test_serving.RepositoryTests.test_interface_is_read_only) ... ok
+test_anonymous_and_unknown_user_are_global_popular (unit.test_serving.ServiceTests.test_anonymous_and_unknown_user_are_global_popular) ... ok
+test_brand_affinity_changes_the_score (unit.test_serving.ServiceTests.test_brand_affinity_changes_the_score) ... ok
+test_intent_result (unit.test_serving.ServiceTests.test_intent_result) ... ok
+test_known_user_without_session (unit.test_serving.ServiceTests.test_known_user_without_session) ... ok
+test_popularity_fallback_helper (unit.test_serving.ServiceTests.test_popularity_fallback_helper) ... ok
+test_session_intent_moves_the_category_up (unit.test_serving.ServiceTests.test_session_intent_moves_the_category_up) ... ok
+test_unknown_user_with_intent_is_session_only (unit.test_serving.ServiceTests.test_unknown_user_with_intent_is_session_only) ... ok
+
+----------------------------------------------------------------------
+Ran 268 tests in 192.165s
+
+OK
+[test-unit] exit 0; log: evidence\logs\test-unit-20261206T031618Z.log

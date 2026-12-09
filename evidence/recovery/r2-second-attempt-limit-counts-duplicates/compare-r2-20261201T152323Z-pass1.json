@@ -1,0 +1,84 @@
+{
+  "segments": "50000",
+  "keyspace": "ecommerce_fixture",
+  "ground_truth": {
+    "events_sent": 50000,
+    "invalid": 0,
+    "duplicate_event_ids": 0,
+    "accepted": 50000,
+    "invalid_by_reason": {}
+  },
+  "expected_rows": 17031,
+  "actual_rows": 8448,
+  "expected_event_count_sum": 50000,
+  "actual_event_count_sum": 25000,
+  "missing_keys": 8583,
+  "extra_keys": 0,
+  "raw_score_mismatches": 91,
+  "event_count_mismatches": 91,
+  "equal": false,
+  "samples": {
+    "missing": [
+      "394300322|b5eb0da9-e56b-45a9-9dd4-baf136625e8b|appliances.kitchen.refrigerators|2019-11-01T09:00:00+00:00",
+      "394300322|e004b775-44a9-4f5e-851a-6d3bb59e738a|appliances.kitchen.refrigerators|2019-11-01T09:00:00+00:00",
+      "416275754|f26b4b0c-4fc6-4c1a-8600-539cbcdee7dc|auto.accessories.player|2019-11-01T06:30:00+00:00",
+      "440282726|bc4b8799-257f-4314-8859-d9781a0f782d|cid:2053013564918072245|2019-11-01T06:30:00+00:00",
+      "440494908|4859bd90-49d3-48b9-9b22-117a997bb60a|cid:2110937189394154243|2019-11-01T08:00:00+00:00"
+    ],
+    "extra": [],
+    "raw_score": [
+      {
+        "key": "440282726|bc4b8799-257f-4314-8859-d9781a0f782d|cid:2053013564918072245|2019-11-01T06:00:00+00:00",
+        "expected": 3.0,
+        "actual": 1.0
+      },
+      {
+        "key": "506312060|a9bb4447-445b-456c-9263-54bb9b7650dc|electronics.smartphone|2019-11-01T06:00:00+00:00",
+        "expected": 2.0,
+        "actual": 1.0
+      },
+      {
+        "key": "512402227|8593c935-9542-4ec3-9192-cc2f795583fb|cid:2053013558031024687|2019-11-01T06:00:00+00:00",
+        "expected": 3.0,
+        "actual": 2.0
+      },
+      {
+        "key": "512532578|93150c2f-fcfe-4c5a-b32f-4fc3d7460b62|cid:2053013553559896355|2019-11-01T06:00:00+00:00",
+        "expected": 3.0,
+        "actual": 1.0
+      },
+      {
+        "key": "512705682|0a57a46e-c34e-428a-8042-096c76fefe41|electronics.smartphone|2019-11-01T06:00:00+00:00",
+        "expected": 10.0,
+        "actual": 1.0
+      }
+    ],
+    "event_count": [
+      {
+        "key": "440282726|bc4b8799-257f-4314-8859-d9781a0f782d|cid:2053013564918072245|2019-11-01T06:00:00+00:00",
+        "expected": 3,
+        "actual": 1
+      },
+      {
+        "key": "506312060|a9bb4447-445b-456c-9263-54bb9b7650dc|electronics.smartphone|2019-11-01T06:00:00+00:00",
+        "expected": 2,
+        "actual": 1
+      },
+      {
+        "key": "512402227|8593c935-9542-4ec3-9192-cc2f795583fb|cid:2053013558031024687|2019-11-01T06:00:00+00:00",
+        "expected": 3,
+        "actual": 2
+      },
+      {
+        "key": "512532578|93150c2f-fcfe-4c5a-b32f-4fc3d7460b62|cid:2053013553559896355|2019-11-01T06:00:00+00:00",
+        "expected": 3,
+        "actual": 1
+      },
+      {
+        "key": "512705682|0a57a46e-c34e-428a-8042-096c76fefe41|electronics.smartphone|2019-11-01T06:00:00+00:00",
+        "expected": 10,
+        "actual": 1
+      }
+    ]
+  }
+}

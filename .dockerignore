@@ -1,0 +1,7 @@
+# Build context whitelist: deploy/spark/Dockerfile only needs these. Keeps data/raw
+# (~14.7 GB CSVs), .git, evidence and web/ out of the build context.
+*
+!pyproject.toml
+!src/
+**/__pycache__
+**/*.egg-info

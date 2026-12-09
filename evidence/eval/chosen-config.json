@@ -1,0 +1,15 @@
+{
+  "config_version": "2026-12-01-p6-validated",
+  "chosen_from_grid_run": "20261201T065847Z",
+  "points_run_id": "20261201T064027Z",
+  "params": {
+    "w_als": 0.1,
+    "w_intent": 0.65,
+    "w_pop": 0.2,
+    "w_brand": 0.05,
+    "half_life": 5
+  },
+  "validation_ndcg10_all": 0.13137635669636485,
+  "decision": "D-30",
+  "written_at": "2026-12-01T07:04:12.906202+00:00"
+}

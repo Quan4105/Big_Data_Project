@@ -1,0 +1,206 @@
+{
+  "provenance": {
+    "git_head": "cef684973b70546ddf1b938c787c9e8ae786da03",
+    "worktree_dirty": true,
+    "worktree_diff_sha256": "694857e9facc225ce2bbb2908783cda4c89a4c3d3698816e7f6c021c88d99db8",
+    "untracked_count": 92
+  },
+  "job": "silver",
+  "task": "P3-T2",
+  "run_id": "20261130T070645Z",
+  "month": "10",
+  "table": "lake.silver.events",
+  "invalid_table": "lake.quality.invalid_events",
+  "profile_json": "evidence/dataset/profile-20261130T023521Z.json",
+  "counts": {
+    "month": "10",
+    "source_file": "2019-Oct.csv",
+    "bronze_rows": 42448764,
+    "silver": {
+      "rows": 42448764,
+      "outside_month": 0,
+      "natural_key_dup_surplus": 30220,
+      "exact_dup_surplus": 30220,
+      "price_null": 0,
+      "user_session_null": 2,
+      "category_code_null": 13515609,
+      "S1": 431209,
+      "S10": 4243275
+    },
+    "invalid": {
+      "rows": 0,
+      "S1": 0,
+      "S10": 0
+    },
+    "invalid_by_reason": {},
+    "month_range": [
+      "2019-10-01 00:00:00",
+      "2019-11-01 00:00:00"
+    ]
+  },
+  "reconciliation": {
+    "bronze_rows": 42448764,
+    "silver_rows": 42448764,
+    "invalid_rows": 0,
+    "bronze_eq_silver_plus_invalid": true,
+    "rows_outside_month": 0,
+    "no_rows_outside_month": true,
+    "S1_silver_plus_invalid": 431209,
+    "S1_profile": 431209,
+    "S1_matches_profile": true,
+    "S10_silver_plus_invalid": 4243275,
+    "S10_profile": 4243275,
+    "S10_matches_profile": true,
+    "profile_rows": 42448764,
+    "bronze_eq_profile_rows": true,
+    "exact_dup_surplus_silver": 30220,
+    "exact_dup_surplus_profile_fingerprint": 30220,
+    "natural_key_dup_surplus_silver": 30220,
+    "ok": true
+  },
+  "duplicate_definitions": {
+    "exact_dup_surplus_silver": "valid rows equal to the previous row in all 9 raw source columns within the D-07 natural-key window (exact string comparison)",
+    "exact_dup_surplus_profile_fingerprint": "P2 profile: rows beyond the first copy of each 96-bit fingerprint of all 9 columns (all rows incl. invalid)",
+    "natural_key_dup_surplus_silver": "rows with dup_ordinal > 1, i.e. same (user_id, user_session, event_time, event_type, product_id) - D-07 natural key"
+  },
+  "pruning": {
+    "files_metadata": {
+      "files": 230,
+      "records": 42448764,
+      "bytes": 2264187586,
+      "files_bucket0": 33,
+      "files_s10": 49
+    },
+    "scans": {
+      "full": {
+        "sql": "SELECT count(*) AS n FROM lake.silver.events WHERE event_time >= TIMESTAMP'2019-10-01 00:00:00' AND event_time < TIMESTAMP'2019-11-01 00:00:00' AND sample_bucket >= 0",
+        "rows": 42448764,
+        "resultDataFiles": 230,
+        "skippedDataFiles": 0,
+        "totalDataFileSize": 2264187586,
+        "scannedDataManifests": 1,
+        "numOutputRows": 42448764
+      },
+      "bucket0": {
+        "sql": "SELECT count(*) AS n FROM lake.silver.events WHERE event_time >= TIMESTAMP'2019-10-01 00:00:00' AND event_time < TIMESTAMP'2019-11-01 00:00:00' AND sample_bucket = 0",
+        "rows": 431209,
+        "resultDataFiles": 33,
+        "skippedDataFiles": 197,
+        "totalDataFileSize": 213973129,
+        "scannedDataManifests": 1,
+        "numOutputRows": 3998061
+      }
+    }
+  },
+  "quality_gate": {
+    "layer": "silver",
+    "run_id": "20261130T070645Z",
+    "check_run_id": "silver-20261130T070645Z-20261130T074855Z",
+    "checked_at": "2026-11-30T07:48:54+00:00",
+    "passed": true,
+    "results": [
+      {
+        "check": "not_null_event_id",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "not_null_event_time",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "not_null_product_id",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "not_null_user_id",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "unique_event_id",
+        "status": "PASS",
+        "observed": "0 duplicated ids (0 surplus rows)",
+        "threshold": "0 duplicated ids"
+      },
+      {
+        "check": "accepted_values_event_type",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "0 rows outside ['view', 'cart', 'remove_from_cart', 'purchase']"
+      },
+      {
+        "check": "price_non_negative",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "0 rows with price < 0"
+      },
+      {
+        "check": "sample_bucket_in_0_99",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      },
+      {
+        "check": "rows_present",
+        "status": "PASS",
+        "observed": "42448764",
+        "threshold": "> 0"
+      },
+      {
+        "check": "row_count_reconciliation[2019-Oct.csv]",
+        "status": "PASS",
+        "observed": "bronze=42448764 silver=42448764 invalid=0",
+        "threshold": "bronze == silver + invalid"
+      },
+      {
+        "check": "s10_matches_profile",
+        "status": "PASS",
+        "observed": "4243275",
+        "threshold": "== 4243275 (profile JSON)"
+      },
+      {
+        "check": "rows_within_month",
+        "status": "PASS",
+        "observed": "0",
+        "threshold": "== 0"
+      }
+    ]
+  },
+  "snapshots_after": [
+    {
+      "committed_at": "2026-11-30T07:38:52.726000",
+      "snapshot_id": 4022370515989149304,
+      "parent_id": null,
+      "operation": "overwrite",
+      "summary": {
+        "added-records": "42448764",
+        "total-records": "42448764",
+        "added-data-files": "230",
+        "total-data-files": "230",
+        "added-files-size": "2264187586",
+        "total-files-size": "2264187586",
+        "changed-partition-count": "31"
+      }
+    }
+  ],
+  "spark_conf": {
+    "spark.master": "local[4]",
+    "spark.driver.memory": "5g",
+    "spark.sql.shuffle.partitions": "200",
+    "spark.sql.adaptive.enabled": "true"
+  },
+  "runtime_seconds": {
+    "build + counts": 2003.1,
+    "pruning evidence": 7.1,
+    "quality gate": 529.1
+  },
+  "runtime_seconds_total": 2539.9,
+  "ok": true
+}

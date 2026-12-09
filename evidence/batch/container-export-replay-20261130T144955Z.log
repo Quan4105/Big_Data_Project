@@ -1,0 +1,358 @@
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-b5281d30-13af-4ce3-a705-68dfb6a8db96;1.0
+	confs: [default]
+	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+:: resolution report :: resolve 369ms :: artifacts dl 14ms
+	:: modules in use:
+	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   1   |   0   |   0   |   0   ||   1   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-b5281d30-13af-4ce3-a705-68dfb6a8db96
+	confs: [default]
+	0 artifacts copied, 1 already retrieved (0kB/6ms)
+26/11/30 14:50:09 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[replay] 2019-11-01 rows=143430 sorted=True sha256=6a5e8fe03c54
+[replay] 2019-11-02 rows=153702 sorted=True sha256=2798995bfbec
+[replay] 2019-11-03 rows=154238 sorted=True sha256=650f3f838207
+[replay] 2019-11-04 rows=174962 sorted=True sha256=ac1ce5275d2e
+[replay] 2019-11-05 rows=168961 sorted=True sha256=67e172f52367
+[replay] 2019-11-06 rows=171088 sorted=True sha256=bc7d7cc48e4d
+[replay] 2019-11-07 rows=182594 sorted=True sha256=e975617981e7
+[replay] 2019-11-08 rows=187628 sorted=True sha256=e2cac7e9ade0
+[replay] 2019-11-09 rows=184934 sorted=True sha256=fad9fbf4c05d
+[replay] 2019-11-10 rows=193529 sorted=True sha256=993f86d79c03
+[replay] 2019-11-11 rows=201699 sorted=True sha256=83f3dee20d26
+[replay] 2019-11-12 rows=201969 sorted=True sha256=c64a25cd441c
+[replay] 2019-11-13 rows=201590 sorted=True sha256=c2de52b108b7
+[replay] 2019-11-14 rows=309170 sorted=True sha256=bd64b4bc3d07
+[replay] 2019-11-15 rows=628619 sorted=True sha256=c00b67f1eb13
+[replay] 2019-11-16 rows=658437 sorted=True sha256=f09b5ae901b4
+[replay] 2019-11-17 rows=644916 sorted=True sha256=f7e55ad085fc
+[replay] 2019-11-18 rows=204252 sorted=True sha256=d559299af053
+[replay] 2019-11-19 rows=172982 sorted=True sha256=16954b241cda
+[replay] 2019-11-20 rows=168754 sorted=True sha256=d7ac7089b043
+[replay] 2019-11-21 rows=169453 sorted=True sha256=37d2972930f2
+[replay] 2019-11-22 rows=161373 sorted=True sha256=4bf0c2003fc6
+[replay] 2019-11-23 rows=156295 sorted=True sha256=0cd9dffbf027
+[replay] 2019-11-24 rows=159890 sorted=True sha256=333f95c96ea1
+[replay] 2019-11-25 rows=160073 sorted=True sha256=8be6b9583de4
+[replay] 2019-11-26 rows=166368 sorted=True sha256=57e9478a07c5
+[replay] 2019-11-27 rows=162862 sorted=True sha256=9b732dac6137
+[replay] 2019-11-28 rows=165916 sorted=True sha256=751dc0c7503e
+[replay] 2019-11-29 rows=186677 sorted=True sha256=82733cc16ae8
+[replay] 2019-11-30 rows=175105 sorted=True sha256=e336e591cd04
+  [export] 175.7 s
+[replay] rows 6771466 (Silver filter 6771466), 30 days, checks {'rows_equal_silver_filter_count': True, 'every_file_sorted': True, 'days_in_order': True, 'one_file_per_day': True, 'event_time_is_timestamp_us': True, 'slice_rows_equal_silver_filter_count': True} ; manifest evidence/batch/replay-export-20261130T144955Z.json ; REPLAY OK
+
+[Stage 0:>                                                         (0 + 4) / 68]
+
+[Stage 0:==>                                                       (3 + 4) / 68]
+
+[Stage 0:===>                                                      (4 + 4) / 68]
+
+[Stage 0:======>                                                   (8 + 4) / 68]
+
+[Stage 0:========>                                                (10 + 5) / 68]
+
+[Stage 0:==========>                                              (12 + 4) / 68]
+
+[Stage 0:===========>                                             (14 + 4) / 68]
+
+[Stage 0:=============>                                           (16 + 4) / 68]
+
+[Stage 0:===============>                                         (18 + 4) / 68]
+
+[Stage 0:=================>                                       (21 + 4) / 68]
+
+[Stage 0:==================>                                      (22 + 4) / 68]
+
+[Stage 0:====================>                                    (25 + 4) / 68]
+
+[Stage 0:========================>                                (29 + 4) / 68]
+
+[Stage 0:=========================>                               (31 + 4) / 68]
+
+[Stage 0:===========================>                             (33 + 4) / 68]
+
+[Stage 0:============================>                            (34 + 4) / 68]
+
+[Stage 0:==============================>                          (36 + 4) / 68]
+
+[Stage 0:===============================>                         (38 + 4) / 68]
+
+[Stage 0:=================================>                       (40 + 4) / 68]
+
+[Stage 0:===================================>                     (42 + 4) / 68]
+
+[Stage 0:=====================================>                   (45 + 4) / 68]
+
+[Stage 0:======================================>                  (46 + 4) / 68]
+
+[Stage 0:=========================================>               (50 + 4) / 68]
+
+[Stage 0:==========================================>              (51 + 4) / 68]
+
+[Stage 0:=============================================>           (54 + 4) / 68]
+
+[Stage 0:==============================================>          (56 + 4) / 68]
+
+[Stage 0:================================================>        (58 + 4) / 68]
+
+[Stage 0:===================================================>     (62 + 4) / 68]
+
+[Stage 0:====================================================>    (63 + 4) / 68]
+
+[Stage 0:=======================================================> (66 + 2) / 68]
+
+                                                                                
+
+[Stage 4:=============>                                            (9 + 4) / 40]
+
+[Stage 4:=========================>                               (18 + 4) / 40]
+
+[Stage 4:=======================================>                 (28 + 4) / 40]
+
+[Stage 4:=======================================================> (39 + 1) / 40]
+
+                                                                                
+
+[Stage 7:=====================>                                   (15 + 4) / 40]
+
+[Stage 7:==================================>                      (24 + 4) / 40]
+
+[Stage 7:============================================>            (31 + 4) / 40]
+
+                                                                                
+
+[Stage 15:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 16:>                                                         (0 + 1) / 1]
+
+[Stage 18:==============>                                           (1 + 3) / 4]
+
+                                                                                
+
+[Stage 19:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 20:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 23:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 24:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 27:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 28:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 31:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 32:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 35:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 36:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 39:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 40:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 43:>                                                         (0 + 2) / 2]
+
+                                                                                
+
+[Stage 44:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 47:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 48:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 51:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 52:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 55:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 63:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 64:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 67:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 68:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 71:===================>                                      (1 + 2) / 3]
+
+                                                                                
+
+[Stage 72:===================>                                      (1 + 2) / 3]
+
+[Stage 72:======================================>                   (2 + 1) / 3]
+
+[Stage 74:>                                                         (0 + 4) / 4]
+
+[Stage 74:===========================================>              (3 + 1) / 4]
+
+                                                                                
+
+[Stage 75:>                                                         (0 + 3) / 3]
+
+[Stage 75:===================>                                      (1 + 2) / 3]
+
+[Stage 75:======================================>                   (2 + 1) / 3]
+
+                                                                                
+
+[Stage 76:>                                                         (0 + 3) / 3]
+
+[Stage 76:===================>                                      (1 + 2) / 3]
+
+[Stage 76:======================================>                   (2 + 1) / 3]
+
+[Stage 78:===========>                                              (1 + 4) / 5]
+
+                                                                                
+
+[Stage 79:>                                                         (0 + 3) / 3]
+
+[Stage 79:======================================>                   (2 + 1) / 3]
+
+                                                                                
+
+[Stage 80:>                                                         (0 + 3) / 3]
+
+[Stage 80:======================================>                   (2 + 1) / 3]
+
+[Stage 82:===========>                                              (1 + 4) / 5]
+
+                                                                                
+
+[Stage 83:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 84:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 88:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 100:>                                                        (0 + 1) / 1]
+
+                                                                                
+
+[Stage 103:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 104:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 107:>                                                        (0 + 1) / 1]
+
+                                                                                
+
+[Stage 108:>                                                        (0 + 1) / 1]
+
+                                                                                
+
+[Stage 111:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 112:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 115:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 116:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 120:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 123:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 127:>                                                        (0 + 2) / 2]
+
+                                                                                
+
+[Stage 128:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 131:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 132:============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 135:===================>                                     (1 + 2) / 3]
+
+                                                                                

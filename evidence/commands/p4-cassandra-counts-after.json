@@ -1,0 +1,18 @@
+{
+  "label": "after-p4-checkpoint-a",
+  "keyspace": "ecommerce",
+  "counts": {
+    "recommendation_candidates": 9838950,
+    "product_stats": 115879,
+    "category_popularity": 31883,
+    "user_brand_affinity": 692480
+  },
+  "expected_p3_seed": {
+    "recommendation_candidates": 9838950,
+    "product_stats": 115879,
+    "category_popularity": 31883,
+    "user_brand_affinity": 692480
+  },
+  "matches_p3_seed": true,
+  "at": "2026-11-30T15:01:46.238463+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "decision": "D-29",
+  "purpose": "Fixture-only ALS score overrides applied by scripts/seed_cassandra.py (the Gold fixture ALS itself is untouched). user-2: #1002 gets a raw ALS score of 0.30 (Gold 0.93215; D-29 first set 0.50, lowered by D-31 when D-30 changed the serving weights to als 0.10 / intent 0.65 / popularity 0.20) so that the baseline rank 1 is #1003 and, after the session clicks, #1002's session-intent contribution (0.65 x share 1.0) exceeds its ALS and popularity contributions, i.e. the e2e checks 'rank 1 changes' and 'rank 1 reason is session_intent' stay meaningful. No check was weakened.",
+  "als_scores": {
+    "user-2": {
+      "1002": 0.3
+    }
+  }
+}

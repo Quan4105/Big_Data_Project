@@ -1,0 +1,83 @@
+{
+  "run_id": "20261201T052903Z",
+  "keyspace": "ecommerce",
+  "started": "2026-12-01T05:30:19.674484+00:00",
+  "latency": {
+    "click_to_first_state_s": 6.43,
+    "click_to_all_events_s": 6.7,
+    "stream_ingest_to_state_ms": [
+      634
+    ],
+    "anonymous_click_to_state_s": 3.71
+  },
+  "checks": [
+    {
+      "ok": true,
+      "name": "Serving API /health returned 200"
+    },
+    {
+      "ok": true,
+      "name": "streaming service is alive (progress of session_intent_live)"
+    },
+    {
+      "ok": true,
+      "name": "baseline route is known_user without session intent"
+    },
+    {
+      "ok": true,
+      "name": "POST /events view accepted via the API"
+    },
+    {
+      "ok": true,
+      "name": "POST /events view accepted via the API"
+    },
+    {
+      "ok": true,
+      "name": "POST /events cart accepted via the API"
+    },
+    {
+      "ok": true,
+      "name": "POST /events view accepted via the API"
+    },
+    {
+      "ok": true,
+      "name": "intent_updated_at changed after the live clicks"
+    },
+    {
+      "ok": true,
+      "name": "all 4 events aggregated (raw_score 7.0)"
+    },
+    {
+      "ok": true,
+      "name": "top-10 has >= 3 items of the session category (smartphone)"
+    },
+    {
+      "ok": true,
+      "name": "route stays known_user"
+    },
+    {
+      "ok": true,
+      "name": "smartphone intent share >= 0.5"
+    },
+    {
+      "ok": true,
+      "name": "an item is explained by the session intent"
+    },
+    {
+      "ok": true,
+      "name": "GET /users/{user_key}/intent returns the shares"
+    },
+    {
+      "ok": true,
+      "name": "unparseable probe record observed in the DLQ topic"
+    },
+    {
+      "ok": true,
+      "name": "cold-start fallback for the anonymous user"
+    },
+    {
+      "ok": true,
+      "name": "anonymous session gets intent under the anon: key (route session_only)"
+    }
+  ]
+}

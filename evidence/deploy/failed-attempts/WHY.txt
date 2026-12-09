@@ -1,0 +1,5 @@
+Attempts that are NOT the smoke evidence:
+- kind-smoke-20261201T162409Z: crashed printing kind's UTF-8 output (cp1252 UnicodeEncodeError) right after the cluster was created.
+- kind-smoke-20261201T162708Z: `kind load docker-image cassandra:4.1` failed ("content digest ... not found", Docker Desktop containerd store); third-party images are now pulled by the node.
+- kind-smoke-20261201T163128Z: the Kafka pod never became Ready (its readiness probe resolves the advertised name kafka:9092, which has no endpoint until the pod is Ready).
+  Fixed by `publishNotReadyAddresses: true` on the Service; the Service was patched by hand in the running cluster mid-run, so this run is not clean evidence.

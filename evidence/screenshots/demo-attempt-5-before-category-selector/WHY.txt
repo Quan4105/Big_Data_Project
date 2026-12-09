@@ -1,0 +1,9 @@
+P12.7 archive (2026-12-07): the P12.6 demo recording (demo-01..09 screenshots and demo-run.json, recorded 2026-12-07,
+reviewed as REVIEW-P12.6 VERIFIED), moved here before the P12.7 re-recording.
+
+Why it was replaced (owner request P12.7):
+(a) products of unnamed categories (cid:<id> keys, no category_code) were shown as e.g. "Cordiant Cid:2053013553559896355 #12703015"
+    with "Cid:2053013553559896355" as subtitle;
+(b) the Explore panel offered only 8 category chips; it now has one searchable selector with every category
+    (GET /categories?all=true), A-Z by group, unnamed categories last; "New session" resets it (P12.6-N1).
+The values in this folder are the P12.6 values quoted by REVIEW-P12.6; nothing here was edited.

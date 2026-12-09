@@ -1,0 +1,302 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during train-als --gold-run-id 20261130T085535Z (every 30s after 15s)
+
+## 2026-11-30T12:29:01.347162+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   444.58%   1.11GiB / 9.715GiB    11.42%
+codebase-datanode-1             16.75%    366.3MiB / 9.715GiB   3.68%
+codebase-namenode-1             0.99%     418MiB / 9.715GiB     4.20%
+# disk free (repo drive): 59.34 GiB
+
+## 2026-11-30T12:29:33.470387+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   523.74%   4.006GiB / 9.715GiB   41.23%
+codebase-datanode-1             0.14%     472.5MiB / 9.715GiB   4.75%
+codebase-namenode-1             0.18%     423.8MiB / 9.715GiB   4.26%
+# disk free (repo drive): 59.28 GiB
+
+## 2026-11-30T12:30:05.611643+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   500.86%   4.171GiB / 9.715GiB   42.93%
+codebase-datanode-1             0.23%     481.8MiB / 9.715GiB   4.84%
+codebase-namenode-1             4.05%     423.6MiB / 9.715GiB   4.26%
+# disk free (repo drive): 59.28 GiB
+
+## 2026-11-30T12:30:37.277345+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   446.63%   3.863GiB / 9.715GiB   39.77%
+codebase-datanode-1             5.09%     483.8MiB / 9.715GiB   4.86%
+codebase-namenode-1             0.21%     423.4MiB / 9.715GiB   4.26%
+# disk free (repo drive): 59.25 GiB
+
+## 2026-11-30T12:31:09.428012+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   376.47%   4.076GiB / 9.715GiB   41.95%
+codebase-datanode-1             2.10%     484.2MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.15%     423.6MiB / 9.715GiB   4.26%
+# disk free (repo drive): 58.94 GiB
+
+## 2026-11-30T12:31:41.558116+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   447.40%   4.484GiB / 9.715GiB   46.16%
+codebase-datanode-1             0.12%     484MiB / 9.715GiB     4.87%
+codebase-namenode-1             0.17%     423.6MiB / 9.715GiB   4.26%
+# disk free (repo drive): 58.47 GiB
+
+## 2026-11-30T12:32:13.666175+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   442.11%   4.886GiB / 9.715GiB   50.30%
+codebase-datanode-1             0.19%     484.1MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.14%     423.7MiB / 9.715GiB   4.26%
+# disk free (repo drive): 58.4 GiB
+
+## 2026-11-30T12:32:45.776918+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   228.30%   3.948GiB / 9.715GiB   40.64%
+codebase-datanode-1             0.31%     484.2MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.19%     423.6MiB / 9.715GiB   4.26%
+# disk free (repo drive): 58.37 GiB
+
+## 2026-11-30T12:33:17.359251+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   383.03%   4.214GiB / 9.715GiB   43.37%
+codebase-datanode-1             0.10%     484.2MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.15%     423.5MiB / 9.715GiB   4.26%
+# disk free (repo drive): 58.12 GiB
+
+## 2026-11-30T12:33:49.494456+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   372.81%   3.605GiB / 9.715GiB   37.10%
+codebase-datanode-1             0.26%     483.7MiB / 9.715GiB   4.86%
+codebase-namenode-1             0.41%     423.5MiB / 9.715GiB   4.26%
+# disk free (repo drive): 57.62 GiB
+
+## 2026-11-30T12:34:21.593939+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   450.08%   4.962GiB / 9.715GiB   51.07%
+codebase-datanode-1             0.10%     484.7MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.15%     426.8MiB / 9.715GiB   4.29%
+# disk free (repo drive): 57.5 GiB
+
+## 2026-11-30T12:34:53.700415+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   409.55%   4.852GiB / 9.715GiB   49.94%
+codebase-datanode-1             0.10%     484.6MiB / 9.715GiB   4.87%
+codebase-namenode-1             4.39%     427.1MiB / 9.715GiB   4.29%
+# disk free (repo drive): 57.5 GiB
+
+## 2026-11-30T12:35:25.798840+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   422.18%   4.722GiB / 9.715GiB   48.60%
+codebase-datanode-1             0.10%     484.3MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.15%     427.3MiB / 9.715GiB   4.30%
+# disk free (repo drive): 57.47 GiB
+
+## 2026-11-30T12:35:57.504324+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   439.45%   4.567GiB / 9.715GiB   47.01%
+codebase-datanode-1             0.12%     484.7MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.16%     427.2MiB / 9.715GiB   4.29%
+# disk free (repo drive): 57.06 GiB
+
+## 2026-11-30T12:36:29.620089+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   348.70%   4.63GiB / 9.715GiB    47.66%
+codebase-datanode-1             0.11%     484.3MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.31%     427.3MiB / 9.715GiB   4.30%
+# disk free (repo drive): 56.31 GiB
+
+## 2026-11-30T12:37:01.740397+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   438.60%   5.002GiB / 9.715GiB   51.49%
+codebase-datanode-1             6.43%     484.9MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.20%     426.7MiB / 9.715GiB   4.29%
+# disk free (repo drive): 56.0 GiB
+
+## 2026-11-30T12:37:33.838105+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   440.01%   5.009GiB / 9.715GiB   51.56%
+codebase-datanode-1             0.21%     484.7MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.13%     427.2MiB / 9.715GiB   4.29%
+# disk free (repo drive): 55.78 GiB
+
+## 2026-11-30T12:38:05.945037+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   539.38%   5.032GiB / 9.715GiB   51.80%
+codebase-datanode-1             0.13%     484.8MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.18%     427.3MiB / 9.715GiB   4.30%
+# disk free (repo drive): 55.78 GiB
+
+## 2026-11-30T12:38:37.623064+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   414.60%   4.911GiB / 9.715GiB   50.55%
+codebase-datanode-1             0.51%     484.7MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.21%     427MiB / 9.715GiB     4.29%
+# disk free (repo drive): 55.53 GiB
+
+## 2026-11-30T12:39:09.754388+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   0.60%     4.813GiB / 9.715GiB   49.54%
+codebase-datanode-1             0.34%     484.8MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.44%     427.3MiB / 9.715GiB   4.30%
+# disk free (repo drive): 54.69 GiB
+
+## 2026-11-30T12:39:41.860676+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   552.78%   4.875GiB / 9.715GiB   50.18%
+codebase-datanode-1             0.11%     484.3MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.17%     427.1MiB / 9.715GiB   4.29%
+# disk free (repo drive): 54.31 GiB
+
+## 2026-11-30T12:40:14.009009+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   394.35%   5.021GiB / 9.715GiB   51.68%
+codebase-datanode-1             0.09%     485MiB / 9.715GiB     4.88%
+codebase-namenode-1             0.18%     427MiB / 9.715GiB     4.29%
+# disk free (repo drive): 54.19 GiB
+
+## 2026-11-30T12:40:46.121313+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   556.86%   5.026GiB / 9.715GiB   51.74%
+codebase-datanode-1             0.10%     484.7MiB / 9.715GiB   4.87%
+codebase-namenode-1             0.22%     427.1MiB / 9.715GiB   4.29%
+# disk free (repo drive): 54.19 GiB
+
+## 2026-11-30T12:41:17.763182+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   537.34%   4.697GiB / 9.715GiB   48.35%
+codebase-datanode-1             0.12%     508.5MiB / 9.715GiB   5.11%
+codebase-namenode-1             0.17%     427.3MiB / 9.715GiB   4.30%
+# disk free (repo drive): 54.19 GiB
+
+## 2026-11-30T12:41:49.872872+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   370.49%   4.484GiB / 9.715GiB   46.16%
+codebase-datanode-1             0.25%     509MiB / 9.715GiB     5.12%
+codebase-namenode-1             0.21%     427.4MiB / 9.715GiB   4.30%
+# disk free (repo drive): 54.15 GiB
+
+## 2026-11-30T12:42:21.977697+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   412.03%   4.15GiB / 9.715GiB    42.71%
+codebase-datanode-1             2.93%     515.4MiB / 9.715GiB   5.18%
+codebase-namenode-1             0.20%     427.4MiB / 9.715GiB   4.30%
+# disk free (repo drive): 53.81 GiB
+
+## 2026-11-30T12:42:54.071872+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   491.61%   4.445GiB / 9.715GiB   45.76%
+codebase-datanode-1             4.84%     515.6MiB / 9.715GiB   5.18%
+codebase-namenode-1             0.14%     427.5MiB / 9.715GiB   4.30%
+# disk free (repo drive): 53.25 GiB
+
+## 2026-11-30T12:43:26.185177+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   567.93%   4.723GiB / 9.715GiB   48.62%
+codebase-datanode-1             0.14%     519.2MiB / 9.715GiB   5.22%
+codebase-namenode-1             0.26%     427.7MiB / 9.715GiB   4.30%
+# disk free (repo drive): 52.87 GiB
+
+## 2026-11-30T12:43:57.879847+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   561.31%   5.105GiB / 9.715GiB   52.55%
+codebase-datanode-1             0.13%     517.7MiB / 9.715GiB   5.20%
+codebase-namenode-1             0.18%     427.6MiB / 9.715GiB   4.30%
+# disk free (repo drive): 52.72 GiB
+
+## 2026-11-30T12:44:29.998542+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   407.76%   5.113GiB / 9.715GiB   52.63%
+codebase-datanode-1             0.09%     517.4MiB / 9.715GiB   5.20%
+codebase-namenode-1             0.12%     427.9MiB / 9.715GiB   4.30%
+# disk free (repo drive): 52.72 GiB
+
+## 2026-11-30T12:45:02.095393+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   387.04%   5.117GiB / 9.715GiB   52.68%
+codebase-datanode-1             0.10%     521.3MiB / 9.715GiB   5.24%
+codebase-namenode-1             0.20%     427.4MiB / 9.715GiB   4.30%
+# disk free (repo drive): 52.25 GiB
+
+## 2026-11-30T12:45:34.195434+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   527.37%   5.12GiB / 9.715GiB    52.71%
+codebase-datanode-1             0.11%     521.4MiB / 9.715GiB   5.24%
+codebase-namenode-1             0.15%     427.9MiB / 9.715GiB   4.30%
+# disk free (repo drive): 51.87 GiB
+
+## 2026-11-30T12:46:06.299511+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   423.74%   5.121GiB / 9.715GiB   52.71%
+codebase-datanode-1             0.11%     531.6MiB / 9.715GiB   5.34%
+codebase-namenode-1             0.16%     428MiB / 9.715GiB     4.30%
+# disk free (repo drive): 51.62 GiB
+
+## 2026-11-30T12:46:38.022372+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   420.21%   5.134GiB / 9.715GiB   52.84%
+codebase-datanode-1             0.12%     532MiB / 9.715GiB     5.35%
+codebase-namenode-1             5.42%     428.3MiB / 9.715GiB   4.31%
+# disk free (repo drive): 51.44 GiB
+
+## 2026-11-30T12:47:10.142353+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   462.21%   5.15GiB / 9.715GiB    53.02%
+codebase-datanode-1             0.17%     531.7MiB / 9.715GiB   5.34%
+codebase-namenode-1             0.17%     428MiB / 9.715GiB     4.30%
+# disk free (repo drive): 51.28 GiB
+
+## 2026-11-30T12:47:42.243804+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   429.08%   5.147GiB / 9.715GiB   52.98%
+codebase-datanode-1             0.09%     531.1MiB / 9.715GiB   5.34%
+codebase-namenode-1             0.18%     428.4MiB / 9.715GiB   4.31%
+# disk free (repo drive): 50.81 GiB
+
+## 2026-11-30T12:48:14.365940+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   197.52%   5.168GiB / 9.715GiB   53.19%
+codebase-datanode-1             0.14%     531.4MiB / 9.715GiB   5.34%
+codebase-namenode-1             0.17%     428.4MiB / 9.715GiB   4.31%
+# disk free (repo drive): 50.69 GiB
+
+## 2026-11-30T12:48:46.492473+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   474.54%   5.159GiB / 9.715GiB   53.11%
+codebase-datanode-1             5.08%     532MiB / 9.715GiB     5.35%
+codebase-namenode-1             0.17%     428.4MiB / 9.715GiB   4.31%
+# disk free (repo drive): 50.56 GiB
+
+## 2026-11-30T12:49:18.109104+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   216.85%   5.153GiB / 9.715GiB   53.04%
+codebase-datanode-1             0.09%     531.5MiB / 9.715GiB   5.34%
+codebase-namenode-1             0.13%     428.5MiB / 9.715GiB   4.31%
+# disk free (repo drive): 50.47 GiB
+
+## 2026-11-30T12:49:50.211330+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   552.36%   4.692GiB / 9.715GiB   48.29%
+codebase-datanode-1             0.56%     533.1MiB / 9.715GiB   5.36%
+codebase-namenode-1             4.87%     428.6MiB / 9.715GiB   4.31%
+# disk free (repo drive): 50.47 GiB
+
+## 2026-11-30T12:50:22.314711+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   423.23%   5.18GiB / 9.715GiB    53.32%
+codebase-datanode-1             0.14%     580.6MiB / 9.715GiB   5.84%
+codebase-namenode-1             0.14%     428.5MiB / 9.715GiB   4.31%
+# disk free (repo drive): 50.44 GiB
+
+## 2026-11-30T12:50:54.426282+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   444.71%   5.177GiB / 9.715GiB   53.29%
+codebase-datanode-1             0.09%     580.4MiB / 9.715GiB   5.83%
+codebase-namenode-1             0.14%     429MiB / 9.715GiB     4.31%
+# disk free (repo drive): 50.22 GiB
+
+## 2026-11-30T12:51:26.540106+00:00
+NAME                            CPU %     MEM USAGE / LIMIT     MEM %
+p3-train-als-20261130t122844z   68.51%    5.232GiB / 9.715GiB   53.86%
+codebase-datanode-1             0.11%     597.8MiB / 9.715GiB   6.01%
+codebase-namenode-1             0.17%     429MiB / 9.715GiB     4.31%
+# disk free (repo drive): 50.22 GiB

@@ -1,0 +1,32 @@
+{
+  "segments": "50000",
+  "keyspace": "ecommerce_fixture",
+  "ground_truth": {
+    "events_sent": 50000,
+    "invalid": 0,
+    "duplicate_event_ids": 0,
+    "accepted": 50000,
+    "invalid_by_reason": {}
+  },
+  "expected_rows": 17031,
+  "actual_rows": 0,
+  "expected_event_count_sum": 50000,
+  "actual_event_count_sum": 0,
+  "missing_keys": 17031,
+  "extra_keys": 0,
+  "raw_score_mismatches": 0,
+  "event_count_mismatches": 0,
+  "equal": false,
+  "samples": {
+    "missing": [
+      "356520186|3e3403b6-2a19-4a1d-aef2-ee4dce0dc943|auto.accessories.compressor|2019-11-01T03:30:00+00:00",
+      "394300322|b5eb0da9-e56b-45a9-9dd4-baf136625e8b|appliances.kitchen.refrigerators|2019-11-01T09:00:00+00:00",
+      "394300322|bb2a0549-0801-42b0-b34d-1801a2841bc0|cid:2053013563970159485|2019-11-01T03:00:00+00:00",
+      "394300322|e004b775-44a9-4f5e-851a-6d3bb59e738a|appliances.kitchen.refrigerators|2019-11-01T09:00:00+00:00",
+      "416275754|f26b4b0c-4fc6-4c1a-8600-539cbcdee7dc|auto.accessories.player|2019-11-01T06:30:00+00:00"
+    ],
+    "extra": [],
+    "raw_score": [],
+    "event_count": []
+  }
+}

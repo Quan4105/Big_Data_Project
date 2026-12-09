@@ -1,0 +1,63 @@
+{
+  "target": "replay-load",
+  "run_id": "20261201T054115Z",
+  "partial": true,
+  "partial_reason": "Claude Code stopped the host-side tasks.py wrapper about one minute after the replay producer started (host critically low on memory). The wrapper's docker-stats sampler, mid-run browser click, stream summary and shutdown therefore did not run; the replay producer, lag sampler and stream kept running in their containers and were summarized afterwards from the progress JSONL, the producer manifest and the lag JSONL. Only two docker stats snapshots exist.",
+  "keyspace": "ecommerce_fixture",
+  "minutes_target": 10,
+  "rate_requested_per_s": 5000,
+  "workers": 1,
+  "events_limit": 3000000,
+  "producer": {
+    "manifest": "data/generated/manifests/replay-20261201T054342317494Z.json",
+    "events_sent": 3000000,
+    "events_delivered": 3000000,
+    "events_failed": 0,
+    "achieved_rate_per_s": 4530.0,
+    "elapsed_seconds": 662.254,
+    "event_time_covered": [
+      "2019-11-01T00:00:17+00:00",
+      "2019-11-15T13:10:49+00:00"
+    ],
+    "watermark_drops": {
+      "query": "session_intent_replay",
+      "rows_dropped_by_watermark": 0,
+      "batches": 38,
+      "last_watermark": "2019-11-15T10:41:23.000Z",
+      "note": "single worker; multi-worker --max runs can drop events when workers drift apart in event time (P5A-C4)"
+    }
+  },
+  "stream_summary": "evidence/batch/stream-summary-20261201T054115Z.json",
+  "lag_samples": "data/generated/metrics/stream_lag/20261201T054115Z.jsonl",
+  "lag": {
+    "session_intent_replay_max_events": 224313,
+    "session_intent_replay_last": 0,
+    "session_intent_live_max": 0
+  },
+  "docker_stats_snapshots_gib": {
+    "about_1_min_into_run (taken while inspecting the leftover stack)": {
+      "codebase-spark-stream-1": 2.04,
+      "adaptive-recommender-cassandra": 1.977,
+      "adaptive-recommender-kafka": 0.549,
+      "codebase-namenode-1": 0.341,
+      "codebase-datanode-1": 0.257,
+      "p5-api": 0.051,
+      "replay producer container": 0.159,
+      "lag container": 0.018,
+      "total_gib": 5.39
+    },
+    "after_the_replay_finished (before stopping)": {
+      "codebase-spark-stream-1": 2.664,
+      "adaptive-recommender-cassandra": 1.957,
+      "adaptive-recommender-kafka": 1.463,
+      "codebase-namenode-1": 0.377,
+      "codebase-datanode-1": 0.364,
+      "p5-api": 0.051,
+      "total_gib": 6.88
+    }
+  },
+  "peak_total_gib_observed": 6.88,
+  "peak_is_complete": false,
+  "stream_driver_memory": "3g",
+  "iceberg_vectorization_enabled": "n/a (Iceberg is not read by the stream)"
+}

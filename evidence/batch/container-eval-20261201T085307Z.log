@@ -1,0 +1,42 @@
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-f628913f-2e68-47fc-814b-9cd393bf78ee;1.0
+	confs: [default]
+	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+:: resolution report :: resolve 317ms :: artifacts dl 19ms
+	:: modules in use:
+	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   1   |   0   |   0   |   0   ||   1   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-f628913f-2e68-47fc-814b-9cd393bf78ee
+	confs: [default]
+	0 artifacts copied, 1 already retrieved (0kB/17ms)
+26/12/01 08:53:29 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[test] TEST-RUN COUNTER: label=chosen run_id=20261201T085307Z; test runs so far: 1 (chosen)
+26/12/01 08:53:40 WARN FileSystem: Failed to initialize fileystem hdfs://namenode:8020/warehouse: java.lang.IllegalArgumentException: java.net.UnknownHostException: namenode
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/app/src/adaptive_recommender/evaluation/run_eval.py", line 245, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/app/src/adaptive_recommender/evaluation/run_eval.py", line 231, in main
+    payload = grid_test.run_grid(spark, settings, args) if args.stage == "grid" else grid_test.run_test(spark, settings, args)
+                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/adaptive_recommender/evaluation/grid_test.py", line 230, in run_test
+    guards = run_eval.leakage_guards(spark, tables, args.gold_run_id, args.als_run_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/adaptive_recommender/evaluation/run_eval.py", line 41, in leakage_guards
+    gold_gate = quality.require_gate(spark, tables, gold_run_id, "gold")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/adaptive_recommender/batch/quality.py", line 91, in require_gate
+    raise GateNotPassed(f"quality gate '{layer}' for run {run_id} did not pass: {status['reason']}")
+adaptive_recommender.batch.quality.GateNotPassed: quality gate 'gold' for run 20261130T085535Z did not pass: lake.quality.check_results does not exist

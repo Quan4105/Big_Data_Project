@@ -1,0 +1,69 @@
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-0d0c9c8a-e7dd-4442-80be-492c4f7d5ab2;1.0
+	confs: [default]
+	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+:: resolution report :: resolve 120ms :: artifacts dl 3ms
+	:: modules in use:
+	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   1   |   0   |   0   |   0   ||   1   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-0d0c9c8a-e7dd-4442-80be-492c4f7d5ab2
+	confs: [default]
+	0 artifacts copied, 1 already retrieved (0kB/4ms)
+26/11/30 12:51:56 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+  [PASS] als.candidates_non_empty: observed rows=9838950 users=196779 (threshold > 0 rows)
+  [PASS] als.single_gold_run: observed ['20261130T085535Z'] (threshold exactly one source Gold run)
+  [PASS] als.model_run_id_matches: observed ['20261130T122844Z'] (threshold == ['20261130T122844Z'])
+  [PASS] als.rank_in_1_50: observed min=1 max=50 (threshold [1, 50])
+  [PASS] als.als_score_not_null: observed 0 (threshold == 0)
+  [PASS] als.unique_user_rank: observed 0 (threshold == 0)
+  [PASS] als.unique_user_product: observed 0 (threshold == 0)
+  [PASS] als.freshness_single_updated_at: observed ['2026-11-30 12:41:02'] (threshold one updated_at per run)
+  [PASS] als.source_gold_gate_passed: observed 20261130T085535Z: all checks PASS (threshold Gold gate PASS)
+  [PASS] als.candidate_product_in_product_stats: observed 0 (threshold == 0)
+  [PASS] als.candidate_users_have_3_interactions: observed 0 (threshold == 0)
+  [PASS] als.model_reloads: observed rank=32 (threshold ALSModel.load succeeds)
+[quality] als gate for run 20261130T122844Z: PASS (als-20261130T122844Z-20261130T125309Z)
+
+[Stage 0:>                                                          (0 + 4) / 4]
+
+[Stage 0:==============>                                            (1 + 3) / 4]
+
+[Stage 0:=============================>                             (2 + 2) / 4]
+
+[Stage 0:============================================>              (3 + 1) / 4]
+
+[Stage 2:>                                                          (0 + 4) / 6]
+
+[Stage 2:=========>                                                 (1 + 4) / 6]
+
+[Stage 2:=======================================>                   (4 + 2) / 6]
+
+[Stage 2:=================================================>         (5 + 1) / 6]
+
+                                                                                
+
+[Stage 8:>                                                          (0 + 4) / 4]
+
+                                                                                
+
+[Stage 12:>                                                         (0 + 4) / 4]
+
+[Stage 12:=============================>                            (2 + 2) / 4]
+
+                                                                                
+
+[Stage 18:>                                                         (0 + 4) / 4]
+
+[Stage 18:==============>                                           (1 + 3) / 4]
+
+                                                                                

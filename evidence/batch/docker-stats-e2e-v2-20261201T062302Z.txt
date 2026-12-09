@@ -1,0 +1,36 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during e2e-v2 20261201T062302Z (every 10s after 5s)
+
+## 2026-12-01T06:24:26.105643+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-80811c0ef51f   7.94%     53.57MiB / 9.715GiB   0.54%
+codebase-spark-stream-1                  231.15%   325.4MiB / 9.715GiB   3.27%
+codebase-datanode-1                      0.12%     281.4MiB / 9.715GiB   2.83%
+adaptive-recommender-cassandra           3.93%     1.956GiB / 9.715GiB   20.14%
+adaptive-recommender-kafka               13.22%    280.6MiB / 9.715GiB   2.82%
+codebase-namenode-1                      4.62%     332.8MiB / 9.715GiB   3.35%
+
+## 2026-12-01T06:24:38.249285+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-80811c0ef51f   0.00%     52.62MiB / 9.715GiB   0.53%
+codebase-spark-stream-1                  104.81%   700MiB / 9.715GiB     7.04%
+codebase-datanode-1                      5.63%     285.2MiB / 9.715GiB   2.87%
+adaptive-recommender-cassandra           3.20%     1.954GiB / 9.715GiB   20.11%
+adaptive-recommender-kafka               178.22%   335.4MiB / 9.715GiB   3.37%
+codebase-namenode-1                      10.80%    350.7MiB / 9.715GiB   3.53%
+
+## 2026-12-01T06:24:50.417467+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-80811c0ef51f   9.30%     58.67MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  247.74%   1.003GiB / 9.715GiB   10.33%
+codebase-datanode-1                      0.10%     287MiB / 9.715GiB     2.88%
+adaptive-recommender-cassandra           110.06%   1.977GiB / 9.715GiB   20.35%
+adaptive-recommender-kafka               3.41%     285.5MiB / 9.715GiB   2.87%
+codebase-namenode-1                      0.16%     352.7MiB / 9.715GiB   3.55%
+
+## 2026-12-01T06:25:02.609431+00:00
+NAME                             CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-stream-1          54.83%    1.076GiB / 9.715GiB   11.08%
+codebase-datanode-1              1.06%     289.4MiB / 9.715GiB   2.91%
+adaptive-recommender-cassandra   2.31%     1.988GiB / 9.715GiB   20.46%
+adaptive-recommender-kafka       3.17%     286.5MiB / 9.715GiB   2.88%
+codebase-namenode-1              3.07%     355.3MiB / 9.715GiB   3.57%

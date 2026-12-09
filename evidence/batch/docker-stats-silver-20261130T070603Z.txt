@@ -1,0 +1,8 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during silver --month 10 (every 30s after 15s)
+
+## 2026-11-30T07:06:20.541132+00:00
+NAME                         CPU %     MEM USAGE / LIMIT     MEM %
+p3-silver-20261130t070603z   14.03%    777.4MiB / 9.715GiB   7.81%
+codebase-datanode-1          0.11%     2.249GiB / 9.715GiB   23.15%
+codebase-namenode-1          0.12%     401.7MiB / 9.715GiB   4.04%
+# disk free (repo drive): 54.16 GiB

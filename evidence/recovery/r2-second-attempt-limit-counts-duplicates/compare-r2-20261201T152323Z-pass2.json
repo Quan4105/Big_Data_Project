@@ -1,0 +1,26 @@
+{
+  "segments": "50000",
+  "keyspace": "ecommerce_fixture",
+  "ground_truth": {
+    "events_sent": 50000,
+    "invalid": 0,
+    "duplicate_event_ids": 0,
+    "accepted": 50000,
+    "invalid_by_reason": {}
+  },
+  "expected_rows": 17031,
+  "actual_rows": 17031,
+  "expected_event_count_sum": 50000,
+  "actual_event_count_sum": 50000,
+  "missing_keys": 0,
+  "extra_keys": 0,
+  "raw_score_mismatches": 0,
+  "event_count_mismatches": 0,
+  "equal": true,
+  "samples": {
+    "missing": [],
+    "extra": [],
+    "raw_score": [],
+    "event_count": []
+  }
+}

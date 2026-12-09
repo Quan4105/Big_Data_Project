@@ -1,0 +1,28 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during seed-cassandra --gold-run-id 20261130T085535Z --als-run-id 20261130T122844Z --truncate (every 30s after 15s)
+
+## 2026-11-30T13:19:52.500715+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t131935z   0.37%     1.135GiB / 9.715GiB   11.68%
+codebase-datanode-1                  0.31%     1.29GiB / 9.715GiB    13.27%
+adaptive-recommender-cassandra       54.20%    1.488GiB / 9.715GiB   15.31%
+adaptive-recommender-kafka           1.20%     354.9MiB / 9.715GiB   3.57%
+codebase-namenode-1                  0.34%     473.4MiB / 9.715GiB   4.76%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T13:20:24.640503+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t131935z   96.66%    1.495GiB / 9.715GiB   15.39%
+codebase-datanode-1                  0.11%     1.29GiB / 9.715GiB    13.28%
+adaptive-recommender-cassandra       298.14%   1.51GiB / 9.715GiB    15.54%
+adaptive-recommender-kafka           20.82%    358MiB / 9.715GiB     3.60%
+codebase-namenode-1                  0.14%     473.4MiB / 9.715GiB   4.76%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T13:20:56.785853+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t131935z   156.68%   1.475GiB / 9.715GiB   15.18%
+codebase-datanode-1                  0.12%     1.29GiB / 9.715GiB    13.28%
+adaptive-recommender-cassandra       383.35%   1.504GiB / 9.715GiB   15.48%
+adaptive-recommender-kafka           1.09%     356.5MiB / 9.715GiB   3.58%
+codebase-namenode-1                  0.15%     473.9MiB / 9.715GiB   4.76%
+# disk free (repo drive): 49.88 GiB

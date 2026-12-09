@@ -1,0 +1,23 @@
+# P5 stream --once on the fixture   run_id=20261201T044058Z   keyspace=ecommerce_fixture
+replayed events sent: 11 (failed 0) from data/sample/events.jsonl to ecommerce.replay
+starting offsets (latest before the replay): {"ecommerce.replay": {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "ecommerce.live": {"0": 0, "1": 0, "2": 15}}
+stream: mode=availableNow watermark=10 minutes window=30 minutes state_store=rocksdb
+checkpoint: hdfs://namenode:8020/checkpoints/20261201T044058Z/<query>
+session_intent_v2 rows written by the sink: 7 in 1 batch(es); rows read back: 7
+DLQ messages added: 1 (topic ecommerce.dlq, total 12)
+progress JSONL: data/generated/metrics/stream_progress/20261201T044058Z.jsonl (3 lines); latency parquet dir: data/generated/metrics/stream_latency/20261201T044058Z
+latency note: latency_ms = processed_time - max_ingest_time: freshest event per updated window row
+
+session_intent_v2 rows:
+{"category_key": "electronics.smartphone", "event_count": 1, "last_event_time": "2019-10-01T10:02:00", "max_ingest_time": "2026-12-01T04:41:00.513000", "processed_time": "2026-12-01T04:41:37.329000", "raw_score": 1.0, "user_key": "anon:session-anon", "user_session": "session-anon", "window_start": "2019-10-01T10:00:00"}
+{"category_key": "electronics.smartphone", "event_count": 3, "last_event_time": "2019-10-01T10:05:00", "max_ingest_time": "2026-12-01T04:41:00.524000", "processed_time": "2026-12-01T04:41:37.329000", "raw_score": 6.0, "user_key": "user-1", "user_session": "session-1", "window_start": "2019-10-01T10:00:00"}
+{"category_key": "electronics.audio", "event_count": 1, "last_event_time": "2019-10-01T10:03:00", "max_ingest_time": "2026-12-01T04:41:00.517000", "processed_time": "2026-12-01T04:41:37.329000", "raw_score": 4.0, "user_key": "user-2", "user_session": "session-2", "window_start": "2019-10-01T10:00:00"}
+{"category_key": "electronics.smartphone", "event_count": 1, "last_event_time": "2019-10-01T10:02:30", "max_ingest_time": "2026-12-01T04:41:00.515000", "processed_time": "2026-12-01T04:41:37.329000", "raw_score": 1.0, "user_key": "user-2", "user_session": "session-2", "window_start": "2019-10-01T10:00:00"}
+{"category_key": "electronics.accessories", "event_count": 1, "last_event_time": "2019-10-01T10:04:30", "max_ingest_time": "2026-12-01T04:41:00.523000", "processed_time": "2026-12-01T04:41:37.329000", "raw_score": 1.0, "user_key": "user-3", "user_session": "session-3", "window_start": "2019-10-01T10:00:00"}
+{"category_key": "electronics.audio", "event_count": 1, "last_event_time": "2019-10-01T10:04:00", "max_ingest_time": "2026-12-01T04:41:00.521000", "processed_time": "2026-12-01T04:41:37.329000", "raw_score": 5.0, "user_key": "user-3", "user_session": "session-3", "window_start": "2019-10-01T10:00:00"}
+{"category_key": "electronics.smartphone", "event_count": 1, "last_event_time": "2019-10-01T10:03:30", "max_ingest_time": "2026-12-01T04:41:00.518000", "processed_time": "2026-12-01T04:41:37.329000", "raw_score": 1.0, "user_key": "user-3", "user_session": "session-3", "window_start": "2019-10-01T10:00:00"}
+
+progress lines (summary):
+{"batchDurationMs": 3702, "batchId": 0, "endOffsets": {"ecommerce.live": {"0": 0, "1": 0, "2": 15}, "ecommerce.replay": {"0": 0, "1": 1, "2": 7, "3": 0, "4": 0, "5": 3}}, "inputRowsPerSecond": 0.0, "logged_at": "2026-12-01T04:41:13.972535+00:00", "name": "dlq", "numInputRows": 11, "processedRowsPerSecond": 2.971366828741221, "run_id": "20261201T044058Z", "stateMemoryBytes": 0, "stateRowsDroppedByWatermark": 0, "stateRowsTotal": 0, "stateRowsUpdated": 0, "timestamp": "2026-12-01T04:41:09.970Z", "watermark": null}
+{"batchDurationMs": 54651, "batchId": 0, "endOffsets": {"ecommerce.live": {"0": 0, "1": 0, "2": 15}, "ecommerce.replay": {"0": 0, "1": 1, "2": 7, "3": 0, "4": 0, "5": 3}}, "inputRowsPerSecond": 0.0, "logged_at": "2026-12-01T04:42:04.209856+00:00", "name": "session_intent", "numInputRows": 11, "processedRowsPerSecond": 0.2012735124057674, "run_id": "20261201T044058Z", "stateMemoryBytes": 176636, "stateRowsDroppedByWatermark": 0, "stateRowsTotal": 17, "stateRowsUpdated": 17, "timestamp": "2026-12-01T04:41:09.309Z", "watermark": "1970-01-01T00:00:00.000Z"}
+{"batchDurationMs": 18670, "batchId": 1, "endOffsets": {"ecommerce.live": {"0": 0, "1": 0, "2": 15}, "ecommerce.replay": {"0": 0, "1": 1, "2": 7, "3": 0, "4": 0, "5": 3}}, "inputRowsPerSecond": 0.0, "logged_at": "2026-12-01T04:42:22.830300+00:00", "name": "session_intent", "numInputRows": 0, "processedRowsPerSecond": 0.0, "run_id": "20261201T044058Z", "stateMemoryBytes": 168472, "stateRowsDroppedByWatermark": 0, "stateRowsTotal": 16, "stateRowsUpdated": 0, "timestamp": "2026-12-01T04:42:03.965Z", "watermark": "2019-10-01T09:55:00.000Z"}

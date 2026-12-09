@@ -1,0 +1,14 @@
+﻿# P1-T1 spark-runner acceptance - 2026-11-30T01:49:43.7965443+07:00
+## docker image ls
+adaptive-rec/spark-runner:dev id=8567d70463ce size=1.65GB
+content-bytes=1647930844 arch=amd64 os=linux
+## docker compose run --rm spark-runner python -c 'import pyspark;print(pyspark.__version__)'
+3.5.8
+## java / git in container
+openjdk version "17.0.21.1" 2026-11-17
+JAVA_HOME=/opt/java
+git version 2.39.5
+## provenance: container (computed before this file was written)
+{'git_head': 'cef684973b70546ddf1b938c787c9e8ae786da03', 'worktree_dirty': True, 'worktree_diff_sha256': 'a8de9f67ada8d219ca1ab616ee02d65be290f04dedf5f26ef37615a27d5f95d3', 'untracked_count': 43}
+## provenance: host (same tree)
+{'git_head': 'cef684973b70546ddf1b938c787c9e8ae786da03', 'worktree_dirty': True, 'worktree_diff_sha256': 'a8de9f67ada8d219ca1ab616ee02d65be290f04dedf5f26ef37615a27d5f95d3', 'untracked_count': 43}

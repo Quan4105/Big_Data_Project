@@ -1,0 +1,15 @@
+# P9-T2: one control-plane node (it also runs the workloads). NodePorts are published on the host:
+#   web NodePort 30080 -> http://localhost:8080 ; API NodePort 30800 -> http://localhost:8800
+# (host ports 80 / 8000 of the plan are avoided: they collide with the Compose stack and Windows services; recorded in the evidence.)
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: adaptive-rec
+nodes:
+  - role: control-plane
+    extraPortMappings:
+      - containerPort: 30080
+        hostPort: 8080
+        listenAddress: "127.0.0.1"
+      - containerPort: 30800
+        hostPort: 8800
+        listenAddress: "127.0.0.1"

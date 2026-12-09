@@ -1,0 +1,92 @@
+{
+  "run_id": "20261201T124925Z",
+  "progress_file": "data/generated/metrics/stream_progress/20261201T124925Z.jsonl",
+  "queries": {
+    "dlq": {
+      "progress_lines": 216,
+      "batches_with_input": 215,
+      "input_rows": 12012,
+      "batch_duration_ms_steady": {
+        "n": 214,
+        "median": 1892.0,
+        "p95": 3806.3,
+        "max": 4308.0
+      },
+      "first_batch_duration_ms": 1654,
+      "state_rows_total": {
+        "samples": 216,
+        "max": 0,
+        "last": 0,
+        "max_in_last_third": 0,
+        "max_before_last_third": 0,
+        "plateau_or_declining": true
+      },
+      "rows_dropped_by_watermark": 0,
+      "state_memory_bytes_max": 0
+    },
+    "session_intent_live": {
+      "progress_lines": 1,
+      "batches_with_input": 0,
+      "input_rows": 0,
+      "batch_duration_ms_steady": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "first_batch_duration_ms": null,
+      "state_rows_total": {
+        "samples": 1,
+        "max": 0,
+        "last": 0,
+        "max_in_last_third": 0,
+        "max_before_last_third": 0,
+        "plateau_or_declining": true
+      },
+      "rows_dropped_by_watermark": 0,
+      "state_memory_bytes_max": 4272
+    },
+    "session_intent_replay": {
+      "progress_lines": 64,
+      "batches_with_input": 60,
+      "input_rows": 12012,
+      "batch_duration_ms_steady": {
+        "n": 59,
+        "median": 8389.0,
+        "p95": 9327.7,
+        "max": 10337.0
+      },
+      "first_batch_duration_ms": 12094,
+      "state_rows_total": {
+        "samples": 64,
+        "max": 1673,
+        "last": 851,
+        "max_in_last_third": 1673,
+        "max_before_last_third": 984,
+        "plateau_or_declining": false
+      },
+      "rows_dropped_by_watermark": 42,
+      "state_memory_bytes_max": 4419745
+    }
+  },
+  "latency": {
+    "files": 60,
+    "rows": 5722,
+    "session_intent_replay": {
+      "rows": 5722,
+      "p50_ms": 3465.7,
+      "p95_ms": 8114.8,
+      "max_ms": 12343.8,
+      "mean_ms": 3805.5
+    },
+    "all": {
+      "rows": 5722,
+      "p50_ms": 3465.7,
+      "p95_ms": 8114.8,
+      "max_ms": 12343.8,
+      "mean_ms": 3805.5
+    }
+  },
+  "latency_note": "latency = processed_time - max_ingest_time of each updated window row (freshest event)",
+  "iceberg_vectorization_enabled": "n/a (Iceberg is not read by the stream)"
+}

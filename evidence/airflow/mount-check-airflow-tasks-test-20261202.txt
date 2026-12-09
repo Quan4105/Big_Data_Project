@@ -1,0 +1,24 @@
+[2026-12-02T02:16:23.720+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags
+[2026-12-02T02:16:24.306+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_batch.mount_check __airflow_temporary_run_2026-12-02T02:16:23.998799+00:00__ [None]>
+[2026-12-02T02:16:24.310+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_batch.mount_check __airflow_temporary_run_2026-12-02T02:16:23.998799+00:00__ [None]>
+[2026-12-02T02:16:24.311+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-12-02T02:16:24.311+0000] {taskinstance.py:2388} WARNING - cannot record queued_duration for task mount_check because previous state change time has not been saved
+[2026-12-02T02:16:24.312+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): mount_check> on 2026-12-02 00:00:00+00:00
+[2026-12-02T02:16:24.526+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='adaptive-recommender' AIRFLOW_CTX_DAG_ID='daily_batch' AIRFLOW_CTX_TASK_ID='mount_check' AIRFLOW_CTX_EXECUTION_DATE='2026-12-02T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='__airflow_temporary_run_2026-12-02T02:16:23.998799+00:00__'
+[2026-12-02T02:16:24.528+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-02T02:16:24.540+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-12-02T02:16:24.541+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'set -e; A=$(sha256sum /opt/project/config/ranking.json | cut -d\' \' -f1); B=$(docker compose -p codebase --project-directory "$HOST_PROJECT_DIR" -f /opt/project/docker-compose.yml run --rm --no-deps -T spark-runner sha256sum config/ranking.json | cut -d\' \' -f1); echo "airflow container sees config/ranking.json sha256=$A"; echo "spark-runner (host bind mount) sees   sha256=$B"; test "$A" = "$B"; docker compose -p codebase --project-directory "$HOST_PROJECT_DIR" -f /opt/project/docker-compose.yml run --rm --no-deps -T spark-runner sh -c "mkdir -p data/generated/airflow && echo written-by-spark-runner-__airflow_temporary_run_2026-12-02T02:16:23.998799+00:00__ > data/generated/airflow/mount-check.txt"; cat /opt/project/data/generated/airflow/mount-check.txt; docker compose -p codebase --project-directory "$HOST_PROJECT_DIR" -f /opt/project/docker-compose.yml run --rm --no-deps -T spark-runner sh -c "ls data/generated/replay/S10 | head -3; git rev-parse --short HEAD || true"']
+[2026-12-02T02:16:24.549+0000] {subprocess.py:86} INFO - Output:
+[2026-12-02T02:16:24.683+0000] {subprocess.py:93} INFO - time="2026-12-02T02:16:24Z" level=warning msg="Found orphan containers ([p3-bench-b3-20261201t103848z]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-02T02:16:29.050+0000] {subprocess.py:93} INFO - airflow container sees config/ranking.json sha256=be78dbafbfa416987ab5c56bfd9121abbf7b5229a724c82adbc733d90d7a7306
+[2026-12-02T02:16:29.051+0000] {subprocess.py:93} INFO - spark-runner (host bind mount) sees   sha256=be78dbafbfa416987ab5c56bfd9121abbf7b5229a724c82adbc733d90d7a7306
+[2026-12-02T02:16:29.204+0000] {subprocess.py:93} INFO - time="2026-12-02T02:16:29Z" level=warning msg="Found orphan containers ([p3-bench-b3-20261201t103848z]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-02T02:16:33.195+0000] {subprocess.py:93} INFO - written-by-spark-runner-__airflow_temporary_run_2026-12-02T02:16:23.998799+00:00__
+[2026-12-02T02:16:33.364+0000] {subprocess.py:93} INFO - time="2026-12-02T02:16:33Z" level=warning msg="Found orphan containers ([p3-bench-b3-20261201t103848z]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-02T02:16:35.877+0000] {subprocess.py:93} INFO - day=01
+[2026-12-02T02:16:35.879+0000] {subprocess.py:93} INFO - day=02
+[2026-12-02T02:16:35.881+0000] {subprocess.py:93} INFO - day=03
+[2026-12-02T02:16:35.968+0000] {subprocess.py:93} INFO - cef6849
+[2026-12-02T02:16:37.387+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-12-02T02:16:37.388+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-02T02:16:37.552+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=daily_batch, task_id=mount_check, run_id=__airflow_temporary_run_2026-12-02T02:16:23.998799+00:00__, execution_date=20261202T000000, start_date=, end_date=20261202T021637

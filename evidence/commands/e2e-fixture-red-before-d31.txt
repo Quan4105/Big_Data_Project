@@ -1,0 +1,59 @@
+================================================================================
+MILESTONE GATE G2 VERIFICATION EVIDENCE
+================================================================================
+Timestamp: 2026-12-01T09:14:20.766204+00:00
+Execution Duration: 62.71s
+git_head: cef684973b70546ddf1b938c787c9e8ae786da03
+worktree_dirty: True
+worktree_diff_sha256: 9deea13deb8b0c3bcd73bb3cc29bda54cf3912cc96f6eeb77674b0e9641b74e3
+untracked_count: 268
+User Tested: user-2
+Session ID: session-e2e-1796116460
+
+1. INFRASTRUCTURE & HEALTH
+--------------------------------------------------------------------------------
+Kafka bootstrap: kafka:29092
+Cassandra: cassandra:9042
+API /health: PASSED (Cassandra cluster online (v4.1.12, keyspace=ecommerce_fixture))
+
+2. BASELINE RECOMMENDATIONS (before test events)
+--------------------------------------------------------------------------------
+Rank 1: Product #1002 | Brand: demo | Cat: electronics.smartphone | Score: 0.2510 | Reason: popular
+  Score Components: als=0.5096, session_intent=0.0000, popularity=1.0000, brand=0.0000
+Rank 2: Product #1003 | Brand: demo | Cat: electronics.audio | Score: 0.2333 | Reason: popular
+  Score Components: als=1.0000, session_intent=0.0000, popularity=0.6667, brand=0.0000
+
+3. STREAMING CLICKSTREAM INGESTION
+--------------------------------------------------------------------------------
+Event 1 (view): Product #1002 (electronics.smartphone, demo) -> produced to ecommerce.live | event_id=e2e-view-user-2-1796116464
+Event 2 (cart): Product #1002 (electronics.smartphone, demo) -> produced to ecommerce.live | event_id=e2e-cart-user-2-1796116464
+Event 3 (invalid_probe_action): Product #-99 (electronics.smartphone, demo) -> produced to ecommerce.live | event_id=e2e-dlq-corrupted-1796116464
+Kafka startingOffsets (captured before producing): ecommerce.live [p0=0, p1=2, p2=5]; ecommerce.replay [p0=0, p1=0, p2=0, p3=0, p4=0, p5=0]
+Kafka offsets consumed up to (Spark progress endOffset): ecommerce.live [p0=0, p1=2, p2=8]; ecommerce.replay [p0=0, p1=0, p2=0, p3=0, p4=0, p5=0]
+Pipeline Manifest:
+  - Run ID: 20261201T091424145049Z
+  - Checkpoint: None
+  - Intents Written to Cassandra: 1
+  - DLQ Messages Added: 1
+  - Watermark: 10 minutes
+
+4. ADAPTIVE RECOMMENDATIONS (after streaming)
+--------------------------------------------------------------------------------
+Rank 1: Product #1002 | Brand: demo | Cat: electronics.smartphone | Score: 0.9010 | Reason: session_intent
+  Score Components: als=0.5096, session_intent=1.0000, popularity=1.0000, brand=0.0000
+Rank 2: Product #1001 | Brand: demo | Cat: electronics.smartphone | Score: 0.8556 | Reason: session_intent
+  Score Components: als=0.0563, session_intent=1.0000, popularity=1.0000, brand=0.0000
+
+5. VERIFICATION VERDICTS
+--------------------------------------------------------------------------------
+[PASSED] Serving API /health returned 200
+[PASSED] Adapted Rank 1 is the session product #1002
+[FAILED] Rank 1 changed between baseline and adapted shelf
+[PASSED] Adapted Rank 1 reason is 'session_intent'
+[PASSED] Adapted Rank 1 has session intent score > 0
+[PASSED] Session product's score rose by w_session_intent x share
+[PASSED] Cold-start fallback active for anonymous user (fallback=True)
+[PASSED] Invalid probe event observed in the DLQ topic
+================================================================================
+VERDICT: GATE G2 VERTICAL SLICE FAILED
+================================================================================

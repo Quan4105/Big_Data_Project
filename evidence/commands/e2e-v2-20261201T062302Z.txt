@@ -1,0 +1,25 @@
+# e2e v2 run_id=20261201T062302Z
+keyspace=ecommerce persona=251924925 (favourite appliances.kitchen.hob, 10 October events) session=e2e-20261201T062302Z spark.sql.iceberg.vectorization.enabled=false (not read here)
+[PASSED] Serving API /health returned 200 (Cassandra cluster online (v4.1.12, keyspace=ecommerce))
+[PASSED] streaming service is alive (progress of session_intent_live) (data/generated/metrics/stream_progress/20261201T062302Z.jsonl)
+[PASSED] baseline route is known_user without session intent (route=known_user)
+baseline top-10 smartphones: 1; rank 1 product 2601299 reason long_term_preference; config 2026-11-29-hypothesis
+[PASSED] POST /events view accepted via the API (partition 2 offset 0 ingest 2026-12-01T06:24:43.316351+00:00)
+[PASSED] POST /events view accepted via the API (partition 2 offset 1 ingest 2026-12-01T06:24:43.522195+00:00)
+[PASSED] POST /events cart accepted via the API (partition 2 offset 2 ingest 2026-12-01T06:24:43.532606+00:00)
+[PASSED] POST /events view accepted via the API (partition 2 offset 3 ingest 2026-12-01T06:24:43.542174+00:00)
+[PASSED] intent_updated_at changed after the live clicks (click -> first state row 7.11 s)
+[PASSED] all 4 events aggregated (raw_score 7.0) (click -> all events in state 7.42 s)
+POSTs took 0.24 s; stream-side ingest->state ms per row: [1704]
+[PASSED] top-10 has >= 3 items of the session category (smartphone) (4 after vs 1 before)
+[PASSED] route stays known_user (route=known_user)
+[PASSED] smartphone intent share >= 0.5 (shares {'electronics.smartphone': 1.0})
+[PASSED] an item is explained by the session intent (reasons ['session_intent', 'long_term_preference', 'long_term_preference', 'long_term_preference', 'long_term_preference', 'long_term_preference', 'session_category_popular', 'session_category_popular', 'long_term_preference', 'session_category_popular'])
+[PASSED] GET /users/{user_key}/intent returns the shares ({"electronics.smartphone": 1.0})
+[PASSED] unparseable probe record observed in the DLQ topic (ecommerce.live:2:4)
+[PASSED] cold-start fallback for the anonymous user (route=global_popular)
+[PASSED] anonymous session gets intent under the anon: key (route session_only) (anon:e2e-anon-20261201T062302Z click -> state 5.27 s)
+latency summary: {"click_to_first_state_s": 7.11, "click_to_all_events_s": 7.42, "stream_ingest_to_state_ms": [1704], "anonymous_click_to_state_s": 5.27}
+cleanup: removed the rows of 251924925/e2e-20261201T062302Z and anon:e2e-anon-20261201T062302Z
+==============================================================================
+VERDICT: E2E V2 PASSED

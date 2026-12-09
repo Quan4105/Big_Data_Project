@@ -1,0 +1,1 @@
+Recorded demo run of 2026-12-04 16:10:56-16:12:16 UTC (VERIFIED in REVIEW-P12.1), replaced after the 12.1 polish: the header now re-checks /health when a shelf request fails or recovers (was: 30 s poll, step 4 header after 24.5 s, stale Warning in step 6) and the empty state is hidden while the error state is shown. Kept unedited.

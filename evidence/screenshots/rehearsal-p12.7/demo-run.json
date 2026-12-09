@@ -1,0 +1,256 @@
+{
+  "recorded_at": "2026-12-07T08:20:55.391Z",
+  "browser": "158.0.4370.61",
+  "url": "http://localhost:5173",
+  "steps": [
+    {
+      "step": "0-warmup",
+      "at": "2026-12-07T08:19:28.173Z",
+      "latency_message": "updated in 5.5 s"
+    },
+    {
+      "step": "1-shelf",
+      "at": "2026-12-07T08:19:31.453Z",
+      "persona": "251924925",
+      "persona_label": "251924925 · kitchen hob",
+      "session": "sess-gcyt36my",
+      "route": "Known user",
+      "top5": [
+        "Apple Smartphone #1005115",
+        "Dauscher product #2601299",
+        "Product #38900019",
+        "Dauscher product #2601260",
+        "Generic Sofa #17200570"
+      ],
+      "health": "Healthy",
+      "selected_category": "appliances.kitchen.hob",
+      "selected_category_label": "Appliances › Kitchen › Hob",
+      "explore_cards": [
+        {
+          "title": "Gefest Hob #4500301",
+          "subtitle": "Appliances › Kitchen › Hob"
+        },
+        {
+          "title": "Hansa Hob #4501997",
+          "subtitle": "Appliances › Kitchen › Hob"
+        }
+      ],
+      "visible_cid_text": false
+    },
+    {
+      "step": "1b-category-selector",
+      "at": "2026-12-07T08:19:32.669Z",
+      "viewport_width": 1280,
+      "options": 493,
+      "groups": [
+        "Accessories",
+        "Apparel",
+        "Appliances",
+        "Auto",
+        "Computers",
+        "Construction",
+        "Country yard",
+        "Electronics",
+        "Furniture",
+        "Kids",
+        "Medicine",
+        "Sport",
+        "Stationery",
+        "Unnamed"
+      ],
+      "first_labels": [
+        "Accessories › Bag",
+        "Accessories › Umbrella",
+        "Accessories › Wallet"
+      ],
+      "last_labels": [
+        "Unnamed category …9865",
+        "Unnamed category …9933"
+      ],
+      "raw_cid_labels": 0,
+      "truncated_labels": 0,
+      "popover_width_px": 441,
+      "list_scrollable": true,
+      "typed": "sofa",
+      "filtered_labels": [
+        "Furniture › Living room › Sofa"
+      ]
+    },
+    {
+      "step": "1c-unnamed-category",
+      "at": "2026-12-07T08:19:33.024Z",
+      "selected_category": "cid:2053013553559896355",
+      "selected_category_label": "Unnamed category …6355",
+      "explore_cards": [
+        {
+          "title": "Cordiant product #12703015",
+          "subtitle": "Unnamed category …6355"
+        },
+        {
+          "title": "Cordiant product #12703498",
+          "subtitle": "Unnamed category …6355"
+        }
+      ],
+      "visible_cid_text": false
+    },
+    {
+      "step": "2-click-update",
+      "at": "2026-12-07T08:19:44.972Z",
+      "clicks": [
+        "View on smartphone #1",
+        "View on smartphone #1",
+        "View on smartphone #2",
+        "Add to cart on smartphone #1"
+      ],
+      "latency_phase": "updated",
+      "latency_message_ui_last_click": "updated in 7.5 s",
+      "wall_ms_first_click_to_shelf_change": 10731,
+      "wall_ms_last_click_to_shelf_change": 7594,
+      "route": "Known user",
+      "top5_before": [
+        "Apple Smartphone #1005115",
+        "Dauscher product #2601299",
+        "Product #38900019",
+        "Dauscher product #2601260",
+        "Generic Sofa #17200570"
+      ],
+      "top5_after": [
+        "Apple Smartphone #1005115",
+        "Samsung Smartphone #1004856",
+        "Samsung Smartphone #1004767",
+        "Samsung Smartphone #1004833",
+        "Samsung Smartphone #1004870"
+      ],
+      "shelf_changed": true,
+      "badges": [
+        "session intent",
+        "session category popular",
+        "session category popular",
+        "session category popular",
+        "session category popular"
+      ]
+    },
+    {
+      "step": "3-fallback",
+      "at": "2026-12-07T08:19:48.573Z",
+      "persona": "anonymous",
+      "route": "Cold-start fallback",
+      "top5": [
+        "Samsung Smartphone #1004856",
+        "Samsung Smartphone #1004767",
+        "Apple Smartphone #1005115",
+        "Samsung Smartphone #1004833",
+        "Apple Headphone #4804056"
+      ]
+    },
+    {
+      "step": "4-api-killed",
+      "at": "2026-12-07T08:20:05.688Z",
+      "shelf_error_text": "Recommendation service unavailable.Check that the API and serving layer are running.",
+      "ms_kill_to_error_state": 10362,
+      "health_pill": "Warning",
+      "ms_kill_to_health_warning": 10373
+    },
+    {
+      "step": "5-api-back",
+      "at": "2026-12-07T08:20:12.871Z",
+      "ms_start_to_health_200": 4504,
+      "top5_before_kill": [
+        "Apple Smartphone #1005115",
+        "Dauscher product #2601299",
+        "Product #38900019",
+        "Dauscher product #2601260",
+        "Generic Sofa #17200570"
+      ],
+      "top5_after_restart": [
+        "Apple Smartphone #1005115",
+        "Dauscher product #2601299",
+        "Product #38900019",
+        "Dauscher product #2601260",
+        "Generic Sofa #17200570"
+      ],
+      "identical": true,
+      "route": "Known user"
+    },
+    {
+      "step": "6-kafka-down",
+      "at": "2026-12-07T08:20:20.316Z",
+      "event_status": "View failed (503 KAFKA_UNAVAILABLE) · recommendation shelf not updated",
+      "ms_click_to_error": 2413,
+      "shelf_still_visible": true,
+      "latency_phase": "idle"
+    },
+    {
+      "step": "7-kafka-back",
+      "at": "2026-12-07T08:20:35.924Z",
+      "ms_kafka_start_to_healthy": 8359,
+      "ms_click_to_accepted": 252,
+      "event_status": "Stream updated the session intent 4.4 s after the click",
+      "latency_phase": "updated",
+      "latency_message": "updated in 4.4 s"
+    },
+    {
+      "step": "8-metrics",
+      "at": "2026-12-07T08:20:37.056Z",
+      "has_requests_total": true,
+      "kafka_failures_lines": [
+        "api_kafka_produce_failures_total{reason=\"timeout\"} 3.0"
+      ]
+    },
+    {
+      "step": "9-other-persona",
+      "at": "2026-12-07T08:20:54.145Z",
+      "persona": "394300322",
+      "persona_label": "394300322 · living room sofa",
+      "selected_category": "furniture.living_room.sofa",
+      "selected_category_label": "Furniture › Living room › Sofa",
+      "clicked_products": [
+        "Generic Sofa #17200570",
+        "Generic Sofa #17200651"
+      ],
+      "clicks": [
+        "View on product #1 of the category",
+        "View on product #1 of the category",
+        "View on product #2 of the category",
+        "Add to cart on product #1 of the category"
+      ],
+      "latency_phase": "updated",
+      "latency_message_ui_last_click": "updated in 8.5 s",
+      "wall_ms_first_click_to_shelf_change": 11680,
+      "wall_ms_last_click_to_shelf_change": 8564,
+      "route": "Known user",
+      "top5_before": [
+        "Samsung Smartphone #1004767",
+        "Generic Sofa #17200570",
+        "Apple Headphone #4804056",
+        "Rals Sofa #17200728",
+        "Generic Sofa #17200651"
+      ],
+      "top5_after": [
+        "Generic Sofa #17200570",
+        "Rals Sofa #17200728",
+        "Generic Sofa #17200651",
+        "Generic Sofa #17200559",
+        "Generic Sofa #17200829"
+      ],
+      "shelf_changed": true,
+      "badges": [
+        "session intent",
+        "session intent",
+        "session intent",
+        "session intent",
+        "session intent"
+      ],
+      "intent": "Exploring Sofa",
+      "visible_cid_text": false
+    },
+    {
+      "step": "9b-new-session-resets-category",
+      "at": "2026-12-07T08:20:55.391Z",
+      "persona": "394300322",
+      "selected_before": "electronics.smartphone",
+      "selected_after_new_session": "furniture.living_room.sofa",
+      "expected": "furniture.living_room.sofa"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[2026-12-02T03:10:49.602+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-02T03:10:49.779+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_batch.quality_gold manual__2026-12-02T02:51:45+00:00 [queued]>
+[2026-12-02T03:10:49.783+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_batch.quality_gold manual__2026-12-02T02:51:45+00:00 [queued]>
+[2026-12-02T03:10:49.784+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-12-02T03:10:49.958+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): quality_gold> on 2026-12-02 02:51:45+00:00
+[2026-12-02T03:10:49.970+0000] {standard_task_runner.py:64} INFO - Started process 941 to run task
+[2026-12-02T03:10:49.982+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'daily_batch', 'quality_gold', 'manual__2026-12-02T02:51:45+00:00', '--job-id', '16', '--raw', '--subdir', 'DAGS_FOLDER/daily_batch.py', '--cfg-path', '/tmp/tmphkzw5n1b']
+[2026-12-02T03:10:49.987+0000] {standard_task_runner.py:91} INFO - Job 16: Subtask quality_gold
+[2026-12-02T03:10:50.212+0000] {task_command.py:426} INFO - Running <TaskInstance: daily_batch.quality_gold manual__2026-12-02T02:51:45+00:00 [running]> on host 7b6a527639d0
+[2026-12-02T03:10:50.645+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='adaptive-recommender' AIRFLOW_CTX_DAG_ID='daily_batch' AIRFLOW_CTX_TASK_ID='quality_gold' AIRFLOW_CTX_EXECUTION_DATE='2026-12-02T02:51:45+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-02T02:51:45+00:00'
+[2026-12-02T03:10:50.646+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-02T03:10:50.755+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-12-02T03:10:50.756+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'docker compose -p codebase --project-directory "$HOST_PROJECT_DIR" -f /opt/project/docker-compose.yml run --rm --no-deps -T -e SPARK_DRIVER_MEMORY=4g -e SPARK_SHUFFLE_PARTITIONS=64 spark-runner python -m adaptive_recommender.batch.quality --layer gold --run-id 20261202T025145Z']
+[2026-12-02T03:10:50.965+0000] {subprocess.py:86} INFO - Output:
+[2026-12-02T03:10:51.740+0000] {subprocess.py:93} INFO - time="2026-12-02T03:10:51Z" level=warning msg="Found orphan containers ([p3-bench-b3-20261201t103848z]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-02T03:11:09.260+0000] {subprocess.py:93} INFO - :: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+[2026-12-02T03:11:09.539+0000] {subprocess.py:93} INFO - Ivy Default Cache set to: /root/.ivy2/cache
+[2026-12-02T03:11:09.540+0000] {subprocess.py:93} INFO - The jars for the packages stored in: /root/.ivy2/jars
+[2026-12-02T03:11:09.544+0000] {subprocess.py:93} INFO - org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+[2026-12-02T03:11:09.545+0000] {subprocess.py:93} INFO - :: resolving dependencies :: org.apache.spark#spark-submit-parent-9922077c-ea36-46f5-aee7-5d78c0dbccbd;1.0
+[2026-12-02T03:11:09.545+0000] {subprocess.py:93} INFO - 	confs: [default]
+[2026-12-02T03:11:09.879+0000] {subprocess.py:93} INFO - 	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+[2026-12-02T03:11:09.948+0000] {subprocess.py:93} INFO - :: resolution report :: resolve 392ms :: artifacts dl 10ms
+[2026-12-02T03:11:09.948+0000] {subprocess.py:93} INFO - 	:: modules in use:
+[2026-12-02T03:11:09.949+0000] {subprocess.py:93} INFO - 	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+[2026-12-02T03:11:09.949+0000] {subprocess.py:93} INFO - 	---------------------------------------------------------------------
+[2026-12-02T03:11:09.949+0000] {subprocess.py:93} INFO - 	|                  |            modules            ||   artifacts   |
+[2026-12-02T03:11:09.949+0000] {subprocess.py:93} INFO - 	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+[2026-12-02T03:11:09.950+0000] {subprocess.py:93} INFO - 	---------------------------------------------------------------------
+[2026-12-02T03:11:09.950+0000] {subprocess.py:93} INFO - 	|      default     |   1   |   0   |   0   |   0   ||   1   |   0   |
+[2026-12-02T03:11:09.950+0000] {subprocess.py:93} INFO - 	---------------------------------------------------------------------
+[2026-12-02T03:11:09.952+0000] {subprocess.py:93} INFO - :: retrieving :: org.apache.spark#spark-submit-parent-9922077c-ea36-46f5-aee7-5d78c0dbccbd
+[2026-12-02T03:11:09.953+0000] {subprocess.py:93} INFO - 	confs: [default]
+[2026-12-02T03:11:09.956+0000] {subprocess.py:93} INFO - 	0 artifacts copied, 1 already retrieved (0kB/4ms)
+[2026-12-02T03:11:11.764+0000] {subprocess.py:93} INFO - 26/12/02 03:11:11 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-12-02T03:11:12.757+0000] {subprocess.py:93} INFO - Setting default log level to "WARN".
+[2026-12-02T03:11:12.758+0000] {subprocess.py:93} INFO - To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[2026-12-02T03:11:42.554+0000] {subprocess.py:93} INFO - [Stage 0:>                                                         (0 + 4) / 16][Stage 0:>                                                         (0 + 8) / 16][Stage 0:=============================>                            (8 + 4) / 16]                                                                                [Stage 18:==============>                                          (4 + 4) / 16][Stage 18:============================>                            (8 + 4) / 16]                                                                                [Stage 33:===================>                                      (1 + 2) / 3][Stage 35:>                                                         (0 + 4) / 4]                                                                                [Stage 51:>                                                         (0 + 4) / 4][Stage 51:===========================================>              (3 + 1) / 4]                                                                                  [PASS] gold.row_count_positive[product_stats]: observed 115879 (threshold > 0)
+[2026-12-02T03:11:42.555+0000] {subprocess.py:93} INFO -   [PASS] gold.row_count_positive[category_popularity]: observed 31883 (threshold > 0)
+[2026-12-02T03:11:42.555+0000] {subprocess.py:93} INFO -   [PASS] gold.row_count_positive[user_profiles]: observed 302369 (threshold > 0)
+[2026-12-02T03:11:42.555+0000] {subprocess.py:93} INFO -   [PASS] gold.row_count_positive[user_category_long]: observed 277288 (threshold > 0)
+[2026-12-02T03:11:42.556+0000] {subprocess.py:93} INFO -   [PASS] gold.row_count_positive[user_brand_affinity]: observed 692480 (threshold > 0)
+[2026-12-02T03:11:42.556+0000] {subprocess.py:93} INFO -   [PASS] gold.row_count_positive[implicit_feedback]: observed 2327564 (threshold > 0)
+[2026-12-02T03:11:42.556+0000] {subprocess.py:93} INFO -   [PASS] gold.freshness_single_updated_at: observed ['2026-12-02 03:03:18'] (threshold every Gold row of this run carries the run's single updated_at)
+[2026-12-02T03:11:42.556+0000] {subprocess.py:93} INFO -   [PASS] gold.popularity_in_0_1[product_stats]: observed min=0.0 max=1.0 nulls=0 (threshold [0, 1])
+[2026-12-02T03:11:42.557+0000] {subprocess.py:93} INFO -   [PASS] gold.unique_product_id[product_stats]: observed 0 (threshold == 0)
+[2026-12-02T03:11:42.557+0000] {subprocess.py:93} INFO -   [PASS] gold.popularity_in_0_1[category_popularity]: observed min=0.0 max=1.0 (threshold [0, 1])
+[2026-12-02T03:11:42.557+0000] {subprocess.py:93} INFO -   [PASS] gold.rank_le_100[category_popularity]: observed 100 (threshold <= 100)
+[2026-12-02T03:11:42.557+0000] {subprocess.py:93} INFO -   [PASS] gold.october_only[user_profiles]: observed 2019-10-31 23:59:55 (threshold max(last_event_time) < 2019-11-01 00:00:00)
+[2026-12-02T03:11:42.558+0000] {subprocess.py:93} INFO -   [PASS] gold.october_only[implicit_feedback]: observed 2019-10-31 23:59:55 (threshold max(last_event_time) < 2019-11-01 00:00:00)
+[2026-12-02T03:11:42.558+0000] {subprocess.py:93} INFO -   [PASS] gold.rating_positive[implicit_feedback]: observed 0 (threshold == 0)
+[2026-12-02T03:11:42.558+0000] {subprocess.py:93} INFO -   [PASS] gold.unique_user_product[implicit_feedback]: observed 0 (threshold == 0)
+[2026-12-02T03:11:42.558+0000] {subprocess.py:93} INFO -   [PASS] gold.pivot_unpivot_consistent: observed {"wide_cell_sum": 2148154, "long_events_sum": 2148154, "equal": true} (threshold wide sum == long sum)
+[2026-12-02T03:11:42.558+0000] {subprocess.py:93} INFO -   [PASS] gold.october_only_input: observed 2019-10-31 23:59:55 (threshold max(event_time) of the run's input (= max last_event_time) < 2019-11-01 00:00:00)
+[2026-12-02T03:11:42.558+0000] {subprocess.py:93} INFO -   [PASS] gold.share_in_0_1[user_brand_affinity]: observed min=0.001388888888888889 max=1.0 max_rank=5 (threshold (0, 1], top-5 per user)
+[2026-12-02T03:11:42.558+0000] {subprocess.py:93} INFO - [quality] gold gate for run 20261202T025145Z: PASS (gold-20261202T025145Z-20261202T031138Z)
+[2026-12-02T03:11:44.751+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-12-02T03:11:44.752+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-02T03:11:44.917+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=daily_batch, task_id=quality_gold, run_id=manual__2026-12-02T02:51:45+00:00, execution_date=20261202T025145, start_date=20261202T031049, end_date=20261202T031144
+[2026-12-02T03:11:45.133+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-02T03:11:45.146+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-02T03:11:45.291+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

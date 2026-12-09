@@ -1,0 +1,41 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during seed-cassandra --gold-run-id 20261130T085535Z --als-run-id 20261130T122844Z --truncate --only recommendation_candidates (every 30s after 15s)
+
+## 2026-11-30T14:29:22.380315+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t142905z   229.62%   1.24GiB / 9.715GiB    12.76%
+adaptive-recommender-cassandra       2.21%     1.928GiB / 9.715GiB   19.85%
+codebase-datanode-1                  0.09%     1.337GiB / 9.715GiB   13.76%
+codebase-namenode-1                  0.19%     474.6MiB / 9.715GiB   4.77%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T14:29:54.001785+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t142905z   125.07%   1.629GiB / 9.715GiB   16.77%
+adaptive-recommender-cassandra       193.28%   1.972GiB / 9.715GiB   20.29%
+codebase-datanode-1                  0.11%     1.337GiB / 9.715GiB   13.76%
+codebase-namenode-1                  0.15%     474.6MiB / 9.715GiB   4.77%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T14:30:26.116324+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t142905z   60.02%    1.472GiB / 9.715GiB   15.15%
+adaptive-recommender-cassandra       201.61%   1.961GiB / 9.715GiB   20.19%
+codebase-datanode-1                  4.94%     1.336GiB / 9.715GiB   13.76%
+codebase-namenode-1                  0.19%     474.7MiB / 9.715GiB   4.77%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T14:30:58.228285+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t142905z   98.20%    1.491GiB / 9.715GiB   15.34%
+adaptive-recommender-cassandra       182.69%   1.961GiB / 9.715GiB   20.19%
+codebase-datanode-1                  0.12%     1.336GiB / 9.715GiB   13.76%
+codebase-namenode-1                  0.13%     474.5MiB / 9.715GiB   4.77%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T14:31:30.348721+00:00
+NAME                                 CPU %     MEM USAGE / LIMIT     MEM %
+p3-seed-cassandra-20261130t142905z   16.30%    1.317GiB / 9.715GiB   13.56%
+adaptive-recommender-cassandra       393.10%   1.991GiB / 9.715GiB   20.50%
+codebase-datanode-1                  0.14%     1.336GiB / 9.715GiB   13.75%
+codebase-namenode-1                  0.12%     474.4MiB / 9.715GiB   4.77%
+# disk free (repo drive): 49.88 GiB

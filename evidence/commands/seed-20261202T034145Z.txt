@@ -1,0 +1,37 @@
+# P3-T8 seed Cassandra  run_id=20261202T034145Z
+gold_run_id=20261202T025145Z (gate gold-20261202T025145Z-20261202T031138Z)
+als_run_id=20261202T025146Z (gate als-20261202T025146Z-20261202T034122Z)
+spark.sql.iceberg.vectorization.enabled=false
+cassandra output settings: {"spark.cassandra.output.concurrent.writes": "1", "spark.cassandra.output.batch.grouping.key": "partition", "spark.cassandra.output.batch.size.rows": "50", "spark.cassandra.output.throughputMBPerSec": "4", "spark.cassandra.query.retry.count": "10"}; coalesce(2) before every write
+order: ['product_stats', 'recommendation_candidates']
+truncate flag: False; tables: ['recommendation_candidates', 'product_stats']
+chunked candidates: 20 chunks by pmod(xxhash64(user_id), 20), up to 5 attempts, 30 s sleep between attempts
+rows BEFORE truncating (selected tables, Spark connector count): {"recommendation_candidates": null, "product_stats": null}
+
+additive schema changes / truncations: ["CREATE TABLE IF NOT EXISTS ecommerce_airflow_demo.recommendation_candidates", "CREATE TABLE IF NOT EXISTS ecommerce_airflow_demo.product_stats", "CREATE TABLE IF NOT EXISTS ecommerce_airflow_demo.category_popularity", "CREATE TABLE IF NOT EXISTS ecommerce_airflow_demo.user_brand_affinity", "CREATE TABLE IF NOT EXISTS ecommerce_airflow_demo.session_intent_v2", "CREATE TABLE IF NOT EXISTS ecommerce_airflow_demo.live_recommendations", "CREATE TABLE IF NOT EXISTS category_popularity", "CREATE TABLE IF NOT EXISTS user_brand_affinity"]
+
+product_stats: gold=115879 cassandra=115879 equal=True (42.5 s)
+  chunk 1/20: rows=989700 attempt=1 ok (13.3 s)
+  chunk 2/20: rows=988100 attempt=1 ok (12.7 s)
+  chunk 3/20: rows=989150 attempt=1 ok (11.3 s)
+  chunk 4/20: rows=975550 attempt=1 ok (12.3 s)
+  chunk 5/20: rows=973000 attempt=1 ok (10.9 s)
+  chunk 6/20: rows=979350 attempt=1 ok (12.4 s)
+  chunk 7/20: rows=988200 attempt=1 ok (11.3 s)
+  chunk 8/20: rows=978600 attempt=1 ok (12.3 s)
+  chunk 9/20: rows=982700 attempt=1 ok (11.4 s)
+  chunk 10/20: rows=994600 attempt=1 ok (11.7 s)
+  chunk 11/20: rows=0 attempt=1 ok (0.3 s)
+  chunk 12/20: rows=0 attempt=1 ok (0.2 s)
+  chunk 13/20: rows=0 attempt=1 ok (0.2 s)
+  chunk 14/20: rows=0 attempt=1 ok (0.2 s)
+  chunk 15/20: rows=0 attempt=1 ok (0.2 s)
+  chunk 16/20: rows=0 attempt=1 ok (0.2 s)
+  chunk 17/20: rows=0 attempt=1 ok (0.3 s)
+  chunk 18/20: rows=0 attempt=1 ok (0.2 s)
+  chunk 19/20: rows=0 attempt=1 ok (0.2 s)
+  chunk 20/20: rows=0 attempt=1 ok (0.2 s)
+recommendation_candidates: gold=9838950 cassandra=9838950 equal=True (129.8 s)
+spot check vs gold.als_candidates: {"users": {"244951053": {"gold_rows": 50, "cassandra_rows": 50, "equal": true}, "251924925": {"gold_rows": 50, "cassandra_rows": 50, "equal": true}, "258811396": {"gold_rows": 50, "cassandra_rows": 50, "equal": true}}, "equal": true}
+
+RESULT: PASS - Cassandra counts == Gold counts

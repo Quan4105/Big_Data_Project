@@ -1,0 +1,126 @@
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.iceberg#iceberg-spark-runtime-3.5_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-7aa1fa88-5e39-4655-8d1c-418f86bc02da;1.0
+	confs: [default]
+	found org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 in central
+:: resolution report :: resolve 97ms :: artifacts dl 3ms
+	:: modules in use:
+	org.apache.iceberg#iceberg-spark-runtime-3.5_2.12;1.6.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   1   |   0   |   0   |   0   ||   1   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-7aa1fa88-5e39-4655-8d1c-418f86bc02da
+	confs: [default]
+	0 artifacts copied, 1 already retrieved (0kB/5ms)
+26/12/01 09:00:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[test] TEST-RUN COUNTER: label=hypothesis run_id=20261201T085956Z; test runs so far: 3 (chosen, chosen, hypothesis)
+  [guards + points] 11.3 s
+  [scoring] 244.4 s
+
+[Stage 0:>                                                          (0 + 3) / 3]
+
+                                                                                
+
+[Stage 2:>                                                          (0 + 4) / 4]
+
+[Stage 2:==============>                                            (1 + 3) / 4]
+
+                                                                                
+
+[Stage 8:>                                                         (0 + 4) / 16]
+
+[Stage 8:==============>                                           (4 + 4) / 16]
+
+[Stage 8:=============================>                            (8 + 4) / 16]
+
+[Stage 8:=======================================>                 (11 + 4) / 16]
+
+[Stage 8:==========================================>              (12 + 4) / 16]
+
+                                                                                
+
+[Stage 28:>                 (0 + 4) / 4][Stage 29:>                 (0 + 0) / 1]
+
+[Stage 28:=========>        (2 + 2) / 4][Stage 29:>                 (0 + 1) / 1]
+
+[Stage 29:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 34:>                                                         (0 + 4) / 4]
+
+[Stage 34:===========================================>              (3 + 1) / 4]
+
+[Stage 38:>                                                         (0 + 4) / 5]
+
+[Stage 38:>                                                         (0 + 4) / 5]
+
+[Stage 38:>                                                         (0 + 4) / 5]
+
+[Stage 38:>                                                         (0 + 4) / 5]
+
+[Stage 38:>                                                         (0 + 5) / 5]
+
+[Stage 38:===========>                                              (1 + 4) / 5]
+
+[Stage 38:=======================>                                  (2 + 3) / 5]
+
+[Stage 38:==================================>                       (3 + 2) / 5]
+
+[Stage 38:==============================================>           (4 + 1) / 5]
+
+                                                                                
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:41: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["category_shift"].fillna(False).astype(bool)
+/app/src/adaptive_recommender/evaluation/metrics.py:43: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return df["same_category"].fillna(False).astype(bool)
+  [metrics + time-to-adapt] 31.4 s
+[test] hypothesis: 180 metric rows; recorded evidence/eval/eval-20261201T085956Z.json
+[eval] done in 287.4 s
+
+[Stage 43:>                                                         (0 + 4) / 4]
+
+                                                                                

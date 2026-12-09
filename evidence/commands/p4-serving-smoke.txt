@@ -1,0 +1,12 @@
+health: True Cassandra cluster online (v4.1.12, keyspace=ecommerce)
+sample user: 548438357
+get_candidates: 50 rows, ranks 1..50, model_run_id=None (0.003 s)
+get_products_bulk(50 ids): 50 found (0.031 s)
+first product: id=12600003 category_key=appliances.kitchen.grill brand=maxwell popularity=0.6002827335177965
+get_category_popular(appliances.kitchen.grill): 20 rows (0.004 s)
+get_user_brand_affinity: {'xiaomi': 0.21739130434782608, 'tefal': 0.15942028985507245, 'moulinex': 0.14492753623188406, 'braun': 0.13043478260869565, 'redmond': 0.13043478260869565} (0.003 s)
+get_session_windows (session_intent_v2, written by P5 only): 0 rows
+get_products (global popular, source=precomputed): top5 [1004856, 1004767, 1005115, 1004833, 4804056] (0.117 s)
+get_products (cached): 0.0000 s
+get_recommendations(known user): route=known_user items=10 config=2026-11-29-hypothesis (0.031 s) top=[(12600003, 0.56, 'long_term_preference'), (3100491, 0.5448, 'long_term_preference'), (10800172, 0.5206, 'long_term_preference')]
+get_recommendations(anonymous): route=global_popular items=5

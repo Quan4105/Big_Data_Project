@@ -1,0 +1,63 @@
+# The schema Job needs the ConfigMap `cassandra-init-cql`; `tasks.py deploy-smoke` creates it from deploy/cassandra/init.cql (single source of truth).
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: cassandra-schema
+  namespace: adaptive-rec
+spec:
+  backoffLimit: 20
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: cqlsh
+          image: cassandra:4.1
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/bash", "-c", "until cqlsh cassandra -f /init/init.cql; do echo waiting for cassandra; sleep 5; done; cqlsh cassandra -k ecommerce_fixture -e 'DESCRIBE TABLES'"]
+          volumeMounts:
+            - {name: init, mountPath: /init}
+      volumes:
+        - name: init
+          configMap: {name: cassandra-init-cql}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: cassandra-seed
+  namespace: adaptive-rec
+spec:
+  backoffLimit: 20
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: seed
+          image: adaptive-rec/api
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/sh", "-c", "until python scripts/seed_cassandra.py --data-dir /app/seed-data --host cassandra; do echo seed failed, retrying; sleep 10; done"]
+          envFrom:
+            - configMapRef: {name: app-config}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: kafka-topics
+  namespace: adaptive-rec
+spec:
+  backoffLimit: 20
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: topics
+          image: apache/kafka:3.7.0
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/bash", "-c"]
+          args:
+            - |
+              KT=/opt/kafka/bin/kafka-topics.sh
+              until $KT --bootstrap-server kafka:9092 --list >/dev/null 2>&1; do echo waiting for kafka; sleep 5; done
+              for spec in ecommerce.replay:6 ecommerce.live:3 ecommerce.dlq:1; do
+                $KT --bootstrap-server kafka:9092 --create --if-not-exists --topic "${spec%%:*}" --partitions "${spec##*:}" --replication-factor 1
+              done
+              $KT --bootstrap-server kafka:9092 --list

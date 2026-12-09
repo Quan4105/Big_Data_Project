@@ -1,0 +1,101 @@
+{
+  "provenance": {
+    "git_head": "cef684973b70546ddf1b938c787c9e8ae786da03",
+    "worktree_dirty": true,
+    "worktree_diff_sha256": "ff72c0c1fcb70305533767b8a18931608553a0aa017eed7ded24c10d4f148efe",
+    "untracked_count": 85
+  },
+  "job": "bronze",
+  "task": "P3-T1",
+  "run_id": "20261130T065754Z",
+  "table": "lake.bronze.rees46_events",
+  "profile_json": "evidence/dataset/profile-20261130T023521Z.json",
+  "files": [
+    {
+      "source_file": "2019-Nov.csv",
+      "input_path": "hdfs://namenode:8020/raw/rees46/2019-Nov.csv",
+      "rows": 67501979,
+      "replaced_rows": 0,
+      "ingested_at": "2026-11-30T06:58:09+00:00",
+      "expected_rows_profile": 67501979,
+      "rows_match_profile": true,
+      "runtime_seconds": 279.4
+    }
+  ],
+  "data_files": [
+    {
+      "source_file": "2019-Nov.csv",
+      "files": 68,
+      "bytes": 1195134224,
+      "records": 67501979
+    },
+    {
+      "source_file": "2019-Oct.csv",
+      "files": 43,
+      "bytes": 729872430,
+      "records": 42448764
+    }
+  ],
+  "snapshots": [
+    {
+      "committed_at": "2026-11-30T06:57:32.513000",
+      "snapshot_id": 3570570276252791424,
+      "parent_id": null,
+      "operation": "append",
+      "summary": {
+        "added-records": "42448764",
+        "total-records": "42448764",
+        "added-data-files": "43",
+        "total-data-files": "43",
+        "added-files-size": "729872430",
+        "total-files-size": "729872430",
+        "changed-partition-count": "1"
+      }
+    },
+    {
+      "committed_at": "2026-11-30T07:02:41.749000",
+      "snapshot_id": 6688047846469187993,
+      "parent_id": 3570570276252791424,
+      "operation": "append",
+      "summary": {
+        "added-records": "67501979",
+        "total-records": "109950743",
+        "added-data-files": "68",
+        "total-data-files": "111",
+        "added-files-size": "1195134224",
+        "total-files-size": "1925006654",
+        "changed-partition-count": "1"
+      }
+    }
+  ],
+  "history": [
+    {
+      "made_current_at": "2026-11-30T06:57:32.513000",
+      "snapshot_id": 3570570276252791424,
+      "parent_id": null,
+      "is_current_ancestor": true
+    },
+    {
+      "made_current_at": "2026-11-30T07:02:41.749000",
+      "snapshot_id": 6688047846469187993,
+      "parent_id": 3570570276252791424,
+      "is_current_ancestor": true
+    }
+  ],
+  "spark_conf": {
+    "spark.sql.catalog.lake.type": "hadoop",
+    "spark.master": "local[4]",
+    "spark.driver.memory": "5g",
+    "spark.sql.shuffle.partitions": "200",
+    "spark.sql.ansi.enabled": "false",
+    "spark.sql.warehouse.dir": "file:/app/spark-warehouse",
+    "spark.sql.catalog.lake": "org.apache.iceberg.spark.SparkCatalog",
+    "spark.sql.adaptive.enabled": "true",
+    "spark.sql.extensions": "org.apache.iceberg.spark.extensions.IcebergSparkSessionExtensions",
+    "spark.sql.legacy.timeParserPolicy": "CORRECTED",
+    "spark.sql.catalog.lake.warehouse": "hdfs://namenode:8020/warehouse",
+    "spark.sql.session.timeZone": "UTC"
+  },
+  "runtime_seconds_total": 280.7,
+  "ok": true
+}

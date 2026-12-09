@@ -1,0 +1,49 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during export-replay  (every 30s after 15s)
+
+## 2026-11-30T14:50:13.090544+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t144955z   82.86%    375.9MiB / 9.715GiB   3.78%
+adaptive-recommender-cassandra      1.70%     2.035GiB / 9.715GiB   20.94%
+codebase-datanode-1                 0.10%     1009MiB / 9.715GiB    10.14%
+codebase-namenode-1                 0.14%     422.3MiB / 9.715GiB   4.24%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T14:50:45.004638+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t144955z   250.81%   2.77GiB / 9.715GiB    28.51%
+adaptive-recommender-cassandra      2.02%     2.035GiB / 9.715GiB   20.94%
+codebase-datanode-1                 0.11%     1.035GiB / 9.715GiB   10.65%
+codebase-namenode-1                 0.15%     427.2MiB / 9.715GiB   4.29%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T14:51:17.106480+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t144955z   104.52%   3.823GiB / 9.715GiB   39.35%
+adaptive-recommender-cassandra      1.38%     2.035GiB / 9.715GiB   20.94%
+codebase-datanode-1                 3.13%     1.161GiB / 9.715GiB   11.95%
+codebase-namenode-1                 0.15%     427.2MiB / 9.715GiB   4.29%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T14:51:49.228780+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t144955z   64.07%    3.7GiB / 9.715GiB     38.08%
+adaptive-recommender-cassandra      1.89%     2.035GiB / 9.715GiB   20.95%
+codebase-datanode-1                 3.69%     1.269GiB / 9.715GiB   13.07%
+codebase-namenode-1                 0.17%     427.3MiB / 9.715GiB   4.30%
+# disk free (repo drive): 49.88 GiB
+
+## 2026-11-30T14:52:21.322634+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t144955z   171.01%   2.806GiB / 9.715GiB   28.88%
+adaptive-recommender-cassandra      1.44%     2.023GiB / 9.715GiB   20.82%
+codebase-datanode-1                 4.23%     1.197GiB / 9.715GiB   12.32%
+codebase-namenode-1                 0.48%     418.4MiB / 9.715GiB   4.21%
+# disk free (repo drive): 49.87 GiB
+
+## 2026-11-30T14:52:53.440015+00:00
+NAME                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-export-replay-20261130t144955z   255.54%   2.812GiB / 9.715GiB   28.94%
+adaptive-recommender-cassandra      1.91%     2.023GiB / 9.715GiB   20.82%
+codebase-datanode-1                 2.14%     1.197GiB / 9.715GiB   12.32%
+codebase-namenode-1                 0.18%     418.7MiB / 9.715GiB   4.21%
+# disk free (repo drive): 49.87 GiB

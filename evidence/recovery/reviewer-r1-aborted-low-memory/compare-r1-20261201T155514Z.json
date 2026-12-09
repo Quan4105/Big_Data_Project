@@ -1,0 +1,84 @@
+{
+  "segments": "500000",
+  "keyspace": "ecommerce_fixture",
+  "ground_truth": {
+    "events_sent": 500000,
+    "invalid": 0,
+    "duplicate_event_ids": 0,
+    "accepted": 500000,
+    "invalid_by_reason": {}
+  },
+  "expected_rows": 161740,
+  "actual_rows": 81218,
+  "expected_event_count_sum": 500000,
+  "actual_event_count_sum": 249978,
+  "missing_keys": 80522,
+  "extra_keys": 0,
+  "raw_score_mismatches": 105,
+  "event_count_mismatches": 105,
+  "equal": false,
+  "samples": {
+    "missing": [
+      "338996082|56b0abbb-4650-498f-9dc2-7af605659ebd|cid:2053013558802776671|2019-11-03T03:30:00+00:00",
+      "373609896|ed87b64e-9c18-4b9c-bbe6-f220b99a1497|cid:2053013561554240247|2019-11-03T18:30:00+00:00",
+      "380855728|084687f5-5bb1-4bcd-9512-7ad63349082c|electronics.smartphone|2019-11-03T17:00:00+00:00",
+      "386212268|dc89e7fb-b4f0-4ea8-99a6-d5a88f7b0b55|cid:2053013557024391671|2019-11-02T19:30:00+00:00",
+      "392386729|01d3be4b-167e-49dd-a29a-3a4fada4cbbf|furniture.kitchen.table|2019-11-03T06:30:00+00:00"
+    ],
+    "extra": [],
+    "raw_score": [
+      {
+        "key": "491301788|b5b5f850-d079-43f7-8d31-c2a21acb3986|electronics.smartphone|2019-11-02T15:30:00+00:00",
+        "expected": 8.0,
+        "actual": 5.0
+      },
+      {
+        "key": "512383747|9e310f14-f63d-4b8d-9c5c-19f1ee7ca687|furniture.living_room.cabinet|2019-11-02T15:00:00+00:00",
+        "expected": 47.0,
+        "actual": 42.0
+      },
+      {
+        "key": "512523545|58867cbc-a85a-42fd-b63d-34f0eb001fdc|cid:2053013553559896355|2019-11-02T15:30:00+00:00",
+        "expected": 8.0,
+        "actual": 3.0
+      },
+      {
+        "key": "512583284|3a2ba83f-f2c5-4955-837f-2b273da4da73|cid:2053013557225718275|2019-11-02T15:00:00+00:00",
+        "expected": 5.0,
+        "actual": 3.0
+      },
+      {
+        "key": "512903479|7c3734ed-98f9-4b74-9945-9935856ab345|cid:2075210504652981138|2019-11-02T15:00:00+00:00",
+        "expected": 11.0,
+        "actual": 3.0
+      }
+    ],
+    "event_count": [
+      {
+        "key": "491301788|b5b5f850-d079-43f7-8d31-c2a21acb3986|electronics.smartphone|2019-11-02T15:30:00+00:00",
+        "expected": 8,
+        "actual": 5
+      },
+      {
+        "key": "512383747|9e310f14-f63d-4b8d-9c5c-19f1ee7ca687|furniture.living_room.cabinet|2019-11-02T15:00:00+00:00",
+        "expected": 47,
+        "actual": 42
+      },
+      {
+        "key": "512523545|58867cbc-a85a-42fd-b63d-34f0eb001fdc|cid:2053013553559896355|2019-11-02T15:30:00+00:00",
+        "expected": 8,
+        "actual": 3
+      },
+      {
+        "key": "512583284|3a2ba83f-f2c5-4955-837f-2b273da4da73|cid:2053013557225718275|2019-11-02T15:00:00+00:00",
+        "expected": 5,
+        "actual": 3
+      },
+      {
+        "key": "512903479|7c3734ed-98f9-4b74-9945-9935856ab345|cid:2075210504652981138|2019-11-02T15:00:00+00:00",
+        "expected": 11,
+        "actual": 3
+      }
+    ]
+  }
+}

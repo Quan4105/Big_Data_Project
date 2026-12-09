@@ -1,0 +1,3 @@
+Both runs used --workers 2 with --rate = target. The replay producer applies --rate PER WORKER (one token bucket per worker), so the
+offered load was 2x the target (5k run: achieved 8,529 events/s, 10k run: about 2x). Kept as failed evidence; the points were re-run with
+the target split over the workers. The 5k run also raced with summarize_stream reading latency Parquet while the stream still wrote it.

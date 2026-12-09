@@ -1,0 +1,28 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during e2e-v2 20261201T052903Z (every 10s after 5s)
+
+## 2026-12-01T05:30:23.246880+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-91dd765176fd   0.00%     52.68MiB / 9.715GiB   0.53%
+codebase-spark-stream-1                  123.30%   364.1MiB / 9.715GiB   3.66%
+codebase-datanode-1                      0.15%     276.5MiB / 9.715GiB   2.78%
+adaptive-recommender-cassandra           37.83%    1.948GiB / 9.715GiB   20.05%
+adaptive-recommender-kafka               2.12%     277.3MiB / 9.715GiB   2.79%
+codebase-namenode-1                      0.26%     329.2MiB / 9.715GiB   3.31%
+
+## 2026-12-01T05:30:35.262729+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-91dd765176fd   0.00%     53MiB / 9.715GiB      0.53%
+codebase-spark-stream-1                  22.06%    769.5MiB / 9.715GiB   7.73%
+codebase-datanode-1                      1.42%     279.5MiB / 9.715GiB   2.81%
+adaptive-recommender-cassandra           5.17%     1.948GiB / 9.715GiB   20.05%
+adaptive-recommender-kafka               27.10%    277.7MiB / 9.715GiB   2.79%
+codebase-namenode-1                      2.10%     345.1MiB / 9.715GiB   3.47%
+
+## 2026-12-01T05:30:47.381160+00:00
+NAME                                     CPU %     MEM USAGE / LIMIT     MEM %
+codebase-spark-runner-run-91dd765176fd   4.02%     58.96MiB / 9.715GiB   0.59%
+codebase-spark-stream-1                  123.94%   941MiB / 9.715GiB     9.46%
+codebase-datanode-1                      5.51%     280.3MiB / 9.715GiB   2.82%
+adaptive-recommender-cassandra           67.29%    1.992GiB / 9.715GiB   20.51%
+adaptive-recommender-kafka               133.72%   329.7MiB / 9.715GiB   3.31%
+codebase-namenode-1                      1.36%     346MiB / 9.715GiB     3.48%

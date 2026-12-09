@@ -1,0 +1,16 @@
+# kafka-check 2026-11-29T19:27:00.851788+00:00
+## topics via host localhost:9092
+ecommerce.replay: PartitionCount=6 (D-15 expects 6)
+ecommerce.live: PartitionCount=3 (D-15 expects 3)
+ecommerce.dlq: PartitionCount=1 (D-15 expects 1)
+TOPICS OK
+## host producer (localhost:9092) -> container consumer (kafka:29092)
+produced: {"token": "26e2ca46c7c94346b772f591b4f5280c", "topic": "ecommerce.dlq", "partition": 0, "offset": 1, "count": 3}
++ docker compose run --rm -T spark-runner python scripts/check_kafka.py consume --bootstrap kafka:29092 --token 26e2ca46c7c94346b772f591b4f5280c --partition 0 --offset 1 --count 3
+consumed: {"token": "26e2ca46c7c94346b772f591b4f5280c", "read": 3, "matched": 3, "ok": true}
+## container producer (kafka:29092) -> host consumer (localhost:9092)
++ docker compose run --rm -T spark-runner python scripts/check_kafka.py produce --bootstrap kafka:29092 --count 3
+produced: {"token": "c8aeb88d5fc04394a4faa5459a4c4a16", "topic": "ecommerce.dlq", "partition": 0, "offset": 4, "count": 3}
+consumed: {"token": "c8aeb88d5fc04394a4faa5459a4c4a16", "read": 3, "matched": 3, "ok": true}
+## result
+KAFKA CHECK OK

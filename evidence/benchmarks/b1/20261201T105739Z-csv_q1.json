@@ -1,0 +1,329 @@
+{
+  "benchmark": "B1_storage",
+  "run_id": "20261201T105739Z-csv_q1",
+  "suite_run_id": "20261201T105739Z",
+  "git_commit": "cef684973b70546ddf1b938c787c9e8ae786da03",
+  "worktree_dirty": true,
+  "git_note": "D-19: nothing is committed; the result belongs to HEAD plus the dirty worktree",
+  "measured": true,
+  "started_at": "2026-12-01T10:57:52.546299+00:00",
+  "finished_at": "2026-12-01T11:02:03.559305+00:00",
+  "machine": {
+    "host_os": "Windows 10 (10.0.19045)",
+    "cpu": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "logical_cores": 8,
+    "ram_gb": 15.9,
+    "docker_mem_limit_gb": 9.71,
+    "docker_cpus": 6,
+    "container_os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "container_cpu_model": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz",
+    "container_logical_cores": 6,
+    "container_mem_total_mb": 9948,
+    "single_physical_machine": true
+  },
+  "versions": {
+    "python": "3.11.18",
+    "iceberg": "1.6.1",
+    "kafka": "3.7.0",
+    "cassandra": "4.1",
+    "spark": "3.5.8",
+    "pyspark": "3.5.8"
+  },
+  "spark_conf": {
+    "spark.app.id": "local-1796122667146",
+    "spark.app.initial.file.urls": "file:///root/.ivy2/jars/org.apache.iceberg_iceberg-spark-runtime-3.5_2.12-1.6.1.jar",
+    "spark.app.initial.jar.urls": "spark://77de9debeff7:37909/jars/org.apache.iceberg_iceberg-spark-runtime-3.5_2.12-1.6.1.jar",
+    "spark.app.name": "bench-b1",
+    "spark.app.startTime": "1796122666531",
+    "spark.app.submitTime": "1796122666315",
+    "spark.driver.extraJavaOptions": "-Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false",
+    "spark.driver.host": "77de9debeff7",
+    "spark.driver.memory": "4g",
+    "spark.driver.port": "37909",
+    "spark.executor.extraJavaOptions": "-Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false",
+    "spark.executor.id": "driver",
+    "spark.files": "file:///root/.ivy2/jars/org.apache.iceberg_iceberg-spark-runtime-3.5_2.12-1.6.1.jar",
+    "spark.hadoop.dfs.replication": "1",
+    "spark.jars": "file:///root/.ivy2/jars/org.apache.iceberg_iceberg-spark-runtime-3.5_2.12-1.6.1.jar",
+    "spark.jars.packages": "org.apache.iceberg:iceberg-spark-runtime-3.5_2.12:1.6.1",
+    "spark.master": "local[4]",
+    "spark.rdd.compress": "True",
+    "spark.repl.local.jars": "file:///root/.ivy2/jars/org.apache.iceberg_iceberg-spark-runtime-3.5_2.12-1.6.1.jar",
+    "spark.serializer.objectStreamReset": "100",
+    "spark.sql.adaptive.enabled": "true",
+    "spark.sql.ansi.enabled": "false",
+    "spark.sql.autoBroadcastJoinThreshold": "10485760b",
+    "spark.sql.catalog.lake": "org.apache.iceberg.spark.SparkCatalog",
+    "spark.sql.catalog.lake.type": "hadoop",
+    "spark.sql.catalog.lake.warehouse": "hdfs://namenode:8020/warehouse",
+    "spark.sql.extensions": "org.apache.iceberg.spark.extensions.IcebergSparkSessionExtensions",
+    "spark.sql.iceberg.vectorization.enabled": "false",
+    "spark.sql.legacy.timeParserPolicy": "CORRECTED",
+    "spark.sql.parquet.compression.codec": "snappy",
+    "spark.sql.session.timeZone": "UTC",
+    "spark.sql.shuffle.partitions": "64",
+    "spark.sql.warehouse.dir": "file:/app/spark-warehouse",
+    "spark.submit.deployMode": "client",
+    "spark.submit.pyFiles": "/root/.ivy2/jars/org.apache.iceberg_iceberg-spark-runtime-3.5_2.12-1.6.1.jar",
+    "spark.ui.showConsoleProgress": "true"
+  },
+  "workload": {
+    "dataset": "2019-Oct.csv (HDFS)",
+    "month": 10,
+    "rows_silver_october": 42448764,
+    "sample": "FULL",
+    "note_rows": "CSV holds the raw rows (duplicates/invalid included); Silver and the Parquet copy hold the cleaned rows",
+    "bytes": 5668612855,
+    "query": "Q1",
+    "files": 1
+  },
+  "factor": {
+    "name": "format",
+    "value": "a_csv_hdfs"
+  },
+  "warmups": [
+    {
+      "i": 1,
+      "group": "b1-csv_q1-w1",
+      "runtime_s": 141.644,
+      "result_rows": 2074,
+      "purchases_total": 173479,
+      "count_n": null,
+      "jobs": 2,
+      "stages": 2,
+      "tasks": 44,
+      "input_bytes": 5671365367,
+      "shuffle_read_bytes": 207653,
+      "shuffle_write_bytes": 207653,
+      "spill_bytes": 0,
+      "memory_spill_bytes": 0,
+      "max_task_s": 39.864,
+      "median_task_s": 8.097,
+      "scan_metrics": {
+        "number of files read": 1,
+        "number of output rows": 684635
+      },
+      "scan_nodes": [
+        {
+          "node": "Scan csv",
+          "number of output rows": "684,635",
+          "number of files read": "1",
+          "metadata time": "5 ms",
+          "size of files read": "5.3 GiB"
+        }
+      ]
+    }
+  ],
+  "repetitions": [
+    {
+      "i": 1,
+      "group": "b1-csv_q1-m2",
+      "runtime_s": 30.075,
+      "result_rows": 2074,
+      "purchases_total": 173479,
+      "count_n": null,
+      "jobs": 2,
+      "stages": 2,
+      "tasks": 44,
+      "input_bytes": 5671365367,
+      "shuffle_read_bytes": 207653,
+      "shuffle_write_bytes": 207653,
+      "spill_bytes": 0,
+      "memory_spill_bytes": 0,
+      "max_task_s": 7.687,
+      "median_task_s": 2.089,
+      "scan_metrics": {
+        "number of files read": 1,
+        "number of output rows": 684635
+      },
+      "scan_nodes": [
+        {
+          "node": "Scan csv",
+          "number of output rows": "684,635",
+          "number of files read": "1",
+          "metadata time": "0 ms",
+          "size of files read": "5.3 GiB"
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "group": "b1-csv_q1-m3",
+      "runtime_s": 19.144,
+      "result_rows": 2074,
+      "purchases_total": 173479,
+      "count_n": null,
+      "jobs": 2,
+      "stages": 2,
+      "tasks": 44,
+      "input_bytes": 5671365367,
+      "shuffle_read_bytes": 207653,
+      "shuffle_write_bytes": 207653,
+      "spill_bytes": 0,
+      "memory_spill_bytes": 0,
+      "max_task_s": 2.116,
+      "median_task_s": 1.748,
+      "scan_metrics": {
+        "number of files read": 1,
+        "number of output rows": 684635
+      },
+      "scan_nodes": [
+        {
+          "node": "Scan csv",
+          "number of output rows": "684,635",
+          "number of files read": "1",
+          "metadata time": "0 ms",
+          "size of files read": "5.3 GiB"
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "group": "b1-csv_q1-m4",
+      "runtime_s": 18.748,
+      "result_rows": 2074,
+      "purchases_total": 173479,
+      "count_n": null,
+      "jobs": 2,
+      "stages": 2,
+      "tasks": 44,
+      "input_bytes": 5671365367,
+      "shuffle_read_bytes": 207653,
+      "shuffle_write_bytes": 207653,
+      "spill_bytes": 0,
+      "memory_spill_bytes": 0,
+      "max_task_s": 2.133,
+      "median_task_s": 1.707,
+      "scan_metrics": {
+        "number of files read": 1,
+        "number of output rows": 684635
+      },
+      "scan_nodes": [
+        {
+          "node": "Scan csv",
+          "number of output rows": "684,635",
+          "number of files read": "1",
+          "metadata time": "0 ms",
+          "size of files read": "5.3 GiB"
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "group": "b1-csv_q1-m5",
+      "runtime_s": 19.504,
+      "result_rows": 2074,
+      "purchases_total": 173479,
+      "count_n": null,
+      "jobs": 2,
+      "stages": 2,
+      "tasks": 44,
+      "input_bytes": 5671365367,
+      "shuffle_read_bytes": 207653,
+      "shuffle_write_bytes": 207653,
+      "spill_bytes": 0,
+      "memory_spill_bytes": 0,
+      "max_task_s": 2.576,
+      "median_task_s": 1.699,
+      "scan_metrics": {
+        "number of files read": 1,
+        "number of output rows": 684635
+      },
+      "scan_nodes": [
+        {
+          "node": "Scan csv",
+          "number of output rows": "684,635",
+          "number of files read": "1",
+          "metadata time": "0 ms",
+          "size of files read": "5.3 GiB"
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "group": "b1-csv_q1-m6",
+      "runtime_s": 20.434,
+      "result_rows": 2074,
+      "purchases_total": 173479,
+      "count_n": null,
+      "jobs": 2,
+      "stages": 2,
+      "tasks": 44,
+      "input_bytes": 5671365367,
+      "shuffle_read_bytes": 207653,
+      "shuffle_write_bytes": 207653,
+      "spill_bytes": 0,
+      "memory_spill_bytes": 0,
+      "max_task_s": 2.882,
+      "median_task_s": 1.794,
+      "scan_metrics": {
+        "number of files read": 1,
+        "number of output rows": 684635
+      },
+      "scan_nodes": [
+        {
+          "node": "Scan csv",
+          "number of output rows": "684,635",
+          "number of files read": "1",
+          "metadata time": "0 ms",
+          "size of files read": "5.3 GiB"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "runtime_s_median": 19.504,
+    "runtime_s_min": 18.748,
+    "runtime_s_max": 30.075,
+    "runtime_s_p95": 28.1468,
+    "runtime_s_stdev": 4.2835,
+    "ok_repetitions": 5,
+    "failed_repetitions": 0
+  },
+  "units": {
+    "runtime": "s",
+    "bytes": "B",
+    "rate": "events/s",
+    "latency": "ms"
+  },
+  "notes": "Raw CSV on HDFS, all-string schema + typed view (timestamp parse, category_key derivation, price cast per query). No pruning possible.",
+  "raw_paths": [
+    "evidence/logs/bench-b1-20261201T105739Z.log"
+  ],
+  "host_resources": {
+    "host_free_memory_mb": {
+      "before": 4774,
+      "after": 1365,
+      "min_sampled": 1103,
+      "note": "Windows free physical memory (P5-C2); samples every 30 s"
+    },
+    "services_stopped": [
+      "kafka",
+      "cassandra",
+      "spark-stream"
+    ],
+    "note": "attached by scripts/tasks.py after the job from the resources JSON (host free memory before / min / after)",
+    "docker_stats": {
+      "path": "evidence/batch/docker-stats-bench-b1-20261201T105739Z.txt",
+      "samples": 14,
+      "peak_gib": {
+        "codebase-datanode-1": 5.879,
+        "codebase-namenode-1": 0.429,
+        "p3-bench-b1-20261201t105739z": 2.278
+      },
+      "max_simultaneous_total_gib": 8.14,
+      "max_total_at": "2026-12-01T11:02:16.376517+00:00",
+      "job_container_peak_gib": 2.278
+    },
+    "disk_free_gib": {
+      "before": 44.48,
+      "after": 44.48,
+      "min_during": 44.48,
+      "guard_threshold": 15.0,
+      "guard_triggered": false,
+      "drive": "D:\\"
+    },
+    "driver_memory": "4g",
+    "resources_json": "evidence/batch/resources-bench-b1-20261201T105739Z.json"
+  }
+}

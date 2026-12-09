@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-12-01T05:38:30.855Z",
+  "browser": "158.0.4370.45",
+  "url": "http://localhost:5173",
+  "persona": "251924925",
+  "session": "sess-awlf9khf",
+  "latency_phase": "timeout",
+  "latency_message": "stream not updated after 15 s",
+  "wall_ms_click_to_final_state": 16757,
+  "route_before": "Known user",
+  "route_after": "Known user",
+  "top3_before": [
+    "Dauscher Product #2601299",
+    "Generic Product #38900019",
+    "Dauscher Product #2601260"
+  ],
+  "top3_after": [
+    "Apple Smartphone #1005115",
+    "Dauscher Product #2601299",
+    "Generic Product #38900019"
+  ],
+  "reason_badges_after": [
+    "session intent",
+    "long term preference",
+    "long term preference",
+    "long term preference",
+    "long term preference"
+  ],
+  "intent_shares": [
+    "Smartphone100%"
+  ],
+  "console_latency_lines": [
+    "[latency] stream not updated after 15 s"
+  ]
+}

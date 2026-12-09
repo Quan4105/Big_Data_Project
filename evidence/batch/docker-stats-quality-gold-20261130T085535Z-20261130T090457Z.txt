@@ -1,0 +1,8 @@
+# docker stats --no-stream --format "table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}	{{.MemPerc}}" sampled during quality --layer gold --run-id 20261130T085535Z (every 30s after 15s)
+
+## 2026-11-30T09:05:14.798483+00:00
+NAME                                                CPU %     MEM USAGE / LIMIT     MEM %
+p3-quality-gold-20261130t085535z-20261130t090457z   402.91%   567.6MiB / 9.715GiB   5.71%
+codebase-datanode-1                                 16.15%    2.724GiB / 9.715GiB   28.04%
+codebase-namenode-1                                 3.09%     355.5MiB / 9.715GiB   3.57%
+# disk free (repo drive): 21.73 GiB

@@ -1,0 +1,370 @@
+{
+  "provenance": {
+    "git_head": "cef684973b70546ddf1b938c787c9e8ae786da03",
+    "worktree_dirty": true,
+    "worktree_diff_sha256": "6d64440ff57ca5387e94416d965863f77011dd6c2ec2600d2eb97c4ab653c018",
+    "untracked_count": 126
+  },
+  "job": "export_replay",
+  "task": "P3-T9",
+  "run_id": "20261130T125506Z",
+  "silver_gates": {
+    "20261130T075052Z": "silver-20261130T075052Z-20261130T085409Z"
+  },
+  "out": "data/generated/replay/S10",
+  "iceberg_vectorization_enabled": false,
+  "runtime_seconds": {
+    "export": 154.5
+  },
+  "runtime_seconds_total": 154.5,
+  "sample": "S10",
+  "source": "lake.silver.events WHERE month = 11 AND sample_bucket BETWEEN 0 AND 9",
+  "order": [
+    "event_time",
+    "event_id"
+  ],
+  "timezone": "UTC (naive timestamp[us])",
+  "columns": [
+    "event_id",
+    "event_time",
+    "event_type",
+    "product_id",
+    "category_id",
+    "category_code",
+    "category_key",
+    "brand",
+    "price",
+    "user_id",
+    "user_session",
+    "dup_ordinal"
+  ],
+  "rows": 6771466,
+  "silver_filter_rows": 6771466,
+  "days": 30,
+  "first_event_time": "2019-11-01 00:00:17",
+  "last_event_time": "2019-11-30 23:59:54",
+  "files": [
+    {
+      "path": "day=01/events.parquet",
+      "date": "2019-11-01",
+      "rows": 143430,
+      "sorted": true,
+      "first_event_time": "2019-11-01 00:00:17",
+      "last_event_time": "2019-11-01 23:59:48",
+      "bytes": 7819024,
+      "sha256": "2c7b5b52dd46f892f28a7aed805de5b8dc279c6ca54728f5a1753e30c1678e9a"
+    },
+    {
+      "path": "day=02/events.parquet",
+      "date": "2019-11-02",
+      "rows": 153702,
+      "sorted": true,
+      "first_event_time": "2019-11-02 00:00:00",
+      "last_event_time": "2019-11-02 23:59:58",
+      "bytes": 8342820,
+      "sha256": "c7cb07fecadbcaa26b8a37cc519911a948bcc3ae5fba5625a63718c8cda6db93"
+    },
+    {
+      "path": "day=03/events.parquet",
+      "date": "2019-11-03",
+      "rows": 154238,
+      "sorted": true,
+      "first_event_time": "2019-11-03 00:00:02",
+      "last_event_time": "2019-11-03 23:59:51",
+      "bytes": 8388702,
+      "sha256": "b06f0aaa3e3487a780ba2f0dd2c5a80e62d52e9f144cc3b91196366027658254"
+    },
+    {
+      "path": "day=04/events.parquet",
+      "date": "2019-11-04",
+      "rows": 174962,
+      "sorted": true,
+      "first_event_time": "2019-11-04 00:00:01",
+      "last_event_time": "2019-11-04 23:59:59",
+      "bytes": 9475297,
+      "sha256": "7df914fdd49e225ecc4730f50a5b4225810b0dee810d2ce06539757af3e7ed65"
+    },
+    {
+      "path": "day=05/events.parquet",
+      "date": "2019-11-05",
+      "rows": 168961,
+      "sorted": true,
+      "first_event_time": "2019-11-05 00:00:02",
+      "last_event_time": "2019-11-05 23:59:49",
+      "bytes": 9017153,
+      "sha256": "876337361b672cb44a152a3f54306068b8dd57bc55c9e3154b7757f5cbbedd1e"
+    },
+    {
+      "path": "day=06/events.parquet",
+      "date": "2019-11-06",
+      "rows": 171088,
+      "sorted": true,
+      "first_event_time": "2019-11-06 00:00:02",
+      "last_event_time": "2019-11-06 23:59:54",
+      "bytes": 9261721,
+      "sha256": "7966260fd8460494aa891be0aeae7b316435f8218f5d1f34d05f828add76410c"
+    },
+    {
+      "path": "day=07/events.parquet",
+      "date": "2019-11-07",
+      "rows": 182594,
+      "sorted": true,
+      "first_event_time": "2019-11-07 00:00:00",
+      "last_event_time": "2019-11-07 23:59:48",
+      "bytes": 9976987,
+      "sha256": "7ac1f3eab493a73b9cc79456355f943bb175d761de664fd05e00bb7fd7ddf42a"
+    },
+    {
+      "path": "day=08/events.parquet",
+      "date": "2019-11-08",
+      "rows": 187628,
+      "sorted": true,
+      "first_event_time": "2019-11-08 00:00:04",
+      "last_event_time": "2019-11-08 23:59:54",
+      "bytes": 10376391,
+      "sha256": "f500ed396328cd43d9760de2f747f580645abb12afb7b1fce04a64b35e27da0b"
+    },
+    {
+      "path": "day=09/events.parquet",
+      "date": "2019-11-09",
+      "rows": 184934,
+      "sorted": true,
+      "first_event_time": "2019-11-09 00:00:01",
+      "last_event_time": "2019-11-09 23:59:57",
+      "bytes": 10180660,
+      "sha256": "b0bcec15217d6269908dbe143ab8fb5e0461903f18c321e5a45763d3e9be878d"
+    },
+    {
+      "path": "day=10/events.parquet",
+      "date": "2019-11-10",
+      "rows": 193529,
+      "sorted": true,
+      "first_event_time": "2019-11-10 00:00:08",
+      "last_event_time": "2019-11-10 23:59:56",
+      "bytes": 10542338,
+      "sha256": "f09d97df27e805259609ed3a63cfbf8bc8e3df800f972c61956c504d26b161d7"
+    },
+    {
+      "path": "day=11/events.parquet",
+      "date": "2019-11-11",
+      "rows": 201699,
+      "sorted": true,
+      "first_event_time": "2019-11-11 00:00:04",
+      "last_event_time": "2019-11-11 23:59:59",
+      "bytes": 11139944,
+      "sha256": "466cfa960efc95c47a9a90966b27e50aede3385ba520f05099b560c63ab22806"
+    },
+    {
+      "path": "day=12/events.parquet",
+      "date": "2019-11-12",
+      "rows": 201969,
+      "sorted": true,
+      "first_event_time": "2019-11-12 00:00:01",
+      "last_event_time": "2019-11-12 23:59:58",
+      "bytes": 11106170,
+      "sha256": "1d6397ac39dca89bab963c272fb1ad28722c21f9756ba6ba7fdf9099280b3965"
+    },
+    {
+      "path": "day=13/events.parquet",
+      "date": "2019-11-13",
+      "rows": 201590,
+      "sorted": true,
+      "first_event_time": "2019-11-13 00:00:01",
+      "last_event_time": "2019-11-13 23:59:56",
+      "bytes": 11111845,
+      "sha256": "a59e5c8ab967e684eb05d7e8aaf9b016386a8240590d9e67e0e2b32c26ebac5d"
+    },
+    {
+      "path": "day=14/events.parquet",
+      "date": "2019-11-14",
+      "rows": 309170,
+      "sorted": true,
+      "first_event_time": "2019-11-14 00:00:02",
+      "last_event_time": "2019-11-14 23:59:56",
+      "bytes": 16499539,
+      "sha256": "23fed482b4618db4fcc40e992fb03c9afe59a38ef4a16d1a4e1ddf81fb70ac42"
+    },
+    {
+      "path": "day=15/events.parquet",
+      "date": "2019-11-15",
+      "rows": 628619,
+      "sorted": true,
+      "first_event_time": "2019-11-15 00:00:00",
+      "last_event_time": "2019-11-15 23:58:40",
+      "bytes": 31397144,
+      "sha256": "c1e3de4f9905b003796372d99c1335d2c0f045019db7308666ff103e00a39057"
+    },
+    {
+      "path": "day=16/events.parquet",
+      "date": "2019-11-16",
+      "rows": 658437,
+      "sorted": true,
+      "first_event_time": "2019-11-16 00:02:29",
+      "last_event_time": "2019-11-16 23:59:58",
+      "bytes": 33292755,
+      "sha256": "f8a717b20b022092707edc6827e529c30d008e41bafebd3fb94dbeffcaad6717"
+    },
+    {
+      "path": "day=17/events.parquet",
+      "date": "2019-11-17",
+      "rows": 644916,
+      "sorted": true,
+      "first_event_time": "2019-11-17 00:00:00",
+      "last_event_time": "2019-11-17 23:59:59",
+      "bytes": 32538131,
+      "sha256": "7403e41b2216f30b3e5f49a2fb0e49a333b2bb25ad9d79b15976b912edadfa35"
+    },
+    {
+      "path": "day=18/events.parquet",
+      "date": "2019-11-18",
+      "rows": 204252,
+      "sorted": true,
+      "first_event_time": "2019-11-18 00:00:01",
+      "last_event_time": "2019-11-18 23:59:50",
+      "bytes": 11311663,
+      "sha256": "312665b9545fed1e3aa4c4d732433470510b106611b94cdaa0ece1b1bd32217b"
+    },
+    {
+      "path": "day=19/events.parquet",
+      "date": "2019-11-19",
+      "rows": 172982,
+      "sorted": true,
+      "first_event_time": "2019-11-19 00:00:03",
+      "last_event_time": "2019-11-19 23:59:56",
+      "bytes": 9698763,
+      "sha256": "dff3c700de0cfe8ec690bfde2f21eb81160535e70fa5a300b5cc3d01b96a2df6"
+    },
+    {
+      "path": "day=20/events.parquet",
+      "date": "2019-11-20",
+      "rows": 168754,
+      "sorted": true,
+      "first_event_time": "2019-11-20 00:00:00",
+      "last_event_time": "2019-11-20 23:59:59",
+      "bytes": 9264632,
+      "sha256": "e98bf5a3c0a89f7aedba3fc0b27660f741dd4758acd8701785abe039fd7b3c70"
+    },
+    {
+      "path": "day=21/events.parquet",
+      "date": "2019-11-21",
+      "rows": 169453,
+      "sorted": true,
+      "first_event_time": "2019-11-21 00:00:02",
+      "last_event_time": "2019-11-21 23:59:53",
+      "bytes": 9319111,
+      "sha256": "a82d83ec045cf0828dab6d654da54411841fe9d3b4711701a2841b4b310e44eb"
+    },
+    {
+      "path": "day=22/events.parquet",
+      "date": "2019-11-22",
+      "rows": 161373,
+      "sorted": true,
+      "first_event_time": "2019-11-22 00:00:12",
+      "last_event_time": "2019-11-22 23:59:58",
+      "bytes": 8812005,
+      "sha256": "639215f3ad32bf318cfbc3c7d3cd89845317b90bf6b10fa67490adc621702575"
+    },
+    {
+      "path": "day=23/events.parquet",
+      "date": "2019-11-23",
+      "rows": 156295,
+      "sorted": true,
+      "first_event_time": "2019-11-23 00:00:00",
+      "last_event_time": "2019-11-23 23:59:43",
+      "bytes": 8609582,
+      "sha256": "40aa44d46a01cca02b3c913089e4aafefdd252f2fccb495d8d3ec37a5a0c8aa1"
+    },
+    {
+      "path": "day=24/events.parquet",
+      "date": "2019-11-24",
+      "rows": 159890,
+      "sorted": true,
+      "first_event_time": "2019-11-24 00:00:10",
+      "last_event_time": "2019-11-24 23:59:54",
+      "bytes": 8678658,
+      "sha256": "cdc7a2aaf6de7c656fb20b38d265d63f633ee573cbcd0b15ea063be1f6faac21"
+    },
+    {
+      "path": "day=25/events.parquet",
+      "date": "2019-11-25",
+      "rows": 160073,
+      "sorted": true,
+      "first_event_time": "2019-11-25 00:00:00",
+      "last_event_time": "2019-11-25 23:59:58",
+      "bytes": 8729851,
+      "sha256": "9566ad5afac57562dd08c3d40d628cea0bf798de13a508f91be37aa9ab93866e"
+    },
+    {
+      "path": "day=26/events.parquet",
+      "date": "2019-11-26",
+      "rows": 166368,
+      "sorted": true,
+      "first_event_time": "2019-11-26 00:00:15",
+      "last_event_time": "2019-11-26 23:59:56",
+      "bytes": 9081380,
+      "sha256": "c975745926f01e58c6012af170a954779542d3ef97da3d6b7674d30e7329e26b"
+    },
+    {
+      "path": "day=27/events.parquet",
+      "date": "2019-11-27",
+      "rows": 162862,
+      "sorted": true,
+      "first_event_time": "2019-11-27 00:00:00",
+      "last_event_time": "2019-11-27 23:59:58",
+      "bytes": 8926799,
+      "sha256": "6f68379902256d61cbd0560e9bddc94e3f78e51e9926dda6484cf4014078decf"
+    },
+    {
+      "path": "day=28/events.parquet",
+      "date": "2019-11-28",
+      "rows": 165916,
+      "sorted": true,
+      "first_event_time": "2019-11-28 00:00:04",
+      "last_event_time": "2019-11-28 23:59:59",
+      "bytes": 9082255,
+      "sha256": "0702dd9d14095cc0335b95e2041417df21604c48263c7301d06d9fed982ff1ff"
+    },
+    {
+      "path": "day=29/events.parquet",
+      "date": "2019-11-29",
+      "rows": 186677,
+      "sorted": true,
+      "first_event_time": "2019-11-29 00:00:02",
+      "last_event_time": "2019-11-29 23:59:49",
+      "bytes": 10358602,
+      "sha256": "5d1930305a84bfa1709c5e92255af1e4a4d830bdcc0481c9d9ac7adb81f401fc"
+    },
+    {
+      "path": "day=30/events.parquet",
+      "date": "2019-11-30",
+      "rows": 175105,
+      "sorted": true,
+      "first_event_time": "2019-11-30 00:00:03",
+      "last_event_time": "2019-11-30 23:59:54",
+      "bytes": 9690560,
+      "sha256": "9a5e563a94909e31ed9719ffb72e949c67f1e43542fa017183b4a70f66b00c57"
+    }
+  ],
+  "slice_2h": {
+    "window": [
+      "2019-11-15 18:00:00",
+      "2019-11-15 20:00:00"
+    ],
+    "path": "slice_2h/events.parquet",
+    "expected_rows": 61527,
+    "rows": 61527,
+    "sorted": true,
+    "first_event_time": "2019-11-15 18:00:00",
+    "last_event_time": "2019-11-15 19:59:59",
+    "bytes": 3106258,
+    "sha256": "d94904187b084db723ca81ce9186eb4d47547796f63b3b38b52c3614d017db4d"
+  },
+  "checks": {
+    "rows_equal_silver_filter_count": true,
+    "every_file_sorted": true,
+    "days_in_order": true,
+    "one_file_per_day": true,
+    "slice_rows_equal_silver_filter_count": true
+  },
+  "ok": true
+}

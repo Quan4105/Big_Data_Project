@@ -1,0 +1,13 @@
+{
+  "gold_run_id": "20261130T085535Z",
+  "user_id": "251924925",
+  "favorite_category_key": "appliances.kitchen.hob",
+  "favorite_brand": "aerocool",
+  "total_events": 10,
+  "sessions": 2,
+  "total_purchases": 0,
+  "als_candidates_in_cassandra": 50,
+  "rule": "smallest user_id with 8-100 events, >= 2 sessions, favourite category != electronics.smartphone, 50 candidates",
+  "picked_at": "2026-12-01T05:19:27.605217+00:00",
+  "iceberg_vectorization_enabled": false
+}

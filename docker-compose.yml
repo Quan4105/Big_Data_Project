@@ -1,0 +1,298 @@
+services:
+  kafka:
+    image: apache/kafka:3.7.0
+    container_name: adaptive-recommender-kafka
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      # D-15 / P1-T2: INTERNAL for containers on the Compose network (kafka:29092),
+      # EXTERNAL for scripts on the host (localhost:9092).
+      KAFKA_LISTENERS: INTERNAL://:29092,EXTERNAL://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:29092,EXTERNAL://localhost:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      # Topics come only from kafka-init (D-15); clients must not create them implicitly.
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list"]
+      interval: 5s
+      timeout: 10s
+      retries: 5
+      start_period: 10s
+
+  # One-shot topic creation (D-15). Idempotent: --if-not-exists, and a topic with fewer
+  # partitions than required (e.g. left by the old 1-partition auto-creation) is
+  # increased with --alter. Partition counts must match common/kafka_topics.py.
+  kafka-init:
+    image: apache/kafka:3.7.0
+    depends_on:
+      kafka:
+        condition: service_healthy
+    restart: "no"
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        set -euo pipefail
+        KT=/opt/kafka/bin/kafka-topics.sh
+        BS=kafka:29092
+        for spec in ecommerce.replay:6 ecommerce.live:3 ecommerce.dlq:1; do
+          topic=$${spec%%:*}; want=$${spec##*:}
+          $$KT --bootstrap-server $$BS --create --if-not-exists --topic $$topic --partitions $$want --replication-factor 1
+          have=$$($$KT --bootstrap-server $$BS --describe --topic $$topic | sed -n 's/.*PartitionCount: *\([0-9]*\).*/\1/p')
+          if [ "$$have" -lt "$$want" ]; then
+            echo "Increasing $$topic partitions $$have -> $$want"
+            $$KT --bootstrap-server $$BS --alter --topic $$topic --partitions $$want
+          elif [ "$$have" -gt "$$want" ]; then
+            echo "ERROR: $$topic has $$have partitions, D-15 requires $$want (cannot shrink; recreate the topic)" >&2
+            exit 1
+          fi
+        done
+        $$KT --bootstrap-server $$BS --describe --topic 'ecommerce\..*'
+
+  cassandra:
+    image: cassandra:4.1
+    container_name: adaptive-recommender-cassandra
+    ports:
+      - "9042:9042"
+    environment:
+      # P3-T8 (owner decision 2026-11-30): 1G/256M timed out under the 9.8M-row candidate load.
+      MAX_HEAP_SIZE: 1536M
+      HEAP_NEWSIZE: 384M
+      CASSANDRA_SNITCH: GossipingPropertyFileSnitch
+    # write_request_timeout 2 s -> 10 s: one sed on the image's stock cassandra.yaml, then the normal entrypoint
+    # (no copy of the whole yaml to maintain; data stays in the cassandra-data volume).
+    entrypoint:
+      - /bin/bash
+      - -c
+      - "sed -i 's/^write_request_timeout:.*/write_request_timeout: 10000ms/' /etc/cassandra/cassandra.yaml && exec docker-entrypoint.sh cassandra -f"
+    # The official image has no /docker-entrypoint-initdb.d support (verified P1-T4,
+    # 2026-11-30); the schema is applied by cassandra-init below.
+    volumes:
+      - cassandra-data:/var/lib/cassandra
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh -e 'DESCRIBE KEYSPACES' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+
+  # One-shot schema creation (P1-T4). init.cql is idempotent (IF NOT EXISTS).
+  cassandra-init:
+    image: cassandra:4.1
+    depends_on:
+      cassandra:
+        condition: service_healthy
+    restart: "no"
+    volumes:
+      - ./deploy/cassandra/init.cql:/init.cql:ro
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        set -euo pipefail
+        cqlsh cassandra -f /init.cql
+        cqlsh cassandra -k ecommerce -e "DESCRIBE TABLES"
+
+  # HDFS (P1-T3, D-02). Single NameNode + single DataNode, replication 1 (dev only).
+  # apache/hadoop:3.3.6 is published for amd64 only; on Apple silicon it runs under
+  # emulation (K3) - Docker Desktop selects it automatically.
+  namenode:
+    image: apache/hadoop:3.3.6
+    hostname: namenode
+    command: ["hdfs", "namenode"]
+    ports:
+      - "9870:9870"
+      - "8020:8020"
+    environment: &hadoop-env
+      ENSURE_NAMENODE_DIR: /data/dfs/name
+      CORE-SITE.XML_fs.defaultFS: hdfs://namenode:8020
+      HDFS-SITE.XML_dfs.replication: "1"
+      HDFS-SITE.XML_dfs.blocksize: "134217728"
+      HDFS-SITE.XML_dfs.namenode.name.dir: /data/dfs/name
+      HDFS-SITE.XML_dfs.datanode.data.dir: /data/dfs/data
+      HDFS-SITE.XML_dfs.namenode.rpc-bind-host: 0.0.0.0
+      HDFS-SITE.XML_dfs.namenode.datanode.registration.ip-hostname-check: "false"
+      HDFS-SITE.XML_dfs.permissions.enabled: "false"
+      HDFS-SITE.XML_dfs.webhdfs.enabled: "true"
+    volumes:
+      - hdfs-namenode:/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:9870/ > /dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  datanode:
+    image: apache/hadoop:3.3.6
+    hostname: datanode
+    command: ["hdfs", "datanode"]
+    depends_on:
+      namenode:
+        condition: service_healthy
+    ports:
+      - "9864:9864"
+    environment:
+      <<: *hadoop-env
+      ENSURE_NAMENODE_DIR: ""
+    volumes:
+      - hdfs-datanode:/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:9864/ > /dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  # One-shot HDFS layout (P1-T3): waits until the NameNode leaves safe mode with a
+  # live DataNode, then creates the project directories.
+  hdfs-init:
+    image: apache/hadoop:3.3.6
+    depends_on:
+      datanode:
+        condition: service_healthy
+    restart: "no"
+    environment:
+      <<: *hadoop-env
+      ENSURE_NAMENODE_DIR: ""
+    command:
+      - bash
+      - -c
+      - |
+        set -euo pipefail
+        hdfs dfsadmin -safemode wait
+        hdfs dfs -mkdir -p /raw/rees46 /warehouse /checkpoints /models /tmp
+        hdfs dfs -chmod 1777 /tmp
+        hdfs dfs -ls /
+
+  # One-shot raw upload (P2-T2): `python scripts/tasks.py hdfs-put-raw`. Profile
+  # "hdfs-put" so `up` never runs it. data/raw is mounted read-only; the script puts
+  # both CSVs into /raw/rees46, prints ls/fsck, then re-reads each file from HDFS and
+  # prints its sha256 (compared with evidence/dataset/raw-files.json by tasks.py).
+  hdfs-put:
+    image: apache/hadoop:3.3.6
+    profiles: ["hdfs-put"]
+    depends_on:
+      datanode:
+        condition: service_healthy
+    restart: "no"
+    environment:
+      <<: *hadoop-env
+      ENSURE_NAMENODE_DIR: ""
+    volumes:
+      - ./data/raw:/input:ro
+    command:
+      - bash
+      - -c
+      - |
+        set -euo pipefail
+        hdfs dfsadmin -safemode wait
+        hdfs dfs -mkdir -p /raw/rees46
+        for f in 2019-Oct.csv 2019-Nov.csv; do
+          test -f /input/$$f || { echo "ERROR: /input/$$f missing" >&2; exit 1; }
+          echo "PUT $$f ($$(stat -c %s /input/$$f) bytes) start $$(date -u +%FT%TZ)"
+          hdfs dfs -put -f /input/$$f /raw/rees46/$$f
+          echo "PUT $$f done $$(date -u +%FT%TZ)"
+        done
+        echo "== hdfs dfs -ls -h /raw/rees46"
+        hdfs dfs -ls -h /raw/rees46
+        echo "== hdfs dfs -stat (bytes replication blocksize name)"
+        hdfs dfs -stat '%b %r %o %n' '/raw/rees46/*'
+        echo "== hdfs fsck /raw/rees46 -files -blocks"
+        hdfs fsck /raw/rees46 -files -blocks
+        echo "== sha256 re-read from HDFS"
+        for f in 2019-Oct.csv 2019-Nov.csv; do
+          echo "HDFS_SHA256 $$(hdfs dfs -cat /raw/rees46/$$f | sha256sum | cut -d' ' -f1) $$f"
+        done
+
+  # One-shot Spark/Python job container (Plan 2 P1-T1, D-03). Not started by `up`
+  # (profile "runner"); used via `docker compose run --rm spark-runner <cmd>`.
+  spark-runner:
+    build:
+      context: .
+      dockerfile: deploy/spark/Dockerfile
+    image: adaptive-rec/spark-runner:dev
+    profiles: ["runner"]
+    working_dir: /app
+    ports:
+      - "4040-4045:4040-4045"
+    volumes:
+      - .:/app
+      - ivy-cache:/root/.ivy2
+
+  # P5-T6: the streaming service (profile "stream", not started by a plain `up`): both intent queries
+  # (session_intent_live, session_intent_replay) and the DLQ query in one Spark driver (D-28).
+  # `tasks.py stream-start|stream-stop`; Spark UI on http://localhost:4050. STREAM_KEYSPACE selects the
+  # Cassandra keyspace (ecommerce = lake, ecommerce_fixture = fixture, D-25); STREAM_ARGS are extra CLI flags
+  # (--run-id, --checkpoint-run, --starting-offsets). Driver <= 3g: Cassandra (~2 GiB) and Kafka share the 9.7 GiB VM.
+  spark-stream:
+    image: adaptive-rec/spark-runner:dev
+    profiles: ["stream"]
+    working_dir: /app
+    depends_on:
+      kafka:
+        condition: service_healthy
+      cassandra:
+        condition: service_healthy
+      namenode:
+        condition: service_healthy
+    environment:
+      CASSANDRA_KEYSPACE: ${STREAM_KEYSPACE:-ecommerce}
+      SPARK_DRIVER_MEMORY: ${STREAM_DRIVER_MEMORY:-3g}
+      SPARK_SHUFFLE_PARTITIONS: ${STREAM_SHUFFLE_PARTITIONS:-4}
+      STREAM_ARGS: ${STREAM_ARGS:-}
+      STREAM_WATERMARK: ${STREAM_WATERMARK:-10 minutes}
+      STREAM_MAX_OFFSETS_PER_TRIGGER: ${STREAM_MAX_OFFSETS_PER_TRIGGER:-200000}
+    command: ["sh", "-c", "exec python -m adaptive_recommender.streaming.stream_events $${STREAM_ARGS}"]
+    ports:
+      - "4050:4040"
+    volumes:
+      - .:/app
+      - ivy-cache:/root/.ivy2
+    restart: "no"
+
+  # P11-T2 (D-36): Airflow (profile "airflow", never started by a plain `up`). `tasks.py airflow-up` sets AIRFLOW_HOST_PROJECT_DIR (the project path
+  # as the Docker VM sees it) so that `docker compose run spark-runner` started FROM this container resolves `.:/app` to the real host folder.
+  # UI: http://localhost:8085 (admin / admin, local demo only). Standalone mode (SQLite, sequential tasks): enough for one demo DAG.
+  airflow:
+    build:
+      context: deploy/airflow
+    image: adaptive-rec/airflow:2.9.3
+    profiles: ["airflow"]
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        test -n "$$HOST_PROJECT_DIR" || { echo "start Airflow with: python scripts/tasks.py airflow-up (it sets the host project path)"; exit 1; }
+        # airflow-home is a persistent volume: a pid file left by the previous container makes the webserver exit with "Already running on PID ..."
+        # (the old PID can match the new scheduler). The container is the only Airflow process here, so every pid file at start is stale.
+        rm -f /opt/airflow/*.pid /opt/airflow/airflow-webserver.pid /opt/airflow/airflow-scheduler.pid /opt/airflow/airflow-triggerer.pid
+        airflow db migrate
+        airflow users create --username admin --password admin --firstname Demo --lastname Admin --role Admin --email admin@example.com || true
+        exec airflow standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+      AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "false"
+      HOST_PROJECT_DIR: ${AIRFLOW_HOST_PROJECT_DIR:-}
+    group_add: ["0"]  # read/write access to the docker socket (root group inside the Docker VM)
+    ports:
+      - "8085:8080"
+    volumes:
+      - ./deploy/airflow/dags:/opt/airflow/dags:ro
+      - .:/opt/project:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+      - airflow-home:/opt/airflow
+
+volumes:
+  ivy-cache:
+  airflow-home:
+  cassandra-data:
+  hdfs-namenode:
+  hdfs-datanode:

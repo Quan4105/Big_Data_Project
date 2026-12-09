@@ -1,0 +1,13 @@
+﻿# P1-T4 cassandra-init on a fresh stack (after tasks.py down -v; e2e-fixture) - 2026-11-30T02:21:56.7242675+07:00
+## docker compose logs --no-log-prefix cassandra-init
+
+live_recommendations  product_stats  recommendation_candidates  session_intent
+
+## docker compose ps -a cassandra-init
+cassandra-init exited exit=0
+## cqlsh -k ecommerce -e 'DESCRIBE TABLES' (cassandra container)
+
+live_recommendations  product_stats  recommendation_candidates  session_intent
+
+## /docker-entrypoint-initdb.d support in cassandra:4.1 entrypoint (grep -c initdb)
+0
